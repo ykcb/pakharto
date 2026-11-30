@@ -95,7 +95,7 @@ Pelajaran sebaliknya sama pentingnya: warisan yang bertumpu pada fondasi keuanga
 | **Perumnas** | 1974 | Perumahan rakyat bersubsidi bagi berpenghasilan rendah dan menengah |
 | **PMP** (Pendidikan Moral Pancasila) | 1975 | Mata pelajaran wajib di sekolah; bagian dari kurikulum 1975 |
 | **IPTN** (Industri Pesawat Terbang Nusantara) | 1976 | Industri dirgantara di bawah B.J. Habibie; cikal bakal PT Dirgantara Indonesia |
-| **Satelit Palapa** | 1976 | Satelit komunikasi domestik pertama; menyatukan jaringan telepon dan televisi antarpulau — dilanjutkan Palapa Ring, jaringan serat optik 12.128 km yang diresmikan 14 Oktober 2019 dan menghubungkan 514 kabupaten/kota |
+| **[[peristiwa/peluncuran-satelit-palapa-1976|Satelit Palapa]]** | 1976 | Satelit komunikasi domestik pertama; menyatukan jaringan telepon dan televisi antarpulau — dilanjutkan Palapa Ring, jaringan serat optik 12.128 km yang diresmikan 14 Oktober 2019 dan menghubungkan 514 kabupaten/kota |
 | **Tol Jagorawi** | 1978 | Jalan tol pertama di Indonesia (Jakarta–Bogor–Ciawi); diresmikan 9 Maret 1978 (Keppres 3/1978), panjang 59 km, masih dikelola Jasa Marga |
 | **Bendungan Saguling**, Sungai Citarum | 1983–1986 | PLTA 700 MW; batu pertama oleh Soeharto 31 Mei 1983, diresmikan 24 Juli 1986 |
 | **PLTP Kamojang** | 1982 | Pembangkit listrik tenaga panas bumi pertama di Indonesia; Unit 1 (30 MW) beroperasi 22 Oktober 1982 |
