@@ -2,8 +2,8 @@
 title: "Warisan Orde Baru"
 description: "Apa yang tersisa dari Orde Baru: lembaga dan infrastruktur yang masih dipakai hari ini — Bulog, Puskesmas, SD Inpres, jalan tol, satelit Palapa — serta data kemiskinan dan catatan olahraga yang dikoreksi dari sumbernya."
 date: 1967-03-12
-updated: 2026-11-22
-last_updated: "2026-11-22"
+updated: 2026-11-30
+last_updated: "2026-11-30"
 entity_type: topik
 entity_id: "warisan-orde-baru"
 aliases:
@@ -55,6 +55,18 @@ sumber:
   - url: https://www.rctiplus.com/news/detail/berita-utama/5502893/bulog-kuasai-4-5-juta-ton--cadangan-beras-pemerintah-indonesia-unggul-jauh-dibanding-sejumlah-negara-asia-tenggara
     judul: "Bulog Kuasai 4,5 Juta Ton, CBP Indonesia Unggul di Asia Tenggara — iNews, Okt 2026"
     tanggal: 2026-11-22
+  - url: https://www.matamata.com/news/2026/11/09/103930/bulog-catat-rekor-penyerapan-beras-44-juta-ton-tertinggi-sepanjang-sejarah
+    judul: "Bulog Catat Rekor Penyerapan Beras 4,4 Juta Ton, Tertinggi Sepanjang Sejarah — Matamata.com, 9 Nov 2026"
+    tanggal: 2026-11-30
+  - url: https://regpus.kemkes.go.id/media/dokumen/publikasi/2026-10-28/KMK_No.HK.01.07-MENKES-1206-2026_ttg_Puskesmas_Teregistrasi_Ke91dny.pdf
+    judul: "Kepmenkes HK.01.07/MENKES/1206/2026 — Data Puskesmas Teregistrasi Semester I Tahun 2026"
+    tanggal: 2026-11-30
+  - url: https://kemkes.go.id/eng/layanan-primer-berdasarkan-siklus-hidup-ujung-tmbak-layanan
+    judul: "Layanan Primer Berdasarkan Siklus Hidup Ujung Tombak Layanan — Kementerian Kesehatan, 27 Jul 2026"
+    tanggal: 2026-11-30
+  - url: https://lapor.co.id/berita/menteri-ara-pede-program-3-juta-rumah-tembus-1-3-juta-unit-di-2026
+    judul: "Menteri Ara Pede Program 3 Juta Rumah Tembus 1,3 Juta Unit di 2026 — CNBC Indonesia via Lapor.co.id, 23 Nov 2026"
+    tanggal: 2026-11-30
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -85,14 +97,14 @@ Pelajaran sebaliknya sama pentingnya: warisan yang bertumpu pada fondasi keuanga
 
 | Warisan | Tahun | Keterangan |
 |---|---|---|
-| **Bulog** (Badan Urusan Logistik) | 1967 | Mengelola cadangan dan stabilisasi harga beras; menjadi Perum Bulog 20 Januari 2003 (PP 7/2003), masih beroperasi hingga kini. Pada Oktober 2026 Cadangan Beras Pemerintah (CBP) yang dikelolanya mencapai sekitar 4,5 juta ton — disebut Perum Bulog sebagai yang terbesar di ASEAN — dengan realisasi pengadaan gabah dan beras dalam negeri 4.238.543 ton setara beras hingga 27 Oktober 2026 (105,96% dari target 4 juta ton), rekor pengadaan tertinggi sepanjang sejarah Bulog; Bantuan Pangan Beras Oktober–Desember 2026 menyasar sekitar 33,2 juta penerima |
+| **Bulog** (Badan Urusan Logistik) | 1967 | Mengelola cadangan dan stabilisasi harga beras; menjadi Perum Bulog 20 Januari 2003 (PP 7/2003), masih beroperasi hingga kini. Pada Oktober 2026 Cadangan Beras Pemerintah (CBP) yang dikelolanya mencapai sekitar 4,5 juta ton — disebut Perum Bulog sebagai yang terbesar di ASEAN — dengan realisasi pengadaan gabah dan beras dalam negeri lebih dari 4,4 juta ton setara beras hingga 8 November 2026, rekor pengadaan tertinggi sepanjang sejarah Bulog (melampaui target 4 juta ton; capaian 27 Oktober 2026 tercatat 4.238.543 ton atau 105,96% dari target); penyerapan diperintahkan berlanjut hingga Desember 2026 dengan Harga Pembelian Pemerintah Rp6.500/kg; Bantuan Pangan Beras Oktober–Desember 2026 menyasar sekitar 33,2 juta penerima |
 | **ASEAN** (pendiri) | 1967 | Deklarasi Bangkok, 8 Agustus 1967; Indonesia salah satu dari lima pendiri |
-| **Puskesmas** | 1968 | Pusat kesehatan masyarakat di kecamatan; layanan kesehatan dasar, terutama pedesaan — 10.268 unit pada 2024 (Kemenkes), dengan target 2.082 puskesmas baru s.d. 2029 |
+| **Puskesmas** | 1968 | Pusat kesehatan masyarakat di kecamatan; layanan kesehatan dasar, terutama pedesaan — 10.354 unit teregistrasi pada Semester I 2026 (Kepmenkes HK.01.07/MENKES/1206/2026, 22 Oktober 2026; 5.989 non rawat inap + 4.365 rawat inap), naik dari 10.268 unit pada 2024; 9.000 di antaranya sudah menerapkan Integrasi Layanan Primer (ILP) per 24 Juli 2026, dengan 156.811 posyandu siklus hidup aktif dan 1.585.254 kader; pemerintah menargetkan 1.988 puskesmas baru pada 2027–2029 |
 | **BKKBN** (Keluarga Berencana) | 1970 | Program KB nasional; menurunkan laju pertumbuhan penduduk |
 | **Bendungan Sutami** (Karangkates), Malang | 1972 | PLTA 105 MW dan irigasi Sungai Brantas |
 | **SD Inpres** | 1973 | Pembangunan sekolah dasar di seluruh Indonesia lewat Instruksi Presiden — 61.807 sekolah dibangun 1973–1978 (Duflo 2001) |
 | **BKPM** (Badan Koordinasi Penanaman Modal) | 1973 | Satu pintu perizinan investasi; masih ada hingga kini |
-| **Perumnas** | 1974 | Perumahan rakyat bersubsidi bagi berpenghasilan rendah dan menengah |
+| **Perumnas** | 1974 | Perumahan rakyat bersubsidi bagi berpenghasilan rendah dan menengah; kelanjutannya kini antara lain Program 3 Juta Rumah (Kementerian Perumahan dan Kawasan Permukiman) yang mencatat realisasi kumulatif 2.013.434 unit hingga 15 November 2026 (1.188.871 rumah baru + 824.563 renovasi rumah tidak layak huni), dengan 1.161.024 unit sepanjang 2026 hingga tanggal itu dan perkiraan Menteri PKP sekitar 1,3 juta unit sampai akhir 2026 (raker Baleg DPR, 23 November 2026) |
 | **PMP** (Pendidikan Moral Pancasila) | 1975 | Mata pelajaran wajib di sekolah; bagian dari kurikulum 1975 |
 | **IPTN** (Industri Pesawat Terbang Nusantara) | 1976 | Industri dirgantara di bawah B.J. Habibie; cikal bakal PT Dirgantara Indonesia |
 | **Satelit Palapa** | 1976 | Satelit komunikasi domestik pertama; menyatukan jaringan telepon dan televisi antarpulau — dilanjutkan Palapa Ring, jaringan serat optik 12.128 km yang diresmikan 14 Oktober 2019 dan menghubungkan 514 kabupaten/kota |
@@ -163,6 +175,7 @@ Artikel "Prestasi olahraga jaman Orde Baru" di soehartois.com memuat banyak kesa
 - **DZIS 1983 (batch 7):** klaim program "Dana Zakat, Infaq, dan Shadaqah diluncurkan 1983" tidak terverifikasi di sumber lain; tidak dipakai.
 - **PLTP Kamojang (koreksi):** tabel sebelumnya menulis 1983; operasi komersial Unit 1 (30 MW) dimulai 22 Oktober 1982 menurut Ditjen EBTKE Kementerian ESDM — tabel dikoreksi menjadi 1982.
 - **Bendungan Saguling (koreksi tahun mulai dibangun):** tabel sebelumnya menulis 1981–1986; sejumlah sumber sekunder menyebut 1980 atau 1981, tetapi pembangunan bendungan dimulai 1983 (batu pertama 31 Mei 1983) dan PLTA diresmikan 24 Juli 1986 — tabel dikoreksi menjadi 1983–1986.
+- **Target puskesmas baru (varian angka):** angka 2.082 unit baru s.d. 2029 (Kemenkes, 2024) dan 1.988 unit baru pada 2027–2029 (Kemenkes, Oktober 2026) berasal dari pernyataan yang berbeda dan belum dapat dipastikan apakah keduanya merujuk pada cakupan yang sama; tabel di halaman ini memakai angka terbaru untuk periode 2027–2029.
 - **Biaya irigasi (batch 7):** artikel irigasi sendiri mencatat sisi biaya pembangunan bendungan — penggusuran (Kedungombo, 37 desa) dan perawatan yang buruk sehingga sebagian irigasi tidak berfungsi optimal. Catatan ini dipertahankan di halaman ini sebagai penyeimbang.
 
 ## Sumber
@@ -197,6 +210,10 @@ Artikel "Prestasi olahraga jaman Orde Baru" di soehartois.com memuat banyak kesa
 - "Presiden Prabowo Umumkan Indonesia Capai Swasembada Beras", Sekretariat Negara — 5 Januari 2026: https://setneg.go.id/baca/index/di_puncak_natal_nasional_2025_presiden_prabowo_umumkan_indonesia_capai_swasembada_beras
 - "Dua Tahun Prabowo–Gibran, Memperkuat Swasembada Pangan Berkelanjutan", Kementerian Pertanian — produksi beras 2025, pengadaan Bulog, ekspor Agustus 2026: http://bpmsph.ditjenpkh.pertanian.go.id/berita/dua-tahun-prabowo---gibran-memperkuat-swasembada-pangan-berkelanjutan
 - "Bulog Kuasai 4,5 Juta Ton, Cadangan Beras Pemerintah Indonesia Unggul Jauh", iNews — CBP Oktober 2026, pengadaan 4.238.543 ton, Bantuan Pangan Beras 33,2 juta penerima: https://www.rctiplus.com/news/detail/berita-utama/5502893/bulog-kuasai-4-5-juta-ton--cadangan-beras-pemerintah-indonesia-unggul-jauh-dibanding-sejumlah-negara-asia-tenggara
+- "Bulog Catat Rekor Penyerapan Beras 4,4 Juta Ton, Tertinggi Sepanjang Sejarah", Matamata.com — serapan lebih dari 4,4 juta ton setara beras hingga 8 November 2026, CBP sekitar 4,5 juta ton, penyerapan berlanjut hingga Desember 2026, HPP Rp6.500/kg: https://www.matamata.com/news/2026/11/09/103930/bulog-catat-rekor-penyerapan-beras-44-juta-ton-tertinggi-sepanjang-sejarah
+- Kepmenkes HK.01.07/MENKES/1206/2026 tentang Data Puskesmas Teregistrasi Semester I Tahun 2026 (22 Oktober 2026) — 10.354 puskesmas (5.989 non rawat inap + 4.365 rawat inap): https://regpus.kemkes.go.id/media/dokumen/publikasi/2026-10-28/KMK_No.HK.01.07-MENKES-1206-2026_ttg_Puskesmas_Teregistrasi_Ke91dny.pdf
+- "Layanan Primer Berdasarkan Siklus Hidup Ujung Tombak Layanan", Kementerian Kesehatan — 9.000 puskesmas menerapkan ILP per 24 Juli 2026, 7.508 BLUD, 156.811 posyandu siklus hidup aktif, 1.585.254 kader: https://kemkes.go.id/eng/layanan-primer-berdasarkan-siklus-hidup-ujung-tmbak-layanan
+- "Menteri Ara Pede Program 3 Juta Rumah Tembus 1,3 Juta Unit di 2026", CNBC Indonesia via Lapor.co.id — realisasi kumulatif 2.013.434 unit hingga 15 November 2026 (1.188.871 baru + 824.563 renovasi), 1.161.024 unit sepanjang 2026, proyeksi akhir 2026 sekitar 1,3 juta unit (raker Baleg DPR, 23 November 2026): https://lapor.co.id/berita/menteri-ara-pede-program-3-juta-rumah-tembus-1-3-juta-unit-di-2026
 - PP No. 7 Tahun 2003 tentang Pendirian Perum Bulog — status Bulog menjadi Perum sejak 20 Januari 2003 (teks peraturan via 123dok): https://text-id.123dok.com/document/yjdn8v6y-index-of-produkhukum-sekneg-pp-no-7-th-2003.html
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 - Tambahan batch 3 (Program Orde Baru) — serial "50 Program", soehartois.com: Bagian 2 (IDT, KUT, Posyandu, GNOTA): https://www.soehartois.com/2024/10/2-10-program-orde-baru-atau-dimasa.html ; Bagian 3 (Wajar 9 Tahun): https://www.soehartois.com/2024/10/3-20-program-orde-baru-atau-dimasa.html

@@ -2,8 +2,8 @@
 title: "Floating Mass (Massa Mengambang)"
 description: "Doktrin politik Orde Baru yang melarang pembentukan ranting partai politik di tingkat pedesaan dan kelurahan guna memutus partisipasi politik aktif rakyat akar rumput demi stabilitas pembangunan."
 date: 1971-07-03
-updated: 2026-11-23
-last_updated: "2026-11-23"
+updated: 2026-11-30
+last_updated: "2026-11-30"
 entity_type: konsep
 entity_id: "floating-mass"
 aliases:
@@ -41,6 +41,15 @@ sumber:
   - url: https://medium.com/secara/massa-tandingan-strategi-kooptasi-massa-orde-baru-dan-riwayatnya-kini-b4c17401fa4d
     judul: "Massa Tandingan: Strategi Kooptasi Massa Orde Baru dan Riwayatnya Kini — Studi Klub Sejarah UI (Medium)"
     tanggal: 2026-11-23
+  - url: https://lapor.co.id/berita/enam-hal-soal-petisi-transparansi-ijazah-anggota-dpr-kenapa-anggota-dpr-menutupi-keabsahan-ijazah-sendiri
+    judul: "Enam hal soal petisi transparansi ijazah anggota DPR — BBC News Indonesia, 20 Nov 2026"
+    tanggal: 2026-11-30
+  - url: https://jdih.dpr.go.id/berita/detail/id/70846/t/Bidik+Reformasi+Sistem+Pemilu%2C+Rifqinizamy%3A+Pembenahan+Tak+Bisa+Parsial
+    judul: "Bidik Reformasi Sistem Pemilu, Rifqinizamy: Pembenahan Tak Bisa Parsial — JDIH Setjen DPR RI, 20 Nov 2026"
+    tanggal: 2026-11-30
+  - url: https://puskapol.fisip.ui.ac.id/aktivitas/rdpu-panja-penyusunan-perubahan-ruu-pemilu-komisi-ii-dpr-ri-dengan-koalisi-masyarakat-sipil-untuk-kodifikasi-uu-pemilu/
+    judul: "RDPU Panja Penyusunan Perubahan RUU Pemilu dengan Koalisi Masyarakat Sipil — PUSKAPOL FISIP UI, 12 Nov 2026"
+    tanggal: 2026-11-30
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -99,6 +108,8 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 - **Kritik Mansour Fakih.** Sosiolog Mansour Fakih dalam *Runtuhnya Teori Pembangunan dan Globalisasi* (2001) menilai massa mengambang sebagai instrumen kontrol politik: larangan aktivitas politik di pedesaan bertujuan mencegah rakyat membangun kesadaran politik kritis dan memutus hubungan antara gerakan intelektual dengan basis rakyat di tingkat bawah — menciptakan depolitisasi massal yang menjadikan rakyat objek pasif kebijakan pemerintah.
 - **Warisan pasca-1998.** Doktrin ini resmi berakhir dengan UU No. 2 Tahun 1999 (lihat Catatan presisi), tetapi warisannya masih dibahas: analisis Merdika.id (2026) menilai depolitisasi selama satu generasi lebih menghasilkan "habitus politik yang sulit direkonstruksi" — kebiasaan tidak bertanya, tidak memprotes, dan tidak mengorganisir diri — sehingga partisipasi warga tetap lemah meski struktur partai di desa kini sudah dibolehkan. [Inferensi: bila penilaian ini benar, pencabutan larangan formal saja tidak otomatis memulihkan daya tawar kolektif pedesaan yang diputus selama tiga dekade.]
 - **Pembahasan 2026: tiga strategi kooptasi.** Esai Studi Klub Sejarah Universitas Indonesia (Medium, November 2026) menempatkan massa mengambang sebagai satu dari tiga strategi kooptasi massa Orde Baru — bersama "menaruh orang" dalam kepemimpinan gerakan dan penciptaan "massa tandingan" — dan mengaitkannya dengan gelombang aksi Agustus 2025, yang menurut esai itu ditanggapi secara represif lalu diikuti aksi pembakaran oleh "massa" yang diduga bukan berasal dari massa aksi organik. Esai itu mengutip Otto Pratama (2006, *Negara, Intel, dan Ketakutan*) soal "politik ketakutan" dan Jopie Lasut (2011) soal pola kooptasi. [Inferensi: bila kerangka ini dipakai, massa mengambang bukan sekadar doktrin elektoral 1971, melainkan bagian dari repertoar pengendalian gerakan yang terus dibaca ulang setiap kali muncul gelombang protes besar.]
+- **Penilaian Bivitri Susanti (November 2026).** Pakar hukum tata negara Bivitri Susanti menilai fusi partai dan massa mengambang membuat "yang boleh ketemu dengan massa, hanya Golkar, ABRI, dan birokrasi" — sehingga aspirasi politik tidak tersalurkan lewat partai dan partai bertransformasi menjadi sangat pragmatis. Menurutnya, kejatuhan Soeharto pada 1998 tidak membongkar sistem politik kepartaian itu: "yang terjadi hanyalah metamorfosis partai-partai lama" — "Golkar jadi Partai Golkar, beranak-anak jadi Gerindra, jadi Nasdem, dan lainnya. Tapi aktor politiknya masih sama, gaya berpolitiknya masih sama." (BBC News Indonesia, 20 November 2026.)
+- **Perkembangan 2026: revisi UU Pemilu dan soal "akar struktur".** Panitia Kerja (Panja) RUU Pemilu Komisi II DPR melakukan kunjungan kerja ke Kalimantan Selatan dan Sumatera Utara (20 November 2026) untuk menyerap masukan penyusunan revisi UU Pemilu. Ketua Komisi II M. Rifqinizamy Karsayuda menyatakan partai politik yang baik "harus kuat memiliki akar struktur di bawah" dan menilai ambang batas parlemen (PT) — dengan usulan 5–7%, cenderung di atas 4% yang berlaku kini — dapat menjadi instrumen untuk mendorong partai memperkuat organisasi dan memperoleh dukungan masyarakat. Dalam Rapat Dengar Pendapat Umum 12 November 2026, Koalisi Masyarakat Sipil untuk Kodifikasi UU Pemilu (PUSKAPOL UI) mengusulkan kewajiban keterwakilan perempuan paling sedikit 30 persen dalam kepengurusan partai politik di seluruh tingkatan sebagai syarat menjadi peserta pemilu. [Inferensi: perdebatan revisi 2026 ini adalah kebalikan dari doktrin massa mengambang — bukan lagi membatasi partai di tingkat desa, melainkan menuntut partai berakar sampai ke bawah; tetapi sampai rancangan disahkan, tuntutan itu masih berupa usulan, bukan aturan.]
 
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Mengesahkan doktrin sebagai bagian integral dari pemeliharaan Stabilitas Nasional.
@@ -118,6 +129,9 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 - **Babinsa**, Wikipedia bahasa Inggris: https://en.wikipedia.org/wiki/Babinsa — Bintara Pembina Desa, ujung komando teritorial; peran politik era Orde Baru di pedesaan dan penghapusan perlahan pasca-1998 (diakses 23 November 2026).
 - **Wirasenjaya, Ade M.:** "Negara, Pasar, dan Problem Pendalaman Demokrasi Pasca Orde Baru" (123dok) — kutipan rumusan Moertopo tentang pengalihan perhatian rakyat pedesaan dari politik ke pembangunan (diakses 23 November 2026).
 - **Studi Klub Sejarah UI (November 2026):** "Massa Tandingan: Strategi Kooptasi Massa Orde Baru dan Riwayatnya Kini" (Medium) — massa mengambang sebagai satu dari tiga strategi kooptasi, dikaitkan dengan gelombang aksi Agustus 2025 (diakses 23 November 2026).
+- **BBC News Indonesia (20 November 2026):** "Enam hal soal petisi transparansi ijazah anggota DPR" — penilaian Bivitri Susanti: fusi dan massa mengambang, "yang boleh ketemu dengan massa, hanya Golkar, ABRI, dan birokrasi"; 1998 hanya metamorfosis partai lama — https://lapor.co.id/berita/enam-hal-soal-petisi-transparansi-ijazah-anggota-dpr-kenapa-anggota-dpr-menutupi-keabsahan-ijazah-sendiri (diakses 30 November 2026).
+- **JDIH Setjen DPR RI (20 November 2026):** "Bidik Reformasi Sistem Pemilu, Rifqinizamy: Pembenahan Tak Bisa Parsial" — kunjungan kerja Panja RUU Pemilu (Banjarbaru, Kalimantan Selatan); partai harus "kuat memiliki akar struktur di bawah"; PT cenderung di atas 4% (usulan 5–7%) — https://jdih.dpr.go.id/berita/detail/id/70846/t/Bidik+Reformasi+Sistem+Pemilu%2C+Rifqinizamy%3A+Pembenahan+Tak+Bisa+Parsial (diakses 30 November 2026).
+- **PUSKAPOL FISIP UI (12 November 2026):** "RDPU Panja Penyusunan Perubahan RUU Pemilu Komisi II DPR RI dengan Koalisi Masyarakat Sipil untuk Kodifikasi UU Pemilu" — draf kodifikasi 726 pasal; usulan keterwakilan perempuan paling sedikit 30 persen di kepengurusan partai di seluruh tingkatan — https://puskapol.fisip.ui.ac.id/aktivitas/rdpu-panja-penyusunan-perubahan-ruu-pemilu-komisi-ii-dpr-ri-dengan-koalisi-masyarakat-sipil-untuk-kodifikasi-uu-pemilu/ (diakses 30 November 2026).
 
 ## Catatan presisi
 - **Pencabutan Pasca-Reformasi:** Konsep *floating mass* secara resmi berakhir pasca-tumbangnya Orde Baru dengan disahkannya UU No. 2 Tahun 1999 tentang Partai Politik yang kembali membolehkan partai mendirikan struktur kepengurusan hingga ke tingkat desa dan rukun warga.
