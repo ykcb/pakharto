@@ -2,8 +2,8 @@
 title: "Repelita"
 description: "Rencana Pembangunan Lima Tahun (Repelita) 1969–1998: enam tahap perencanaan pembangunan Orde Baru — dari stabilisasi dan pangan, industrialisasi, sampai terhenti oleh krisis 1997."
 date: 1969-04-01
-updated: 2026-11-22
-last_updated: "2026-11-22"
+updated: 2026-11-29
+last_updated: "2026-11-29"
 entity_type: topik
 entity_id: "repelita"
 aliases:
@@ -49,6 +49,12 @@ sumber:
   - url: http://bpmsph.ditjenpkh.pertanian.go.id/berita/dua-tahun-prabowo---gibran-memperkuat-swasembada-pangan-berkelanjutan
     judul: "Dua Tahun Prabowo–Gibran, Memperkuat Swasembada Pangan Berkelanjutan — Kementerian Pertanian, 24 Okt 2026"
     tanggal: 2026-11-22
+  - url: https://peluangnews.id/bulog-rekor-serap-beras-44-juta-ton/
+    judul: "Penyerapan Beras BULOG 4,4 Juta Ton Beras, Cetak Rekor Baru — Peluang News (data BPS & BULOG, Nov 2026)"
+    tanggal: 2026-11-29
+  - url: https://harianterbit.id/daerah/dki-jakarta/39926/produksi-padi-nasional-meningkat-modal-kuat-bulog-jaga-stabilitas-harga-pangan/
+    judul: "Produksi Padi Nasional Meningkat, Modal Kuat BULOG Jaga Stabilitas Harga Pangan — Harian Terbit, 24 Nov 2026"
+    tanggal: 2026-11-29
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -101,7 +107,7 @@ GBHN 1998 sudah merencanakan Repelita VII mulai 1998, tetapi rencana itu tidak p
 
 Ritme lima tahunan itu berlanjut di bawah nama baru. Peraturan Presiden No. 12 Tahun 2025 (10 Februari 2025) menetapkan Rencana Pembangunan Jangka Menengah Nasional (RPJMN) 2025–2029 sebagai tahap pertama RPJP Nasional 2025–2045 — penjabaran Asta Cita dengan tiga sasaran utama: kemiskinan turun menjadi 4,5–5% pada 2029, kemiskinan ekstrem 0% pada 2026, Indeks Modal Manusia 0,59 pada 2029, dan pertumbuhan ekonomi menuju 8% pada 2029 (dari 5,3% pada 2025). Musyawarah Perencanaan Pembangunan Nasional (Musrenbangnas) RPJMN digelar 30 Desember 2024. [Inferensi: RPJMN mempertahankan ritme lima tahunan warisan Repelita, tetapi tolok ukurnya bergeser — dari target pertumbuhan sektoral yang ditetapkan GBHN menjadi sasaran kemiskinan, modal manusia, dan pertumbuhan yang dijabarkan dari visi-misi presiden terpilih.]
 
-Swasembada beras yang dicapai Repelita III pada 1984 kembali dinyatakan pemerintah empat dekade kemudian. Presiden Prabowo Subianto mengumumkan Indonesia swasembada beras per 31 Desember 2025 (5 Januari 2026), diikuti deklarasi swasembada pangan di Karawang pada 7 Januari 2026. Produksi beras 2025 mencapai 34,69 juta ton (BPS, angka tetap) — naik 13,29% dari 30,62 juta ton pada 2024 — dan sepanjang 2025 Indonesia tidak mengimpor beras, setelah mengimpor 3,06 juta ton pada 2023 dan 4,52 juta ton pada 2024. Impor yang dihentikan adalah beras umum untuk konsumsi; beras khusus yang belum dapat diproduksi di dalam negeri tetap diimpor dalam volume kecil. Pada Agustus 2026 Indonesia dilaporkan mengekspor 1.000 ton beras ke Malaysia dan 2.280 ton ke Arab Saudi (untuk kebutuhan jemaah haji), dan Menteri Pertanian pada 8 November 2026 menyatakan 2026 menjadi tahun kedua tanpa impor beras.
+Swasembada beras yang dicapai Repelita III pada 1984 kembali dinyatakan pemerintah empat dekade kemudian. Presiden Prabowo Subianto mengumumkan Indonesia swasembada beras per 31 Desember 2025 (5 Januari 2026), diikuti deklarasi swasembada pangan di Karawang pada 7 Januari 2026. Produksi beras 2025 mencapai 34,69 juta ton (BPS, angka tetap) — naik 13,29% dari 30,62 juta ton pada 2024 — dan sepanjang 2025 Indonesia tidak mengimpor beras, setelah mengimpor 3,06 juta ton pada 2023 dan 4,52 juta ton pada 2024. Impor yang dihentikan adalah beras umum untuk konsumsi; beras khusus yang belum dapat diproduksi di dalam negeri tetap diimpor dalam volume kecil. Pada Agustus 2026 Indonesia dilaporkan mengekspor 1.000 ton beras ke Malaysia dan 2.280 ton ke Arab Saudi (untuk kebutuhan jemaah haji), dan Menteri Pertanian pada 8 November 2026 menyatakan 2026 menjadi tahun kedua tanpa impor beras. Data Badan Pusat Statistik (BPS) per akhir November 2026 memperkuat klaim itu: produksi padi Januari–Agustus 2026 mencapai 43,89 juta ton Gabah Kering Giling (GKG), naik 0,07% dari periode yang sama 2025, dengan luas panen 8,32 juta hektare (+0,11%) dan luas panen kumulatif hingga September 9,24 juta hektare; potensi produksi Oktober–Desember 2026 diperkirakan 8,69 juta ton GKG atau setara 5,01 juta ton beras. Dari sisi pengadaan, Perum BULOG hingga November 2026 telah menyerap sekitar 4,4 juta ton setara beras — melampaui target pemerintah 4 juta ton dan, menurut Direktur Utama Perum BULOG Ahmad Rizal Ramdhani, menjadi rekor pengadaan tertinggi sepanjang sejarah perusahaan — dengan Cadangan Beras Pemerintah sekitar 4,5 juta ton.
 
 ## Batas data
 
@@ -131,6 +137,8 @@ Swasembada beras yang dicapai Repelita III pada 1984 kembali dinyatakan pemerint
 - "Musrenbangnas RPJMN 2025–2029", Kementerian PPN/Bappenas — 30 Desember 2024: https://www.bappenas.go.id/berita/presiden-prabowo-sampaikan-arah-5-tahun-mendatang-dalam-musrenbangnas-rpjmn-2025-bHXlH
 - "Presiden Prabowo Umumkan Indonesia Capai Swasembada Beras", Sekretariat Negara — 5 Januari 2026: https://setneg.go.id/baca/index/di_puncak_natal_nasional_2025_presiden_prabowo_umumkan_indonesia_capai_swasembada_beras
 - "Dua Tahun Prabowo–Gibran, Memperkuat Swasembada Pangan Berkelanjutan", Kementerian Pertanian — produksi beras 2025, pengadaan Bulog, ekspor Agustus 2026: http://bpmsph.ditjenpkh.pertanian.go.id/berita/dua-tahun-prabowo---gibran-memperkuat-swasembada-pangan-berkelanjutan
+- "Penyerapan Beras BULOG 4,4 Juta Ton Beras, Cetak Rekor Baru", Peluang News — produksi padi BPS Januari–Agustus 2026 (43,89 juta ton GKG), potensi Oktober–Desember 2026, penyerapan BULOG hingga November 2026: https://peluangnews.id/bulog-rekor-serap-beras-44-juta-ton/
+- "Produksi Padi Nasional Meningkat, Modal Kuat BULOG Jaga Stabilitas Harga Pangan", Harian Terbit — data BPS dan BULOG yang sama, 24 November 2026: https://harianterbit.id/daerah/dki-jakarta/39926/produksi-padi-nasional-meningkat-modal-kuat-bulog-jaga-stabilitas-harga-pangan/
 - UU No. 59 Tahun 2024 tentang RPJP Nasional 2025–2045 (disahkan 13 September 2024): https://www.slideshare.net/slideshow/uu-rencana-pembangunan-jangka-pamjang-n-asional-2025-2045-no-59-tahun-2024-pdf/275945803
 - "Garis-garis Besar Haluan Negara (GBHN) dalam Penyelenggaraan Negara", ResearchGate — GBHN 1998 merencanakan Repelita VII: https://www.researchgate.net/publication/364947241_Garis-garis_Besar_Haluan_Negara_GBHN_dalam_Penyelenggaraan_Negara
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
