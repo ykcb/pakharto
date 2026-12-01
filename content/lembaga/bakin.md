@@ -2,8 +2,8 @@
 title: "Bakin (Badan Koordinasi Intelijen Negara)"
 description: "Lembaga intelijen strategis pusat era Orde Baru yang bertugas mengkoordinasikan pengumpulan informasi rahasia, operasi kontra-subversi, dan rekayasa politik domestik 1967–2001."
 date: 1967-05-22
-updated: 2026-11-24
-last_updated: "2026-11-24"
+updated: 2026-12-01
+last_updated: "2026-12-01"
 entity_type: organisasi
 entity_id: "bakin"
 aliases:
@@ -49,6 +49,18 @@ sumber:
   - url: https://www.asatunews.co.id/penyadapan-prabowo-mengarah-makar
     judul: "Kepala BIN sebut penyadapan Prabowo mengarah makar; tiga tersangka di Rutan Mako Brimob Depok (6 Nov 2026) — Asatu News [TERVERIFIKASI 2026-11-24]"
     tanggal: 2026-11-24
+  - url: https://www.rctiplus.com/news/detail/inews/5523880/peran-6-tersangka-makar-listyo-sigit-cs--dari-penyadapan-hingga-gerakkan-aksi-demo
+    judul: "Peran 6 Tersangka Makar Listyo Sigit Cs, dari Penyadapan hingga Gerakkan Aksi Demo (23 Nov 2026) — iNews/RCTI+ [TERVERIFIKASI 2026-12-01]"
+    tanggal: 2026-12-01
+  - url: https://www.ntvnews.id/news/01127414/brigjen-tedjo-dan-kombes-iman-imanuddin-jalani-patsus-dalam-kasus-makar
+    judul: "Brigjen Tedjo dan Kombes Iman Imanuddin Jalani Patsus dalam Kasus Makar; PTDH Ahrie Sonta & Eko Hadi (24 Nov 2026) — NTV News [TERVERIFIKASI 2026-12-01]"
+    tanggal: 2026-12-01
+  - url: https://justisio.com/berita/2026-11-12-rumah-mantan-kapolri-listyo-sigit-digeledah-bareskrim-terkait-penyadap
+    judul: "Rumah Listyo Sigit Digeledah; Kapolri di Komisi III DPR: kronologi LP, penyidikan, penahanan (12 Nov 2026) — Justisio [TERVERIFIKASI 2026-12-01]"
+    tanggal: 2026-12-01
+  - url: https://samudrafakta.com/istana-dan-bin-menyebut-makar-pasal-itu-belum-dipakai-polisi/
+    judul: "Istana dan BIN Menyebut Makar, Pasal Itu Belum Dipakai Polisi — Samudra Fakta (Nov 2026) [TERVERIFIKASI 2026-12-01]"
+    tanggal: 2026-12-01
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -109,7 +121,13 @@ Pada November 2026, peran deteksi dini BIN diuji oleh kasus dugaan penyadapan il
 
 Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktober 2026. Penyidik memeriksa 10 saksi dan tiga ahli serta menyita 11 telepon genggam, satu iPad, dan empat flashdisk. Para tersangka dijerat antara lain Pasal 258 dan Pasal 332 KUHP (UU No. 1 Tahun 2023) serta Pasal 32 UU ITE, dengan ancaman pidana maksimal 10 tahun penjara. Menurut Yusril, penyadapan diduga berlangsung sejak Januari 2025 — sekitar dua bulan setelah Prabowo dilantik sebagai presiden pada 20 Oktober 2024. Pada 5 November 2026, tiga tersangka pertama ditempatkan di rumah tahanan Mako Brimob, Depok. Herindra mengaku terkejut — "Saya tidak pernah membayangkan itu, ternyata itu ada" — dan tidak menjawab pertanyaan wartawan soal dugaan kaitan Presiden ke-7 Joko Widodo dengan perkara itu; Menteri Sekretaris Negara Prasetyo Hadi turut menilai perbuatan itu berpotensi mengarah ke makar.
 
-[Inferensi: kasus ini menguji mandat deteksi dini dan peringatan dini intelijen negara sebagaimana diatur UU No. 17 Tahun 2011 — penyadapan terhadap kepala negara dari dalam institusi negara diduga berlangsung lebih dari setahun sebelum terbongkar, dan pengungkapnya bukan BIN.]
+Kronologi penanganan perkara itu dirinci Kapolri Jenderal Suyudi Ario Seto dalam rapat kerja dengan Komisi III DPR pada 12 November 2026: laporan polisi terbit 31 Oktober 2026, penyidik memeriksa enam saksi dan empat ahli, penanganan ditingkatkan ke penyidikan pada 1 November 2026, Irjen Ahrie Sonta ditahan 2 November 2026, Listyo Sigit ditangkap dan ditahan 4 November 2026, ekspose bersama Kejaksaan Agung digelar 5 November 2026, dan pada hari yang sama penyidik menggeledah kediaman Listyo Sigit — menyita 15 telepon genggam, 7 flashdisk, 2 iPad, 4 CPU/PC/laptop, 1 modem, serta dokumen dan log data penyadapan — lalu menetapkan Irjen Slamet Uliandi sebagai tersangka keempat. Pada 4 November 2026 Presiden Prabowo juga memecat Listyo Sigit dari jabatan Kepala Staf Kepresidenan. Penilaian pejabat soal unsur makar berubah-ubah pada pekan pertama: Yusril menyatakan 3 November 2026 bahwa pemeriksaan sementara "tidak menunjukkan indikasi makar" ("semata-mata adalah penyadapan"), keesokan harinya menyebut unsur makar "masih akan didalami", dan pada 6 November 2026 menyatakan bentuknya bisa berupa makar fisik (Pasal 191 KUHP) atau sabotase yang melemahkan presiden. Sidang Komisi Kode Etik Polri (KKEP) menjatuhkan pemberhentian tidak dengan hormat (PTDH) kepada Ahrie Sonta (10 November 2026) dan Eko Hadi Santoso (17 November 2026).
+
+Pada 23 November 2026 perkara ini naik ke tahap baru: Direktorat Tindak Pidana Umum Bareskrim Polri menetapkan enam orang sebagai tersangka dugaan tindak pidana makar — pengembangan dari perkara penyadapan ilegal. Keenamnya: Jenderal Listyo Sigit Prabowo, Irjen Slamet Uliandi, Irjen Eko Hadi Santoso, Irjen Ahrie Sonta Nasution, Brigjen Tedjo Kusumo (mantan Direktur Intelijen Densus 88 Antiteror), dan Kombes Iman Imanuddin (mantan Kapolres Bogor). Menurut Kabareskrim Komjen Asep Safrudin, dugaan rangkaian perbuatan itu terbagi dalam tiga tahap: (1) pemufakatan melalui rapat pada 3 Oktober 2024 — sebelum Prabowo dilantik sebagai presiden; (2) persiapan berupa penyadapan terhadap tokoh-tokoh yang telah dipetakan; (3) pelaksanaan, yakni hasil penyadapan ditindaklanjuti dengan pengintaian terhadap pejabat negara, pimpinan lembaga negara, dan tokoh politik, serta propaganda di media sosial. Peran yang didakwakan penyidik: Listyo diduga memerintahkan sekaligus menerima laporan hasil penyadapan dan pengawasan; Ahrie diduga mengoordinasikan operasi lapangan, menentukan target penyadapan, menerima laporan harian, dan memerintahkan pengintaian; Slamet diduga memimpin rapat permufakatan awal; Tedjo diduga menjalankan pengintaian di lapangan dan meneruskan laporan harian kepada Ahrie; Iman diduga memerintahkan pembuatan konten yang menyerang Polri serta memesan 500 kaus bergambar salam tiga jari untuk kegiatan demonstrasi. Motif yang didakwakan penyidik: mempertahankan jabatan Kapolri untuk kepentingan konstelasi politik dengan cara melemahkan kepercayaan masyarakat terhadap pemerintahan Prabowo. Para tersangka dijerat Pasal 191 dan/atau Pasal 193 dan/atau Pasal 196 KUHP juncto Pasal 160 KUHP juncto Pasal 20 huruf a–d KUHP juncto UU No. 1 Tahun 2026 tentang Penyesuaian Tindak Pidana, dengan ancaman pidana mati, penjara seumur hidup, atau penjara paling lama 20 tahun.
+
+Penyidikan perkara makar itu memeriksa 71 saksi dan menyita 39 perangkat elektronik (telepon genggam, laptop, CPU, hard disk), 250 kaus hitam bertuliskan "all cops are bastard", 251 kaus hitam bertuliskan "sadar dipalak, sadar dibakar, sadar dimiskinkan" bergambar salam tiga jari dan tagar #IndonesiaSadar, 20 bendera One Piece, buku catatan analisis dan evaluasi, serta uang tunai Rp735 juta; penyidik juga menggeledah 14 lokasi, lima di antaranya teridentifikasi sebagai posko operasional di Jakarta Selatan dan Kabupaten Bogor, dan menemukan dalam laptop seorang saksi dokumen analisis krisis, analisis impeachment, analisis isu kebijakan pemerintah, analisis calon Kapolri, hingga analisis peristiwa 1998. Status penahanan per 23 November 2026: Listyo, Eko Hadi, dan Ahrie ditahan Direktorat Tindak Pidana Siber Bareskrim; Tedjo dan Iman menjalani penempatan khusus (patsus) Divisi Profesi dan Pengamanan Polri; Slamet tidak ditahan karena sakit pasca-stroke. Perkara masih berjalan pada saat halaman ini diperbarui; penetapan tersangka dan dakwaan penyidik bukan putusan pengadilan.
+
+[Inferensi: penetapan tersangka makar pada 23 November 2026 mengubah skala kasus ini — dari pelanggaran prosedur penyadapan menjadi dugaan konspirasi politik di dalam institusi negara — dan memperkuat pertanyaan yang sudah dicatat di atas: BIN, yang mandat deteksi dininya diatur UU No. 17 Tahun 2011, tidak mendeteksi operasi yang menurut dakwaan penyidik sudah dipersiapkan sejak Oktober 2024; pengungkapnya adalah laporan seorang petugas dan penyidikan Bareskrim. Sebaliknya, penilaian Herindra pada 6 November 2026 bahwa perbuatan itu "mengarah ke makar" kemudian sejalan dengan konstruksi penyidikan Bareskrim.]
 
 ## Sumber
 - **Keppres No. 70 Tahun 1967:** Pembentukan Badan Koordinasi Intelijen Negara (22 Mei 1967; mencabut Keppres No. 181 Tahun 1966 tentang KIN).
@@ -122,7 +140,10 @@ Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktob
 - **DPR RI (17 Oktober 2024):** "Paripurna DPR Setujui Herindra Jadi Kepala BIN" (emedia.dpr.go.id).
 - **Bareskrim Polri (3–5 November 2026):** penetapan empat tersangka dugaan penyadapan ilegal terhadap Presiden dan pejabat negara (konferensi pers Kabareskrim; RCTI+, 4 November 2026).
 - **Bareskrim Polri (3 November 2026):** laporan polisi 30 Oktober 2026, 10 saksi dan tiga ahli diperiksa, barang bukti 11 telepon genggam, satu iPad, empat flashdisk; pasal yang disangkakan dan ancaman pidana (VOA Bogor; Bernas News, 4 November 2026).
+- **Kapolri di Komisi III DPR (12 November 2026):** kronologi laporan polisi 31 Oktober 2026, penyidikan 1 November 2026, penahanan Ahrie Sonta 2 November 2026, penangkapan Listyo Sigit 4 November 2026, ekspose Kejagung dan penggeledahan kediaman Listyo 5 November 2026 (Justisio).
 - **Kepala BIN Herindra (6 November 2026):** penyadapan ilegal "mengarah ke tindakan yang makar"; Herindra mengaku terkejut dan tidak menjawab dugaan kaitan Joko Widodo (Validnews; Asatu News, 6 November 2026).
+- **Sidang KKEP Polri (10 & 17 November 2026):** PTDH terhadap Ahrie Sonta dan Eko Hadi Santoso (NTV News, 24 November 2026).
+- **Bareskrim Polri (23 November 2026):** penetapan enam tersangka dugaan makar — Listyo Sigit, Slamet Uliandi, Eko Hadi Santoso, Ahrie Sonta Nasution, Tedjo Kusumo, Iman Imanuddin; tiga tahap, peran masing-masing, 71 saksi, barang bukti (39 perangkat elektronik, 501 kaus, 20 bendera, Rp735 juta), status penahanan/patsus (iNews/RCTI+; NTV News; Justisio, 23–24 November 2026).
 - **Daftar Kepala BIN:** silsilah kepala BIN 2004–2024 (Wikipedia bahasa Indonesia, diakses 17 November 2026).
 - **Imran Nugroho (2022):** "Jenderal Yoga Soegama: Kiprahnya Seorang Loyalis dan Tangan Kanan Intelijen Soeharto (1955–1989)", skripsi S1 Pendidikan Sejarah, Universitas Negeri Jakarta.
 
@@ -132,3 +153,4 @@ Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktob
 - **Dua versi soal kepala formal Bakin 1967–1970 (belum diputuskan — perlu keputusan user):** daftar resmi Kepala BIN menyebut Soedirgo sebagai kepala 1967–1968, lalu Yoga 1968–1969, lalu Sutopo dari 1969. Namun Richard Tanter (Bab 9, berdasarkan wawancara dan arsip) menulis kepala formal Bakin adalah Soeharto sendiri, dengan Soedirgo sebagai wakil pelaksana harian, dan Sutopo baru mengambil alih dari Soeharto pada Januari 1970. Halaman ini memakai versi daftar resmi pada tabel di atas dan mencatat versi Tanter di sini; jangan pilih satu versi sebelum ada sumber primer (Keppres pengangkatan) yang memastikan.
 - **Soedirgo ditangkap 1968 (atribusi Tanter):** menurut Richard Tanter (Bab 9), Soedirgo ditangkap pada 1968 atas dugaan keterlibatan dengan Gerakan 30 September — konteks yang mungkin menjelaskan mengapa masa jabatannya berakhir November 1968. Halaman ini mencatatnya sebagai atribusi Tanter, bukan fakta yang sudah dipastikan sumber primer.
 - **Varian ejaan nama:** "Yoga Soegomo" (daftar BIN) vs "Yoga Sugama" (biografi); "Sudibyo" (daftar BIN) vs "Soedibyo" (ejaan lama). Halaman ini memakai ejaan daftar BIN.
+- **Varian tanggal laporan polisi perkara penyadapan (2026):** Bernas News (4 November 2026) menulis laporan dibuat 30 Oktober 2026, sedangkan Kapolri dalam rapat kerja Komisi III DPR (12 November 2026) menyebut laporan polisi terbit 31 Oktober 2026. Halaman ini memakai 30 Oktober 2026 untuk tanggal dibuatnya laporan dan mencatat varian 31 Oktober 2026; keduanya bisa merujuk pada pembuatan vs penerbitan laporan yang sama.
