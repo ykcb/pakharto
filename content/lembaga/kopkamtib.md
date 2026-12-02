@@ -2,8 +2,8 @@
 title: "Kopkamtib (Komando Operasi Pemulihan Keamanan dan Ketertiban)"
 description: "Lembaga keamanan ekstra-yudisial terkuat era Orde Baru yang berwenang melakukan penangkapan tanpa batas waktu peradilan, penyensoran pers, dan penanganan ancaman subversi 1965–1988."
 date: 1965-10-10
-updated: 2026-11-24
-last_updated: "2026-11-24"
+updated: 2026-12-02
+last_updated: "2026-12-02"
 entity_type: organisasi
 entity_id: "kopkamtib"
 aliases:
@@ -55,6 +55,12 @@ sumber:
   - url: https://www.terasjakarta.id/pigai-koordinasi-penanganan-kasus-ham
     judul: "Pigai soroti minimnya koordinasi Kemenko dalam penanganan HAM (17–18 Nov 2026) — Teras Jakarta [TERVERIFIKASI 2026-11-24]"
     tanggal: 2026-11-24
+  - url: https://kumham-imipas.go.id/ruang-berita/berita-list/percepat-penyelesaian-pelanggaran-ham-yang-berat-menko-yusril-dorong-pembentukan-pokja
+    judul: "Kemenko Kumham Imipas (9 Nov 2026) — Percepat Penyelesaian Pelanggaran HAM yang Berat, Menko Yusril Dorong Pembentukan Pokja [TERVERIFIKASI PRIMER 2026-12-02]"
+    tanggal: 2026-12-02
+  - url: https://www.fraksipkb.com/2026/11/13/mafirion-penolakan-komnas-ham-terlibat-dalam-pokja-penyelesaian-13-kasus-pelanggaran-ham-berat-masa-lalu-keliru/
+    judul: "Mafirion: Penolakan Komnas HAM Terlibat dalam Pokja Penyelesaian 13 Kasus Pelanggaran HAM Berat Masa Lalu Keliru (13 Nov 2026) — Fraksi PKB DPR RI [TERVERIFIKASI 2026-12-02]"
+    tanggal: 2026-12-02
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -143,6 +149,10 @@ Kopkamtib sudah bubar sejak 1988, tetapi korban penahanan dan penyaringan politi
 
 Pada 9 November 2026, pemerintah membentuk tim khusus (kelompok kerja) untuk menangani 13 kasus dugaan pelanggaran HAM berat yang mandek, dipimpin Wakil Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Otto Hasibuan, sebagai tindak lanjut arahan Presiden Prabowo Subianto. Menurut Menko Kumham Imipas Yusril Ihza Mahendra, dari 17 kasus dugaan pelanggaran HAM berat yang telah diproses, baru empat yang sampai ke pengadilan — Timor Timur, Tanjung Priok, Abepura, dan Paniai, yang seluruh terdakwanya dinyatakan bebas — sedangkan 13 lainnya masih bolak-balik antara penyelidikan Komnas HAM dan penyidikan Kejaksaan Agung. Dua dari 13 kasus itu berkaitan langsung dengan era Kopkamtib: Peristiwa 1965–1966 dan [[peristiwa/penembakan-misterius-petrus|Penembakan Misterius (Petrus) 1982–1985]]. Komnas HAM, melalui anggotanya Amiruddin, menyatakan tidak terlibat dalam pembentukan kelompok kerja itu dan menolak bergabung, dengan alasan Komnas HAM adalah lembaga negara mandiri (UU No. 39 Tahun 1999) dan bukan bagian dari kerja-kerja eksekutif; Yusril menanggapi bahwa tim itu tidak dimaksudkan mencampuri independensi Komnas HAM maupun Kejaksaan Agung, melainkan menyamakan persepsi, standar, dan prosedur penyelidikan-penyidikan.
 
+Ketiga belas kasus itu, menurut iNews (9 November 2026), adalah: Peristiwa 1965–1966; Penembakan Misterius (Petrus); Talangsari; Rumoh Geudong; Pos Sattis; Penghilangan Orang Secara Paksa 1997–1998; Kerusuhan Mei 1998; Trisakti, Semanggi I dan Semanggi II; Pembunuhan Dukun Santet 1998–1999; Simpang KKA; Wasior 2001; Jambu Keupok; dan Wamena. Daftar ini menghitung Rumoh Geudong dan Pos Sattis sebagai dua kasus terpisah, sementara daftar 12 peristiwa non-yudisial menghitung keduanya sebagai satu peristiwa — itu menjelaskan selisih 13 kasus yudisial berbanding 12 peristiwa non-yudisial.
+
+Penolakan Komnas HAM itu dikritik anggota Komisi XIII DPR dari Fraksi PKB, Mafirion Syamsuddin Rogo, pada 13 November 2026: menurutnya penolakan tersebut "kurang tepat" — independensi kelembagaan tidak harus diwujudkan dengan menjauh dari koordinasi, dan Komnas HAM memiliki posisi strategis karena UU No. 26 Tahun 2000 memberinya kewenangan menyelidik dugaan pelanggaran HAM berat.
+
 Di jalur non-yudisial, Kementerian HAM telah merampungkan draf revisi Inpres No. 2 Tahun 2023 tentang pemulihan korban 12 peristiwa pelanggaran HAM berat: menurut Menteri HAM Natalius Pigai dalam rapat dengan Komisi XIII DPR pada 17 November 2026, draf itu selesai sekitar enam bulan sebelumnya dan sudah diserahkan ke Istana sekitar lima bulan sebelumnya, lalu dikoordinasikan harmonisasinya oleh Yusril dan tinggal diserahkan ke Kementerian Sekretariat Negara untuk ditandatangani Presiden. Menurut Komnas HAM, sekitar 7.000 korban telah teridentifikasi, tetapi baru sekitar 600 orang — kurang dari 10 persen — yang sudah dipulihkan haknya (pernyataan Direktur Jenderal Pelayanan dan Kepatuhan HAM Munafrizal Manan, 15 Desember 2025); pemulihan itu meliputi antara lain bantuan perumahan, bantuan sosial, pendidikan, dan ibadah haji, dan baru dapat disalurkan setelah revisi Inpres ditandatangani. Dalam rapat yang sama, Pigai juga menyoroti minimnya koordinasi lintas kementerian: menurutnya, selama dua tahun tiga bulan masa kepemimpinannya, Kementerian HAM, Kementerian Hukum, dan Kementerian Imigrasi tidak pernah diundang rapat koordinasi oleh Kemenko Kumham Imipas.
 
 [Inferensi: dua jalur 2026 — kelompok kerja yudisial untuk 13 kasus dan revisi Inpres non-yudisial untuk 12 peristiwa — menunjukkan pemerintah memisahkan penyelesaian yudisial dan pemulihan korban, tetapi keduanya masih tertahan di tahap koordinasi antarlembaga: pokja ditolak Komnas HAM, draf Inpres menunggu tanda tangan Presiden.]
@@ -158,6 +168,9 @@ Di jalur non-yudisial, Kementerian HAM telah merampungkan draf revisi Inpres No.
 - **Tim khusus 13 kasus HAM berat (9 Nov 2026):** dibentuk Kemenko Kumham Imipas bersama Kejaksaan Agung, dipimpin Otto Hasibuan; Yusril: baru 4 dari 17 kasus disidangkan (RCTI+/iNews).
 - **Komnas HAM (9 Nov 2026):** menolak bergabung dengan kelompok kerja 13 kasus; Yusril: tim tidak campuri independensi Komnas HAM-Kejagung (Majalah Nusantara; ANTARA via Lapor).
 - **Kementerian HAM (17 Nov 2026):** draf revisi Inpres pemulihan korban 12 peristiwa selesai dan menunggu tanda tangan Presiden; ~7.000 korban teridentifikasi, ~600 sudah dipulihkan (Penadata; Teras Jakarta; ANTARA).
+- **Kemenko Kumham Imipas (9 Nov 2026):** "Percepat Penyelesaian Pelanggaran HAM yang Berat, Menko Yusril Dorong Pembentukan Pokja" — sumber primer pembentukan pokja; opsi supervisi Kejagung atas penyelidikan Komnas HAM.
+- **Daftar lengkap 13 kasus (9 Nov 2026):** 1965–1966, Petrus, Talangsari, Rumoh Geudong, Pos Sattis, Penghilangan Paksa 1997–1998, Kerusuhan Mei 1998, Trisakti/Semanggi I–II, Dukun Santet 1998–1999, Simpang KKA, Wasior 2001, Jambu Keupok, Wamena (iNews/RCTI+).
+- **Mafirion Syamsuddin Rogo, Komisi XIII DPR (13 Nov 2026):** penolakan Komnas HAM bergabung pokja dinilai "kurang tepat" (Fraksi PKB DPR RI).
 - **Keppres No. 64 Tahun 1971:** Perombakan Kabinet Pembangunan I (9 Sep 1971; Panggabean pindah ke Menneg/Wakil Panglima ABRI, Soemitro menjadi Pangkopkamtib).
 - **Sudomo (1983):** *Kebijaksanaan dan Langkah-langkah Kopkamtib dalam Pemulihan Keamanan Nasional*.
 - **Harold Crouch (1978):** *The Army and Politics in Indonesia* — Analisis kelembagaan Kopkamtib dalam politik militer Orde Baru.
@@ -171,3 +184,4 @@ Di jalur non-yudisial, Kementerian HAM telah merampungkan draf revisi Inpres No.
 - **Koreksi daftar Pangkopkamtib (2026-11-10):** Maraden Panggabean (1969–1971) sebelumnya hilang dari tabel; periode Soeharto pertama dan Soemitro juga dikoreksi dari "1965–1973" dan "1973–1974" menjadi 1965–1969 dan 1971–1974.
 - **Varian tanggal (belum diputuskan):** Wikipedia bahasa Inggris memakai tanggal berbeda untuk pergantian Pangkopkamtib (mis. Panggabean s.d. 27 Maret 1973; Soemitro 27 Maret 1973–28 Januari 1974). Bukti susunan kabinet memperkuat versi yang dipakai halaman ini untuk pergantian pertama: Keppres No. 64 Tahun 1971 (9 September 1971, dilantik 11 September 1971) merombak Kabinet Pembangunan I — Panggabean pindah menjadi Menteri Negara Pembantu Penertiban Hankam merangkap Wakil Panglima ABRI, dan Soemitro menjadi Pangkopkamtib. Adapun tanggal 27 Maret 1973 pada varian lain bertepatan dengan berakhirnya Kabinet Pembangunan I, dan Soemitro tercatat kembali sebagai Pangkopkamtib dalam Kabinet Pembangunan II sejak 4 April 1973 — sehingga varian itu kemungkinan mencampuradukkan tanggal kabinet dengan tanggal komando. Untuk ujung masa jabatan Soemitro, 28 Januari 1974 kemungkinan mencatat tanggal pengunduran dirinya, sedangkan 2 Maret 1974 adalah tanggal formalisasi pengambilalihan lewat Keppres No. 9 Tahun 1974; halaman ini memakai tanggal formalisasi. Varian ini tetap dicatat di sini sampai ada Keppres pengangkatan sebagai sumber primer yang memastikan.
 - **Skala Litsus:** halaman ini tidak menulis angka total orang yang dilitsus karena tidak ditemukan angka total dari sumber bereputasi; yang ada hanya konteks jumlah PNS (1,6 juta pada 1974; sekitar 3 juta pada 2003), yang bukan jumlah orang yang dilitsus.
+- **Tindak lanjut pokja (2026-12-02):** hingga 2 Desember 2026 tidak ditemukan laporan publik tentang rapat lanjutan atau hasil kerja pokja setelah pembentukan 9 November 2026; statusnya tetap "dibentuk, belum ada kabar kerja". Pernyataan Pigai soal "7.000 korban segera dipulihkan begitu revisi Inpres diteken" berasal dari 22 Oktober 2026 (ANTARA) — substansinya sudah tercakup dalam entri RDP 17 November 2026 di atas, bukan fakta baru.
