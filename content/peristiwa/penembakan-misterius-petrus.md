@@ -2,8 +2,8 @@
 title: "Penembakan Misterius (Petrus) 1982–1985"
 description: "Operasi Pemberantasan Kejahatan (1982–1985): penindakan tegas terhadap preman dan residivis yang menurunkan kriminalitas jalanan secara drastis — dengan metode di luar proses peradilan yang oleh Komnas HAM (2012) dikategorikan pelanggaran HAM berat masa lalu."
 date: 1982-08-01
-updated: 2026-11-26
-last_updated: "2026-11-26"
+updated: 2026-12-03
+last_updated: "2026-12-03"
 entity_type: peristiwa
 entity_id: "penembakan-misterius-petrus"
 aliases:
@@ -53,6 +53,9 @@ sumber:
   - url: https://mohammadidris.id/pigai-koordinasi-ham-inpres-korban/
     judul: "Mohammad Idris (19 Nov 2026), 'Pigai Soroti Koordinasi HAM dan Siapkan Inpres Pemulihan Korban' — RDP Komisi XIII DPR 17–18 Nov 2026: draf revisi Inpres 2/2023 tinggal menunggu tanda tangan Presiden [TERVERIFIKASI 2026-11-26]"
     tanggal: 2026-11-26
+  - url: https://jejakharian.com/berita/502.html
+    judul: "Menteri HAM Tegaskan Hak 7.000 Korban Pelanggaran HAM Berat Akan Segera Dipulihkan (Jejak Harian, mengutip ANTARA, 21 Oktober 2026) — ~7.000 korban teridentifikasi Komnas HAM, baru ~600 sudah menerima pemulihan; pemulihan menunggu revisi Inpres 2/2023 diteken [TERVERIFIKASI 2026-12-03]"
+    tanggal: 2026-12-03
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -90,7 +93,7 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 | **Metode Eksekusi** | Penjemputan paksa malam hari, penembakan jarak dekat, jeratan tali di leher | Jenazah dibungkus karung goni, dimasukkan kardus, atau dibuang di ruang terbuka |
 | **Kriteria Target** | Mantan narapidana (residivis), anggota geng pemuda, orang bertato | Daftar inventarisasi intelijen Kodim dan Kepolisian (Operasi Kilat) |
 | **Pengakuan Resmi** | Presiden Soeharto mengakui operasi ini sebagai *shock therapy* | Buku otobiografi *Pikiran, Ucapan, dan Tindakan Saya* (1989) |
-| **Status Hukum Terkini** | Dinyatakan sebagai Pelanggaran HAM Berat Masa Lalu | Penyelidikan Pro-Justisia Komnas HAM (2012); 11 Januari 2023 Presiden Joko Widodo mengakui Petrus sebagai satu dari 12 pelanggaran HAM berat masa lalu; penyelesaian non-yudisial lewat Inpres No. 2 Tahun 2023, pemulihan hak korban dijadwalkan 2024 |
+| **Status Hukum Terkini** | Dinyatakan sebagai Pelanggaran HAM Berat Masa Lalu | Penyelidikan Pro-Justisia Komnas HAM (2012); 11 Januari 2023 Presiden Joko Widodo mengakui Petrus sebagai satu dari 12 pelanggaran HAM berat masa lalu; penyelesaian non-yudisial lewat Inpres No. 2 Tahun 2023, pemulihan hak korban dijadwalkan 2024 — per data KemenHAM (Desember 2025, ditegaskan Pigai 21 Oktober 2026) baru sekitar 600 dari sekitar 7.000 korban teridentifikasi yang sudah menerima pemulihan |
 
 ## Dua sudut pandang
 
@@ -133,6 +136,9 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 ### 2025-02-14
 - Wakil Menteri HAM Mugianto Sipin menyatakan pemerintahan Presiden Prabowo Subianto akan melanjutkan pemulihan hak korban dan keluarga korban 13 kasus pelanggaran HAM berat yang dirintis Presiden Jokowi, dengan Keppres dan Inpres baru sebagai dasar hukumnya.
 
+### 2026-10-21
+- Menteri HAM Natalius Pigai menyatakan sekitar 7.000 korban pelanggaran HAM berat telah teridentifikasi oleh Komnas HAM dan pemulihan hak mereka menunggu revisi Inpres No. 2 Tahun 2023 ditandatangani Presiden, setelah verifikasi penerima manfaat terlebih dahulu; menurut data KemenHAM, baru sekitar 600 korban yang sudah menerima pemulihan (angka dari peluncuran Peta Jalan Menuju Penyelesaian Kasus-Kasus Pelanggaran HAM yang Berat di Masa Lalu, 15 Desember 2025). Bantuan pemulihan bagi korban Petrus — satu dari 12 peristiwa yang diakui — melibatkan lintas kementerian/lembaga (perumahan, bantuan sosial, pendidikan, hingga ibadah haji). (ANTARA, 21 Oktober 2026.)
+
 ### 2026-11-09
 - Pemerintah membentuk kelompok kerja lintas lembaga yang dipimpin Wakil Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Otto Hasibuan untuk mengurai hambatan penanganan 13 kasus dugaan pelanggaran HAM berat masa lalu — termasuk penembakan misterius — yang berkasnya tertahan antara penyelidikan Komnas HAM dan penyidikan Kejaksaan Agung. Menurut Menko Kumham Imipas Yusril Ihza Mahendra, 4 dari 17 kasus sudah diproses melalui pengadilan, sedangkan 13 lainnya belum menemukan titik terang.
 - Salah satu opsi yang dikaji pokja, menurut Otto Hasibuan, adalah pelibatan personel Kejaksaan Agung sebagai supervisor dalam penyelidikan Komnas HAM, agar aspek pembuktian, kriminologi, dan penafsiran kualifikasi pelanggaran HAM berat terpenuhi sejak tahap penyelidikan. Rapat 9 November itu tidak mengumumkan tenggat kerja maupun target jumlah perkara untuk pokja.
@@ -164,6 +170,7 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 - **Kemenko Kumham Imipas (9 November 2026), "Percepat Penyelesaian Pelanggaran HAM yang Berat, Menko Yusril Dorong Pembentukan Pokja"** — https://kumham-imipas.go.id/ruang-berita/berita-list/percepat-penyelesaian-pelanggaran-ham-yang-berat-menko-yusril-dorong-pembentukan-pokja — sumber primer pembentukan pokja 9 November 2026; opsi supervisi Kejagung atas penyelidikan Komnas HAM; 4 dari 17 kasus sudah diadili (Timor Timur, Tanjung Priok, Abepura, Paniai).
 - **IndoWarta (10 November 2026), "Rakor Menteri soal HAM Berat: 13 Peristiwa Belum Tuntas, Pokja Baru Dibentuk"** — https://indowarta.com/107627-rakor-menteri-soal-ham-berat-13-peristiwa-belum-tuntas-pokja-baru-dibentuk — rapat 9 November tidak mengumumkan tenggat kerja maupun target jumlah perkara pokja.
 - **Mohammad Idris (19 November 2026), "Pigai Soroti Koordinasi HAM dan Siapkan Inpres Pemulihan Korban"** — https://mohammadidris.id/pigai-koordinasi-ham-inpres-korban/ — RDP Komisi XIII DPR 17–18 November 2026: draf revisi Inpres 2/2023 tinggal menunggu tanda tangan Presiden; posisi Pigai soal 12 kasus era Jokowi; keluhan minim koordinasi Menko.
+- **ANTARA (21 Oktober 2026), via Jejak Harian, "Menteri HAM Tegaskan Hak 7.000 Korban Pelanggaran HAM Berat Akan Segera Dipulihkan"** — https://jejakharian.com/berita/502.html — Pigai: sekitar 7.000 korban teridentifikasi Komnas HAM, baru sekitar 600 sudah menerima pemulihan; pemulihan menunggu revisi Inpres 2/2023 ditandatangani Presiden; penerima manfaat diverifikasi terlebih dahulu (diakses 3 Desember 2026).
 - **Kontras (2002), hitungan korban tewas terdokumentasi — dikutip dalam makalah FH Universitas Palangka Raya (2023)** — https://id.scribd.com/document/699674355/Makalah-Ham-Sevita-1 — 532 tewas (1983), 107 (1984), 74 (1985).
 - **David Bourchier (1990):** *Crime, Law and State Authority in Indonesia* dalam *State and Civil Society in Indonesia* (ed. Arief Budiman, Monash Papers on Southeast Asia No. 22, hlm. 177–212).
 - **Julius Pour (1993):** *Benny Moerdani: Profil Prajurit Negarawan* (Yayasan Kejuangan Panglima Besar Sudirman).
@@ -177,4 +184,4 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 ## Catatan presisi
 - **Motif Politik Pemilu 1982:** Sejumlah sejarawan politik menemukan bukti bahwa sebelum dihabisi pada 1983, kelompok-kelompok preman dan gali di kota-kota besar (seperti kelompok Bapora dan Ali Sadikin supporters) sempat dimanfaatkan oleh faksi militer dan partai politik selama masa kampanye Pemilu 1982. Pembersihan massal ini juga berfungsi menyingkirkan elemen massa liar bersenjata yang sulit dikendalikan oleh hierarki komando ABRI.
 - **Hitungan korban yang terdokumentasi:** Kontras (2002) mencatat korban tewas Petrus di seluruh Indonesia sebanyak 532 orang pada 1983, 107 orang pada 1984, dan 74 orang pada 1985 — total 713 korban yang terdokumentasi namanya. Angka ini jauh lebih kecil daripada estimasi 2.000–10.000 di atas karena hanya menghitung kasus yang berhasil didokumentasikan; selisihnya menunjukkan besarnya ketidakpastian data, bukan kesalahan salah satu pihak.
-- **Ditolak/ditunda (2026-11-26):** pertemuan atau rapat lanjutan pokja setelah 9 November 2026 (tidak ditemukan laporan hingga 26 November 2026); tanggal penandatanganan revisi Inpres 2/2023 (masih menunggu, per 18 November 2026); daftar lengkap 13 kasus versi satu media yang memasukkan Tanjung Priok dan Timor Timur ke dalam 13 (bertentangan dengan pernyataan Yusril bahwa keempatnya sudah diadili — halaman tidak menulis daftar lengkap).
+- **Ditolak/ditunda (2026-12-03):** pertemuan atau rapat lanjutan pokja setelah 9 November 2026 (tidak ditemukan laporan hingga 3 Desember 2026); tanggal penandatanganan revisi Inpres 2/2023 (masih menunggu, per 3 Desember 2026 — belum ada kabar penandatanganan); daftar lengkap 13 kasus versi satu media yang memasukkan Tanjung Priok dan Timor Timur ke dalam 13 (bertentangan dengan pernyataan Yusril bahwa keempatnya sudah diadili — halaman tidak menulis daftar lengkap).
