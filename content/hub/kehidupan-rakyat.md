@@ -2,8 +2,8 @@
 title: "Kehidupan Rakyat dan Pembangunan Sosial"
 description: "Dinamika kehidupan masyarakat bawah era Orde Baru: Revolusi Hijau pedesaan, program Keluarga Berencana, SD Inpres, Transmigrasi massal, dan pengendalian perburuhan 1969–1998."
 date: 1969-04-01
-updated: 2026-11-28
-last_updated: "2026-11-28"
+updated: 2026-12-06
+last_updated: "2026-12-06"
 entity_type: topik
 entity_id: "kehidupan-rakyat"
 aliases:
@@ -65,6 +65,21 @@ sumber:
   - url: https://undip.ac.id/post/60645/gelar-karya-ekspedisi-patriot-undip-2026-senggi-keerom-papua.html
     judul: "Gelar Karya dan Festival Budaya Ekspedisi Patriot UNDIP di Senggi — UNDIP (21 Nov 2026)"
     tanggal: 2026-11-28
+  - url: https://www.ipb.ac.id/news/index/2026/12/sebanyak-20-tim-ekspedisi-patriot-ipb-paparkan-capaian-dan-rekomendasi-pengembangan-kawasan-transmigrasi-papua/
+    judul: "20 Tim Ekspedisi Patriot IPB Paparkan Capaian dan Rekomendasi Pengembangan Kawasan Transmigrasi Papua — IPB University (2 Des 2026)"
+    tanggal: 2026-12-06
+  - url: https://itb.ac.id/berita/perluas-akses-air-bersih-ke-fasilitas-umum-di-papua-tim-13-ekspedisi-patriot-itb-resmikan-pilot-project-air-bersih-di-kawasan-transmigrasi-lereh/64035
+    judul: "Tim 13 Ekspedisi Patriot ITB Resmikan Pilot Project Air Bersih di Kawasan Transmigrasi Lereh — ITB (3 Des 2026)"
+    tanggal: 2026-12-06
+  - url: https://spkep-spsi.org/r-abdullah-koordinator-tim-kajian-koalisi-besar-perjuangan-buruh-indonesia-rekomendasikan-revisi-4-pp-dan-pembentukan-4-pp-baru-pelaksanaan-uu-pelindungan-ketenagakerjaan/
+    judul: "FGD Visualisasi UU Pelindungan Ketenagakerjaan di Kemnaker (2–4 Des 2026); rekomendasi revisi 4 PP + 4 PP baru — FSP KEP SPSI"
+    tanggal: 2026-12-06
+  - url: https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence
+    judul: "Myra Mentari Abubakar, 'Indonesia's National Hero titles and the politics of unresolved violence' — Lowy Institute, The Interpreter (6 Nov 2026)"
+    tanggal: 2026-12-06
+  - url: https://arasvara.id/news/2026/12/04/data-kemiskinan-kabupaten-kota-2026-bps/amp
+    judul: "BPS: Data dan Informasi Kemiskinan Kabupaten/Kota 2026 (terbit 24 Nov 2026) — 268 dari 514 kab/kota di atas rata-rata nasional — Arasvara (4 Des 2026)"
+    tanggal: 2026-12-06
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -127,7 +142,7 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 - Dua lembaga warisan program sosial Orde Baru naik status dalam Kabinet Merah Putih: BKKBN menjadi Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN (Perpres No. 180 & 181 Tahun 2024), dipimpin Wihaji yang merangkap Kepala BKKBN; dan Kementerian Transmigrasi berdiri kembali sebagai kementerian tersendiri (Perpres No. 172 Tahun 2024), dipimpin M. Iftitah Sulaiman, setelah sejak 2014 melebur dalam Kementerian Desa, PDT, dan Transmigrasi.
 
 ### 2025-11-10
-- Marsinah dianugerahi gelar Pahlawan Nasional (Keppres No. 116/TK/2025) — keputusan yang sama yang menganugerahkan gelar kepada Soeharto. Menteri Sekretaris Negara Prasetyo Hadi menyatakan pemberian gelar tidak berkaitan dengan penyelidikan kasus pembunuhannya, dan pemerintah belum berencana melanjutkan penyelidikan. Komnas HAM (Ketua Anis Hidayah) menilai negara masih berutang keadilan atas kasus ini; pada Mei 2026, sayap perempuan Partai Buruh (Suara Marsinah) kembali mendesak negara membuka penyelidikan kasus Marsinah sebagai kejahatan terhadap kemanusiaan.
+- Marsinah dianugerahi gelar Pahlawan Nasional (Keppres No. 116/TK/2025) — keputusan yang sama yang menganugerahkan gelar kepada Soeharto. Menteri Sekretaris Negara Prasetyo Hadi menyatakan pemberian gelar tidak berkaitan dengan penyelidikan kasus pembunuhannya, dan pemerintah belum berencana melanjutkan penyelidikan. Komnas HAM (Ketua Anis Hidayah) menilai negara masih berutang keadilan atas kasus ini; pada Mei 2026, sayap perempuan Partai Buruh (Suara Marsinah) kembali mendesak negara membuka penyelidikan kasus Marsinah sebagai kejahatan terhadap kemanusiaan. Komnas HAM menolak mengklasifikasi kasus ini sebagai pelanggaran HAM berat — komisi itu menyatakan berkas penyelidikannya tahun 2013 hilang — dan menurut KUHP lama penuntutan pembunuhan sudah kedaluwarsa pada 2011; hanya reklasifikasi sebagai pelanggaran HAM berat yang dapat membukanya kembali (Lowy Institute, 6 November 2026). Presiden Prabowo meresmikan Museum Marsinah di Nganjuk pada 16 Mei 2026 dan mengakui adanya kolusi aparat keamanan dengan pengusaha di balik kematian Marsinah.
 
 ### 2026-02-12
 - Peraturan Menteri Keuangan No. 7 Tahun 2026 tentang Pengelolaan Dana Desa Tahun Anggaran 2026 (ditetapkan 9 Februari 2026, diundangkan 12 Februari 2026) menetapkan pagu Dana Desa 2026 sebesar Rp60,57 triliun — Rp59,57 triliun alokasi formula dan Rp1 triliun insentif desa — turun dari Rp71 triliun pada 2025. Sebesar 58,03% dari pagu (Rp34,57 triliun) dialokasikan untuk mendukung Koperasi Desa/Kelurahan Merah Putih (KDMP).
@@ -141,6 +156,13 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 ### 2026-10-28
 - UU No. 27 Tahun 2026 tentang Pelindungan Ketenagakerjaan diundangkan dan mulai berlaku — tindak lanjut Putusan MK No. 168/PUU-XXI/2023 yang memerintahkan UU ketenagakerjaan terpisah dari UU Cipta Kerja. UU ini (313 pasal, 23 bab) mencabut UU No. 13 Tahun 2003 dan klaster ketenagakerjaan UU No. 6 Tahun 2023; antara lain mewajibkan pengusaha menyediakan dana cadangan pesangon (Pasal 253, dikelola lembaga pemerintah, kecuali usaha mikro dan kecil) dan memerintahkan peraturan pelaksanaan ditetapkan paling lama satu tahun sejak pengundangan.
 
+### 2026-12-02
+- Dua puluh Tim Ekspedisi Patriot IPB University yang bertugas di kawasan transmigrasi Papua memaparkan capaian dan rekomendasi pengembangan kawasan serta menyerahkan laporan akhir, menandai berakhirnya masa penugasan mereka (IPB University, 2 Desember 2026).
+- Kementerian Ketenagakerjaan menggelar *Focus Group Discussion* Visualisasi UU Pelindungan Ketenagakerjaan (2–4 Desember 2026); Koalisi Besar Perjuangan Buruh merekomendasikan revisi empat Peraturan Pemerintah yang ada (PP 34/2021, 35/2021, 36/2021, 37/2021) dan pembentukan empat PP baru — UU No. 27 Tahun 2026 mengamanatkan 62 pasal diatur dengan PP dan 21 pasal dengan Permen; peraturan pelaksanaan harus ditetapkan paling lambat 28 Oktober 2027.
+
+### 2026-12-03
+- Tim 13 Ekspedisi Patriot ITB meresmikan *pilot project* pipanisasi air bersih di Kampung Bumi Sahaja (SP 2), Kawasan Transmigrasi Lereh, Distrik Yapsi, Kabupaten Jayapura — peresmian dilakukan 14 November 2026; air sumur bor dialirkan ke enam fasilitas umum (puskesmas pembantu, balai kampung, TK, PAUD, Polsek, masjid) sebagai implementasi awal Masterplan Pengembangan Infrastruktur Air Bersih Lereh (ITB, 3 Desember 2026).
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Pemrakarsa utama program Inpres (SD Inpres, Pasar Inpres, Jalan Inpres) dan tokoh sentral di balik penghargaan kependudukan PBB (*UN Population Award* 1989).
 - **Haryono Suyono** — Kepala BKKBN terlama (1983–1998) yang memimpin orkestrasi kampanye sosial KB hingga ke tingkat desa.
@@ -151,6 +173,11 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 ## Sumber
 - **BPS & BKKBN (1998):** *Tiga Puluh Tahun Gerakan KB di Indonesia* — Data statistik kependudukan dan fertilitas nasional.
 - **Esther Duflo (2001):** *Schooling and Labor Market Consequences of School Construction in Indonesia* — Riset peraih Nobel Ekonomi mengenai dampak ekonomi program SD Inpres 1973–1978.
+- **Tim Ekspedisi Patriot Papua (Des 2026):** 20 tim IPB paparkan capaian & rekomendasi, penugasan berakhir — https://www.ipb.ac.id/news/index/2026/12/sebanyak-20-tim-ekspedisi-patriot-ipb-paparkan-capaian-dan-rekomendasi-pengembangan-kawasan-transmigrasi-papua/ ; pilot project air bersih Tim 13 ITB di Lereh (peresmian 14 Nov 2026, diberitakan 3 Des 2026) — https://itb.ac.id/berita/perluas-akses-air-bersih-ke-fasilitas-umum-di-papua-tim-13-ekspedisi-patriot-itb-resmikan-pilot-project-air-bersih-di-kawasan-transmigrasi-lereh/64035
+- **Peraturan pelaksanaan UU Pelindungan Ketenagakerjaan (Des 2026):** FGD Kemnaker 2–4 Des 2026; rekomendasi revisi 4 PP + 4 PP baru; 62 pasal amanatkan PP, 21 pasal amanatkan Permen — https://spkep-spsi.org/r-abdullah-koordinator-tim-kajian-koalisi-besar-perjuangan-buruh-indonesia-rekomendasikan-revisi-4-pp-dan-pembentukan-4-pp-baru-pelaksanaan-uu-pelindungan-ketenagakerjaan/ ; tenggat peraturan pelaksanaan 28 Okt 2027 — https://www.nortonrosefulbright.com/en/insights/publications/2026/11/indonesia-s-new-manpower-law
+- **Marsinah (Lowy Institute, 6 Nov 2026):** Myra Mentari Abubakar, "Indonesia's National Hero titles and the politics of unresolved violence" — Komnas HAM tolak reklasifikasi & berkas 2013 hilang; kedaluwarsa 2011; Museum Marsinah diresmikan 16 Mei 2026 — https://www.lowyinstitute.org/the-interpreter/indonesia-s-national-hero-titles-and-the-politics-of-unresolved-violence
+- **BPS, *Data dan Informasi Kemiskinan Kabupaten/Kota 2026* (terbit 24 Nov 2026):** 268 dari 514 kab/kota di atas rata-rata nasional 8,07%; tertinggi Intan Jaya 43,74%, terendah Denpasar 1,73% — https://arasvara.id/news/2026/12/04/data-kemiskinan-kabupaten-kota-2026-bps/amp
+- **Gini Maret 2026 & data kemiskinan September 2026:** rasio gini 0,368 (naik dari 0,363, September 2025) — https://marketdaily.id/ekspor-meningkat-mengapa-kesejahteraan-belum-merata/ ; data kemiskinan September 2026 belum dirilis BPS hingga awal Desember 2026 — https://www.newswld.com/fact-check/fact-check-palace-s-poverty-and-jobs-figures-hold-but-job-quality
 - **BPS (2025):** *Tingkat Kemiskinan Kembali Menurun* — Kemiskinan Maret 2025: 8,47% (23,85 juta jiwa); September 2025: 8,25% (23,36 juta jiwa) — https://www.bps.go.id/id/news/2025/07/25/731/tingkat-kemiskinan-kembali-menurun.html
 - **UU No. 3 Tahun 2024 & PMK No. 108 Tahun 2024:** Perubahan masa jabatan kepala desa (8 tahun, maks. 2 periode) dan Dana Desa 2025 Rp71 triliun — http://peraturan.bpk.go.id/Details/283617/uu-no-3-tahun-2024
 - **Perpres No. 180 & 181 Tahun 2024 / Perpres No. 172 Tahun 2024:** BKKBN menjadi Kementerian Kependudukan dan Pembangunan Keluarga; Kementerian Transmigrasi berdiri kembali — https://fisip.unair.ac.id/fisip-statement-kabinet-merah-putih-putuskan-bangun-kementerian-kependudukan-dan-pembangunan-keluarga/ ; https://www.transmigrasi.go.id/profil/tentang/
@@ -166,5 +193,5 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 ## Catatan presisi
 - **Dua Sisi Revolusi Hijau:** Peningkatan panen padi melipatgandakan ketersediaan kalori nasional. Menurut para peneliti, perubahan ini juga menggeser peran buruh tani perempuan yang sebelumnya bekerja memotong padi dengan alat tradisional ani-ani (tergantikan oleh sistem tebasan dan sabit), dan ratusan varietas padi lokal Nusantara hilang.
 - **Beban Utang Transmigrasi:** Program Transmigrasi didanai dengan pinjaman lunak Bank Dunia. Di beberapa wilayah sasaran (seperti Riau, Kalimantan Barat, dan Papua), proyek mengalami persoalan ketidakcocokan lahan gambut, kegagalan infrastruktur jalan, dan ketegangan hak ulayat dengan masyarakat adat setempat.
-- **Kemiskinan kini (BPS):** Tingkat kemiskinan Maret 2025 tercatat 8,47% (23,85 juta jiwa), turun menjadi 8,25% (23,36 juta jiwa) pada September 2025 — angka terendah dalam dua dekade terakhir menurut BPS. [Inferensi: penurunan ini melanjutkan tren jangka panjang sejak era Orde Baru, tetapi tidak dengan sendirinya membuktikan pemerataan — ketimpangan (gini 0,363 pada September 2025) dan kelompok rentan miskin tetap menjadi catatan.]
+- **Kemiskinan kini (BPS):** Tingkat kemiskinan Maret 2026 tercatat 8,07% (22,93 juta jiwa), turun dari 8,47% (Maret 2025) dan 8,25% (September 2025) — angka terendah dalam dua dekade terakhir menurut BPS. Publikasi BPS *Data dan Informasi Kemiskinan Kabupaten/Kota 2026* (terbit 24 November 2026, data Susenas Maret 2026) mencatat 268 dari 514 kabupaten/kota memiliki persentase penduduk miskin di atas rata-rata nasional — tertinggi Kabupaten Intan Jaya (Papua Tengah) 43,74%, terendah Kota Denpasar 1,73%. Data kemiskinan September 2026 belum dirilis BPS hingga awal Desember 2026. [Inferensi: penurunan ini melanjutkan tren jangka panjang sejak era Orde Baru, tetapi tidak dengan sendirinya membuktikan pemerataan — ketimpangan (gini 0,368 pada Maret 2026, naik dari 0,363 pada September 2025) dan kelompok rentan miskin tetap menjadi catatan.]
 - **Tanggal Inpres 10/1973:** Tanggal persis Inpres No. 10 Tahun 1973 (pernah ditulis 18 Oktober 1973 di halaman ini) belum terverifikasi di sumber mana pun dan menunggu teks Inpres; halaman ini memakai tahun 1973 saja.
