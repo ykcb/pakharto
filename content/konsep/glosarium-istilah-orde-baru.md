@@ -2,8 +2,8 @@
 title: "Glosarium Istilah Orde Baru"
 description: "Empat konsep inti Orde Baru — Trilogi Pembangunan, Stabilitas Nasional, Demokrasi Pancasila, dan Dwifungsi ABRI — yang sebelumnya berdiri sebagai halaman-halaman pendek, dikumpulkan dalam satu glosarium."
 date: 2026-11-06
-updated: 2026-11-23
-last_updated: "2026-11-23"
+updated: 2026-12-09
+last_updated: "2026-12-09"
 entity_type: konsep
 entity_id: "glosarium-istilah-orde-baru"
 aliases:
@@ -111,13 +111,25 @@ sumber:
   - url: https://jdih.mkri.id/produk-hukum/putusan?page=2
     judul: "Putusan MK 381/PUU-XXIV/2026 (12 Nov 2026, frasa 'jabatan tertentu' UU TNI) — JDIH MK"
     tanggal: 2026-11-23
+  - url: https://en.mkri.id/news/details/2026-11-26/Provision_on_Military_Personnel_in_Civil_Service_Challenged_Again
+    judul: "Provision on Military Personnel in Civil Service Challenged Again — perkara 434/PUU-XXIV/2026, sidang pendahuluan 26 Nov 2026 (Mahkamah Konstitusi) [TERVERIFIKASI PRIMER 2026-12-09]"
+    tanggal: 2026-12-09
+  - url: https://tracking.mkri.id/index.php?page=web.TrackPerkara&id=434%2FPUU-XXIV%2F2026
+    judul: "Tracking Perkara 434/PUU-XXIV/2026 — penyerahan perbaikan permohonan 8 Des 2026, sidang perbaikan dijadwalkan 9 Des 2026 pukul 13.00 WIB (MKRI) [TERVERIFIKASI PRIMER 2026-12-09]"
+    tanggal: 2026-12-09
+  - url: https://seputarfakta.com/seputar-kaltim/kodim-0913-ppu-kawal-percepatan-kdkmp-37-gerai-sudah-terbangun-dilengkapi-kendaraan-distribusi-23493
+    judul: "Kodim 0913/PPU kawal percepatan KDKMP — kunci kendaraan distribusi dipegang Babinsa (7 Des 2026) [TERVERIFIKASI 2026-12-09]"
+    tanggal: 2026-12-09
+  - url: https://www.beritapelitakarawang.com/2026/11/pangdam-tegaskan-tni-hanya-dampingi.html
+    judul: "Pangdam I/BB: TNI hanya mendampingi, pengelolaan Koperasi Merah Putih tanggung jawab warga (30 Nov 2026) [TERVERIFIKASI 2026-12-09]"
+    tanggal: 2026-12-09
 ---
 
 Empat konsep inti Orde Baru ini sebelumnya berdiri sebagai halaman-halaman pendek. Karena masing-masing hanya satu-dua paragraf definisi, mereka dikumpulkan di sini dalam satu glosarium — isinya utuh, tanpa ada yang dibuang.
 
 Konsep lain yang lebih panjang tetap punya halaman sendiri: [[konsep/asas-tunggal-pancasila|Asas Tunggal Pancasila]], [[konsep/floating-mass|Floating Mass (Massa Mengambang)]], dan [[konsep/kkn|KKN (Korupsi, Kolusi, dan Nepotisme)]].
 
-Tiga istilah lain yang berulang di banyak halaman — GBHN, PJP, dan rangkaian Bimas–Inmas–Insus — ikut dicatat di sini (ditambahkan 15 November 2026). Istilah-istilah lain yang muncul dari halaman lain — KORPRI, Opsus, HKTI & KUD, Litsus, Bakorstanas, dan Babinsa — ditambahkan 23 November 2026; bagian GBHN diperbarui dengan wacana PPHN 2026 dan bagian Dwifungsi dengan putusan MK atas UU TNI 3/2025.
+Tiga istilah lain yang berulang di banyak halaman — GBHN, PJP, dan rangkaian Bimas–Inmas–Insus — ikut dicatat di sini (ditambahkan 15 November 2026). Istilah-istilah lain yang muncul dari halaman lain — KORPRI, Opsus, HKTI & KUD, Litsus, Bakorstanas, dan Babinsa — ditambahkan 23 November 2026; bagian GBHN diperbarui dengan wacana PPHN 2026 dan bagian Dwifungsi dengan putusan MK atas UU TNI 3/2025. Pembaruan 9 Desember 2026: perkara 434/PUU-XXIV/2026 soal pembinaan karier prajurit di jabatan sipil (bagian Dwifungsi) dan peran pendampingan Babinsa pada Koperasi Desa/Kelurahan Merah Putih (bagian Babinsa).
 
 ## Trilogi Pembangunan
 
@@ -212,6 +224,7 @@ Dwifungsi ABRI memungkinkan perwira militer mengisi jabatan sipil di pemerintaha
 - Menjadi landasan penetapan Soeharto sebagai presiden dan pengaturan stabilitas nasional.
 - Setelah Reformasi 1998, dwifungsi dihapus secara formal: TAP MPR No. VI/MPR/2000 memisahkan TNI dan Polri, TAP MPR No. VII/MPR/2000 menetapkan TNI sebagai alat pertahanan negara, dan UU No. 34 Tahun 2004 tentang TNI menegaskan TNI hanya berfungsi sebagai alat pertahanan (Pasal 5). Namun pengaruh dwifungsi masih terasa dalam politik praktis — dan pada Maret 2025 revisi UU TNI (UU No. 3 Tahun 2025) kembali memperluas jabatan sipil yang dapat diisi perwira aktif, yang dikritik sejumlah pengamat sebagai kembalinya dwifungsi dalam bentuk baru.
 - **Uji materi UU TNI 3/2025 di MK (2025–2026).** Serangkaian permohonan uji materi terhadap revisi UU TNI — terutama Pasal 47 tentang penempatan prajurit aktif di jabatan sipil — berguguran di Mahkamah Konstitusi karena alasan formil: Putusan 178/PUU-XXIV/2026 (29 Juni 2026; permohonan Syamsul Jahidin dkk. dinyatakan tidak dapat diterima karena kabur) dan Putusan 381/PUU-XXIV/2026 (12 November 2026; permohonan Lailatul Maghfiroh atas frasa "jabatan tertentu" dalam Pasal 47 ayat (3), tidak dapat diterima). Dengan demikian, sampai November 2026 MK belum pernah memeriksa substansi perluasan jabatan sipil bagi prajurit aktif itu.
+- **Perkara 434/PUU-XXIV/2026 (Pasal 47 ayat (5) UU TNI).** Dua aktivis Komunitas Demokrasi Ruang Sipil, Saras Sandriyanti dan Lisdawati Manao, menguji Pasal 47 ayat (5) UU No. 3 Tahun 2025 — pembinaan karier prajurit yang menduduki jabatan di kementerian/lembaga dilaksanakan Panglima TNI melalui koordinasi dengan pimpinan kementerian/lembaga. Menurut para pemohon, ketiadaan batasan tegas itu berpotensi menghidupkan kembali dwifungsi lewat jalur pembinaan karier: kewenangan Panglima atas pejabat di birokrasi sipil dinilai sebagai penetrasi hierarki militer yang merusak profesionalisme TNI sebagai alat pertahanan negara (Pasal 30 ayat (3) UUD 1945), dan petitumnya meminta norma itu dinyatakan inkonstitusional bersyarat kecuali dimaknai pembinaan karier sepenuhnya berdasarkan sistem merit ASN, tunduk pada hukum disiplin ASN dan peradilan umum, tanpa keterlibatan Panglima. Sidang pemeriksaan pendahuluan digelar 26 November 2026; perbaikan permohonan diserahkan 8 Desember 2026 dan sidang perbaikan dijadwalkan 9 Desember 2026 pukul 13.00 WIB (tracking MKRI, diakses 9 Desember 2026) — perkara masih berjalan, belum ada putusan, dan substansi Pasal 47 tetap belum diperiksa MK.
 
 ## GBHN
 
@@ -278,6 +291,8 @@ Setelah Reformasi, KORPRI melepaskan afiliasi politik praktis dan bertekad netra
 
 **Bintara Pembina Desa (Babinsa)** adalah bintara TNI AD di ujung rantai komando teritorial — Kodam (provinsi), Korem, Kodim (kabupaten/kota), Koramil (kecamatan), Babinsa (desa/kelurahan) — yang bertugas melaksanakan pembinaan teritorial di tingkat desa. Pada era Orde Baru, Babinsa dipakai sebagai kekuatan politik rezim di pedesaan, antara lain mengumpulkan informasi intelijen tentang warga yang diduga pembangkang politik; setelah 1998 peran politik itu perlahan dihapus dan Babinsa dikembalikan ke peran pembinaan teritorial dan kemasyarakatan.
 
+Pada 2026 Babinsa kembali tampil sebagai pendamping program ekonomi desa negara, Koperasi Desa/Kelurahan Merah Putih (KDKMP): di Penajam Paser Utara, Kodim 0913/PPU menjalankan pendampingan pembangunan dan pengawasan fasilitas KDKMP melalui satuan kewilayahan dan Babinsa, dan menurut Dandim Letkol Inf Fandy Satria Dwi Wahyuono (7 Desember 2026) kunci kendaraan distribusi koperasi — truk dan mobil 4x4/pikap — masih dipegang Babinsa sesuai perintah Kepala Staf Angkatan Darat, agar tidak ada kendaraan keluar tanpa izin; pengelolaan operasional koperasi selama dua tahun dilakukan Agrinas sebelum diserahkan kepada desa. Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa (30 November 2026) menegaskan peran TNI sebatas membantu percepatan pembangunan infrastruktur dan pendampingan — pengelolaan dan pengembangan koperasi sepenuhnya tanggung jawab masyarakat dan pengurus sipil, bukan institusi militer — dengan pendampingan TNI-Polri direncanakan satu hingga dua tahun. [Inferensi: pola ini berbeda dari peran politik Babinsa era Orde Baru — pendampingan dinyatakan terbatas waktu dan pengelolaan dinyatakan milik warga — tetapi kehadiran aparat teritorial sampai memegang kunci aset koperasi menunjukkan negara kembali memakai jaringan teritorial sebagai infrastruktur pelaksanaan program desa; apakah batas pendampingan itu bertahan dalam praktik adalah pertanyaan empiris yang belum terjawab data.]
+
 ---
 
 ## Sumber
@@ -304,3 +319,6 @@ Setelah Reformasi, KORPRI melepaskan afiliasi politik praktis dan bertekad netra
 - **"MPR Ajak UIN Jakarta Bedah Draf PPHN, Libatkan Pemuda"**, Kabar DPR (28 Oktober 2026): https://kabardpr.com/mpr-ajak-uin-jakarta-bedah-draf-pphn-libatkan-pemuda.html
 - **"Permohonan Uji UU TNI dan UU Peradilan Militer Tidak Dapat Diterima"**, Mahkamah Konstitusi RI (29 Juni 2026): https://www.mkri.id/berita/permohonan-uji-uu-tni-dan-uu-peradilan-militer-tidak-dapat-diterima-25304
 - **Putusan MK 381/PUU-XXIV/2026** (12 November 2026) — JDIH MK: https://jdih.mkri.id/produk-hukum/putusan?page=2
+- **Perkara MK 434/PUU-XXIV/2026** (Pasal 47 ayat (5) UU TNI 3/2025; pemohon Saras Sandriyanti & Lisdawati Manao; sidang pendahuluan 26 November 2026) — Mahkamah Konstitusi: https://en.mkri.id/news/details/2026-11-26/Provision_on_Military_Personnel_in_Civil_Service_Challenged_Again ; tracking perkara (penyerahan perbaikan 8 Desember 2026, sidang perbaikan dijadwalkan 9 Desember 2026): https://tracking.mkri.id/index.php?page=web.TrackPerkara&id=434%2FPUU-XXIV%2F2026
+- **Babinsa dan KDKMP Penajam Paser Utara** (7 Desember 2026; kunci kendaraan distribusi dipegang Babinsa) — Seputar Fakta: https://seputarfakta.com/seputar-kaltim/kodim-0913-ppu-kawal-percepatan-kdkmp-37-gerai-sudah-terbangun-dilengkapi-kendaraan-distribusi-23493
+- **Pangdam I/BB soal batas peran TNI di Koperasi Merah Putih** (30 November 2026) — Berita Pelita Karawang: https://www.beritapelitakarawang.com/2026/11/pangdam-tegaskan-tni-hanya-dampingi.html
