@@ -2,8 +2,8 @@
 title: "Golkar"
 description: "Golongan Karya: dari Sekretariat Bersama golongan fungsional (1964) menjadi mesin pemilu Orde Baru — menang enam kali berturut-turut 1971–1997 — lalu bertransformasi menjadi partai politik pascareformasi."
 date: 1964-10-20
-updated: 2026-11-27
-last_updated: "2026-11-27"
+updated: 2026-12-11
+last_updated: "2026-12-11"
 entity_type: topik
 entity_id: "golkar"
 aliases:
@@ -62,6 +62,18 @@ sumber:
   - url: https://indonesiaonline.co.id/golkar-somasi-said-didu-soal-penyadapan-prabowo-malah-direspons-salah-alamat-dan-salah-substansi/
     judul: "Golkar Somasi Said Didu soal Penyadapan Prabowo, Malah Direspons Salah Alamat dan Salah Substansi — Indonesia Online (11 November 2026)"
     tanggal: 2026-11-27
+  - url: https://lensa-indo.com/bahlil-usul-pilkada-lewat-dprd-di-hut-ke-62-golkar-komisi-ii-dpr-siap-mengkaji/
+    judul: "Bahlil Usul Pilkada Lewat DPRD di HUT ke-62 Golkar, Komisi II DPR Siap Mengkaji — Lensa Indo (tanggapan Bahtra Banong, 30 November 2026)"
+    tanggal: 2026-12-01
+  - url: https://portalpemilu.com/beritawawasan/berita/pilkada-melalui-dprd-kembali-menguat-golkar-pbnu-dan-pkb-sampaikan-dukungan/
+    judul: "Pilkada Melalui DPRD Kembali Menguat, Golkar, PBNU dan PKB Sampaikan Dukungan — Portal Pemilu (RDPU PBNU 1 Des 2026; PKB 5 Des 2026)"
+    tanggal: 2026-12-06
+  - url: https://lensahukum.co.id/mpr-pemilihan-wapres-dukungan-fraksi
+    judul: "MPR Siapkan Pemilihan Wapres di Tengah Peta Dukungan Fraksi — Lensa Hukum (pernyataan Doli, 9 Desember 2026; merujuk detikcom 10 Des 2026)"
+    tanggal: 2026-12-10
+  - url: https://www.posnews.co.id/amran-atau-sugiono-besok-mpr-gelar-sidang-penentuan-kursi-wakil-presiden/
+    judul: "Amran atau Sugiono? Besok MPR Gelar Sidang Penentuan Kursi — Pos News (sidang paripurna 11 Desember 2026 pukul 09.00 WIB)"
+    tanggal: 2026-12-10
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -137,6 +149,10 @@ Poster Munaslub itu beredar sejak 5 November 2026 di media sosial dan grup Whats
 
 Somasi itu disampaikan secara terbuka oleh Bakumham DPP Golkar dalam konferensi pers di Kantor DPP Golkar, Slipi, pada 10 November 2026 — tepat saat berakhirnya tenggat ultimatum Bahlil — dengan tenggat baru 3×24 jam untuk mencabut pernyataan, menurunkan konten, dan meminta maaf secara terbuka kepada Bahlil, pengurus, kader, dan simpatisan Golkar. Tiga narasi yang dipersoalkan: Bahlil terlibat dalam penyadapan terhadap Presiden Prabowo; Bahlil menghadiri pertemuan dengan sejumlah jenderal sekitar tiga jam sebelum penangkapan tersangka; dan Bahlil melakukan kriminalisasi dalam proses memperoleh jabatan ketua umum. Somasi itu mencantumkan Pasal 27A juncto Pasal 45 ayat (4) UU ITE serta Pasal 433 ayat (1) dan Pasal 434 ayat (1) KUHP, dan Bakumham menyatakan akan melapor ke polisi bila somasi tidak diindahkan — rencana laporan polisi yang semula disiapkan untuk Selasa pagi itu ditunda atas arahan Bahlil agar somasi didahulukan. Said Didu menanggapi pada 11 November 2026 bahwa somasi itu "salah alamat dan salah substansi": ia mengaku tidak pernah menyebut atau menuduh Bahlil dalam siniar yang dipersoalkan, dan menilai pernyataannya adalah produk pers sehingga penyelesaiannya seharusnya melalui Dewan Pers, bukan jalur hukum.
 
+Usulan Bahlil agar kepala daerah dipilih lewat DPRD — yang pertama kali ia sampaikan di HUT ke-61 Golkar (5 Desember 2025) dan diulang dalam pidato puncak HUT ke-62 Golkar di SICC Sentul pada 29 November 2026, dengan alasan biaya menjadi bupati minimal Rp40–50 miliar — mendapat tanggapan parlemen dan ormas pada awal Desember 2026. Wakil Ketua Komisi II DPR Bahtra Banong menyatakan pada 30 November 2026 bahwa Komisi II terbuka mengkaji masukan soal mekanisme pilkada, tetapi pembahasan RUU Pilkada belum menjadi agenda: Komisi II sedang memprioritaskan penyelesaian RUU Pemilu yang sudah masuk Prolegnas. Dalam Rapat Dengar Pendapat Umum bersama Komisi II pada 1 Desember 2026, Rais Syuriyah PBNU Asrorun Ni'am Sholeh menyampaikan dukungan agar pilkada lewat DPRD kembali diberlakukan — merujuk hasil Musyawarah Nasional Alim Ulama PBNU 2012 — dengan alasan pilkada langsung menimbulkan biaya politik tinggi, konflik sosial, dan politik uang. PKB, lewat Ketua Kelompok Fraksi PKB di Komisi II Muhammad Khozin, menyatakan pilkada lewat DPRD layak dipertimbangkan karena secara teoritis lebih hemat, dengan catatan pengawasan harus diperkuat — antara lain lewat panel ahli dan uji publik terhadap kandidat — agar politik uang tidak berpindah ke anggota DPRD. Peneliti senior BRIN Lili Romli mengemukakan alternatif pilkada asimetris: gubernur dipilih lewat DPRD provinsi, sedangkan bupati dan wali kota tetap dipilih langsung. Hingga 6 Desember 2026 wacana ini masih berupa usulan dan perdebatan, belum ada keputusan perubahan mekanisme pilkada.
+
+Pemilihan Wakil Presiden pengganti Gibran Rakabuming Raka menjadi agenda Golkar pada Desember 2026. Wakil Ketua Umum Golkar Ahmad Doli Kurnia menyatakan pada 26 November 2026 bahwa Golkar mengikuti Gerindra mendukung Sugiono — dan pada 9 Desember 2026 menambahkan bahwa sebagian besar anggota Fraksi Partai Golkar DPR RI cenderung mendukung Sugiono serta berpandangan Golkar sebaiknya memberikan dukungan resmi secara institusional. Sidang Paripurna MPR untuk memilih Wakil Presiden dijadwalkan Jumat, 11 Desember 2026, pukul 09.00 WIB (registrasi anggota sejak 07.00 WIB), dengan dua calon yang sudah ditetapkan MPR: Andi Amran Sulaiman (nomor urut 1) dan Sugiono (nomor urut 2); Wakil Presiden terpilih direncanakan langsung dilantik pada hari yang sama. MPR menyiapkan tiga skenario: musyawarah mufakat, pemungutan suara, dan — bila dua kali pemungutan suara berimbang — penunjukan oleh Presiden. Kepala Badan Komunikasi Pemerintah Syahganda Nainggolan menyebut Presiden Prabowo netral dan menyerahkan penentuan kepada MPR. Hasil sidang belum diketahui saat halaman ini diperbarui (pagi 11 Desember 2026).
+
 ## Batas data
 
 - **Bingkai sumber yang satu sisi:** kelima artikel soehartois.com menyajikan Golkar dari sisi keberhasilan dan stabilitas semata; sisi koersif kemenangan pemilu (mobilisasi aparatur, pembatasan oposisi) tidak disebut di sana dan ditambahkan di halaman ini dari [[hub/pemilu-orde-baru|Pemilu-pemilu Orde Baru]] serta penelitian pemilu Orde Baru.
@@ -146,7 +162,8 @@ Somasi itu disampaikan secara terbuka oleh Bakumham DPP Golkar dalam konferensi 
 - **Klaim "menciptakan Golkar":** seperti dicatat di halaman [[aktor/soeharto|Soeharto]], Soeharto tidak menciptakan Golkar — Sekber Golkar didirikan 1964, sebelum Orde Baru; yang dilakukan Soeharto (melalui Ali Murtopo) adalah mengubahnya menjadi mesin pemilu.
 - **Hasil Pemilu 2019 dan 2024** dari rekapitulasi resmi KPU (Keputusan KPU No. 987/PL.01.8-KPT/06/KPU/V/2019; rekapitulasi 2024 pascaputusan PHPU MK, 6 Juni 2024).
 - **Nomor surat somasi Bakumham:** media mengutip nomornya secara berbeda — "01/Somasi/DPP-Bakumham/11/2026" (tertanggal 9 November 2026) dan "01/SOM/PP-BAKUMHAM/XI/2026" (konferensi pers 10 November 2026). Halaman ini memakai keduanya sebagaimana dikutip sumbernya masing-masing, tanpa memutuskan mana yang benar; yang terverifikasi adalah isi somasi dan tanggal penyampaiannya.
-- **Laporan polisi lanjutan:** hingga 26 November 2026 tidak ditemukan kabar bahwa Bakumham Golkar benar-benar melaporkan Said Didu dan Sri Radjasa ke polisi setelah tenggat somasi berakhir — yang tercatat baru ancaman untuk melapor dan menginstruksikan DPD provinsi/kabupaten/kota mengawal proses hukum.
+- **Laporan polisi lanjutan:** hingga 11 Desember 2026 tidak ditemukan kabar bahwa Bakumham Golkar benar-benar melaporkan Said Didu dan Sri Radjasa ke polisi setelah tenggat somasi berakhir — yang tercatat baru ancaman untuk melapor dan menginstruksikan DPD provinsi/kabupaten/kota mengawal proses hukum.
+- **Dukungan Golkar kepada Sugiono (pemilihan Wapres 11 Desember 2026):** yang tercatat adalah pernyataan Wakil Ketua Umum Ahmad Doli Kurnia (26 November dan 9 Desember 2026) bahwa mayoritas anggota Fraksi Partai Golkar DPR cenderung mendukung Sugiono; pengumuman dukungan resmi secara institusional oleh DPP/Fraksi belum ditemukan hingga 10 Desember 2026.
 
 ## Sumber
 
@@ -174,6 +191,10 @@ Somasi itu disampaikan secara terbuka oleh Bakumham DPP Golkar dalam konferensi 
 - "Golkar Somasi Said Didu dan Sri Radjasa, Beri Tenggat 3×24 Jam soal Tuduhan Penyadapan Prabowo", Sumbarsatu (10 Nov 2026) — konferensi pers Bakumham, tiga narasi yang dipersoalkan, dasar hukum UU ITE & KUHP: https://sumbarsatu.com/berita/35925-golkar-somasi-said-didu-dan-sri-radjasa-beri-tenggat-3x24-jam-soal-tuduhan-penyadapan-prabowo
 - "Golkar Resmi Somasi Said Didu dan Sri Radjasa, Minta Konten Diturunkan dalam 3×24 Jam", Pintoe.co (10 Nov 2026) — rencana laporan polisi ditunda, somasi didahulukan: https://pintoe.co/berita/read/12931/Golkar-Resmi-Somasi-Said-Didu-dan-Sri-Radjasa-Minta-Konten-Diturunkan-dalam-324-Jam
 - "Golkar Somasi Said Didu soal Penyadapan Prabowo, Malah Direspons Salah Alamat dan Salah Substansi", Indonesia Online (11 Nov 2026) — tanggapan Said Didu, mekanisme Dewan Pers: https://indonesiaonline.co.id/golkar-somasi-said-didu-soal-penyadapan-prabowo-malah-direspons-salah-alamat-dan-salah-substansi/
+- "Bahlil Usul Pilkada Lewat DPRD di HUT ke-62 Golkar, Komisi II DPR Siap Mengkaji", Lensa Indo (1 Desember 2026) — tanggapan Wakil Ketua Komisi II Bahtra Banong, 30 November 2026; RUU Pilkada belum dibahas, prioritas RUU Pemilu: https://lensa-indo.com/bahlil-usul-pilkada-lewat-dprd-di-hut-ke-62-golkar-komisi-ii-dpr-siap-mengkaji/
+- "Pilkada Melalui DPRD Kembali Menguat, Golkar, PBNU dan PKB Sampaikan Dukungan", Portal Pemilu (6 Desember 2026) — RDPU PBNU 1 Desember 2026 (Asrorun Ni'am Sholeh, Munas Alim Ulama 2012), PKB (Muhammad Khozin, DetikNews 5 Desember 2026), alternatif pilkada asimetris BRIN (Lili Romli); sumber primer: ANTARA 29–30 November & 1 Desember 2026, DetikNews 1 & 5 Desember 2026: https://portalpemilu.com/beritawawasan/berita/pilkada-melalui-dprd-kembali-menguat-golkar-pbnu-dan-pkb-sampaikan-dukungan/
+- "MPR Siapkan Pemilihan Wapres di Tengah Peta Dukungan Fraksi", Lensa Hukum (10 Desember 2026) — pernyataan Ahmad Doli Kurnia 9 Desember 2026 soal kecenderungan Fraksi Golkar ke Sugiono; merujuk detikcom 10 Desember 2026: https://lensahukum.co.id/mpr-pemilihan-wapres-dukungan-fraksi
+- "Amran atau Sugiono? Besok MPR Gelar Sidang Penentuan Kursi", Pos News (10 Desember 2026) — Sidang Paripurna MPR 11 Desember 2026 pukul 09.00 WIB, registrasi sejak 07.00 WIB; terpilih langsung dilantik: https://www.posnews.co.id/amran-atau-sugiono-besok-mpr-gelar-sidang-penentuan-kursi-wakil-presiden/
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 
 Lihat juga: [[hub/pemilu-orde-baru|Pemilu-pemilu Orde Baru]] · [[hub/orde-baru|Orde Baru]] · [[aktor/soeharto|Soeharto]] · [[konsep/glosarium-istilah-orde-baru#Demokrasi Pancasila|Demokrasi Pancasila]]
