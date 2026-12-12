@@ -2,8 +2,8 @@
 title: "Krisis Moneter dan Gerakan Reformasi 1998"
 description: "Rangkaian krisis ekonomi dan politik penutup era Orde Baru: depresiasi rupiah, kerusuhan Mei 1998, pendudukan Gedung DPR/MPR oleh mahasiswa, hingga pengunduran diri Presiden Soeharto pada 21 Mei 1998."
 date: 1997-07-02
-updated: 2026-11-29
-last_updated: "2026-11-29"
+updated: 2026-12-06
+last_updated: "2026-12-06"
 entity_type: topik
 entity_id: "krisis-dan-reformasi-1998"
 aliases:
@@ -46,8 +46,17 @@ sumber:
     judul: "Kementerian Kebudayaan Rilis Buku Sejarah Indonesia, 123 Pakar Terlibat — Ruang Bicara, 31 Agu 2026"
     tanggal: 2026-11-22
   - url: https://wiki.iraamalia.id/peristiwa/soeharto-pahlawan-nasional
-    judul: "Soeharto Pahlawan Nasional — Wiki Ira Amalia (banding 228/B/2026 diputus 24 Nov 2026; status banding 151/G belum diketahui)"
-    tanggal: 2026-11-29
+    judul: "Soeharto Pahlawan Nasional — Wiki Ira Amalia (banding 228/B/2026 diputus 24 Nov 2026; status banding 151/G masih belum terkonfirmasi per 6 Des 2026)"
+    tanggal: 2026-12-06
+  - url: https://validnews.id/nasional/2026/11/25/komnas-ham-minta-kejagung-sikapi-13-pelanggaran-ham-berat-091900528
+    judul: "Komnas HAM Minta Kejagung Sikapi 13 Pelanggaran HAM Berat (Amiruddin, 24 Nov 2026) — Validnews (mengutip ANTARA)"
+    tanggal: 2026-12-06
+  - url: https://koreksi.org/2026/11/25/26-tahun-uu-pengadilan-ham-gagal-menghadirkan-keadilan-dan-menghukum-pelaku/
+    judul: "26 Tahun UU Pengadilan HAM Gagal Menghadirkan Keadilan (Amiruddin: 35 terdakwa bebas; 13 peristiwa 'hampir 20 tahun terkatung-katung') — Koreksi.org, 25 Nov 2026"
+    tanggal: 2026-12-06
+  - url: https://joss.co.id/2025/12/meski-berpolemik-fadli-zon-luncurkan-buku-sejarah-indonesia-dinamika-kebangsaan-dalam-arus-global/
+    judul: "Peluncuran Buku Sejarah Indonesia 10 jilid, 14 Des 2025 — Joss.co.id (15 Des 2025)"
+    tanggal: 2026-12-06
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -127,7 +136,8 @@ Bagian ini mencatat perkembangan 2025–2026 yang mengaitkan diri dengan agenda 
 - **28 tahun reformasi (Mei 2026):** Komnas Perempuan menggelar pameran, talk show, dan panggung ekspresi "Merawat Ingatan, Menolak Penyangkalan" di Taman Ismail Marzuki pada 25 Mei 2026, menegaskan reformasi belum tuntas selama keadilan bagi korban Mei 1998 diabaikan. Mahasiswa Universitas Trisakti berunjuk rasa di depan Kejaksaan Agung pada 12 Mei 2026, mendesak penuntasan kasus Tragedi Trisakti; berkas penyelidikan Komnas HAM atas Trisakti, Semanggi I, dan Semanggi II disebut masih bolak-balik antara Komnas HAM dan Kejaksaan Agung. Aksi Kamisan ke-909 (28 Mei 2026) mengangkat tema pengusutan penculikan dan penghilangan aktivis pro-demokrasi 1997–1998.
 - **Buku Sejarah Indonesia (31 Agustus 2026):** Kementerian Kebudayaan meluncurkan seri *Sejarah Indonesia: Dinamika Kebangsaan dalam Arus Global* — lima jilid pertama dari 10 jilid yang direncanakan, disusun 123 pakar dari 34 perguruan tinggi dan 11 lembaga non-perguruan tinggi, dan dapat diakses gratis oleh publik. Jilid 9 (Orde Baru) dan Jilid 10 (Reformasi) belum terbit pada peluncuran ini. Pro-kontra menyertainya: anggota Komisi X DPR Mercy Chriesty Barends (PDI-P) meminta proyek dihentikan karena berpotensi menimbulkan persoalan baru bagi korban pelanggaran HAM (1 September 2026), sementara Menteri Kebudayaan Fadli Zon menyatakan buku itu tidak sempurna dan terbuka atas kritik.
 - **Tim Koordinasi 13 kasus HAM berat (9 November 2026):** Menteri Koordinator Bidang Hukum, HAM, Imigrasi, dan Pemasyarakatan Yusril Ihza Mahendra mengumumkan pembentukan kelompok kerja — dipimpin Wakil Menko Otto Hasibuan — untuk mengurai mandeknya penanganan 13 kasus dugaan pelanggaran HAM berat, termasuk Kerusuhan Mei 1998, Trisakti dan Semanggi I–II, serta penghilangan paksa 1997–1998; berkas penyelidikan Komnas HAM disebut bolak-balik dengan Kejaksaan Agung tanpa masuk tahap penyidikan. Komnas HAM (Amiruddin) membantah telah menyepakati keterlibatan — lembaganya independen menurut UU No. 39 Tahun 1999 — dan Yusril mengganti nama tim menjadi Tim Koordinasi.
-- **Putusan 151/G/2026 (17 November 2026):** PTUN Jakarta menolak seluruh gugatan terhadap Keppres No. 116/TK/2025 tentang gelar Pahlawan Nasional Soeharto. Sehari sebelumnya, Gerakan Masyarakat Sipil Adili Soeharto (GEMAS) menggelar konferensi pers (10 November 2026) mengawal pembacaan putusan; setelah putusan dibacakan, koalisi penggugat menyatakan akan mengajukan banding — pengajuan bandingnya belum terkonfirmasi hingga 29 November 2026. Sementara itu, banding atas perkara pertama (50/G/2026, penggugat Bejo) diputus Pengadilan Tinggi TUN Jakarta pada 24 November 2026 (Putusan No. 228/B/2026/PT.TUN.JKT): putusan tingkat pertama yang menyatakan gugatan tidak diterima dikuatkan, dengan biaya tingkat banding Rp250.000.
+- **Desakan Komnas HAM (24 November 2026):** Anggota Komnas HAM Amiruddin dalam Diskusi Publik "26 Tahun Pengadilan HAM: Pengadilannya Mana?" di Cikini, Jakarta, mendesak Jaksa Agung tidak ragu menyidik 13 peristiwa dugaan pelanggaran HAM berat yang berkas penyelidikannya sudah bertahun-tahun di Kejaksaan Agung; dari 17 peristiwa yang diselidiki Komnas HAM sejak 1999, empat yang disidangkan (Timor Timur, Tanjung Priok, Abepura, Paniai) berakhir dengan 35 terdakwa diputus bebas, sementara 13 peristiwa lainnya "hampir 20 tahun terkatung-katung tanpa ada kejelasan". Hingga 6 Desember 2026 belum ada laporan rapat lanjutan Tim Koordinasi setelah 9 November 2026.
+- **Putusan 151/G/2026 (17 November 2026):** PTUN Jakarta menolak seluruh gugatan terhadap Keppres No. 116/TK/2025 tentang gelar Pahlawan Nasional Soeharto. Sehari sebelumnya, Gerakan Masyarakat Sipil Adili Soeharto (GEMAS) menggelar konferensi pers (10 November 2026) mengawal pembacaan putusan; setelah putusan dibacakan, koalisi penggugat menyatakan akan mengajukan banding — pengajuan bandingnya belum terkonfirmasi hingga 6 Desember 2026. Sementara itu, banding atas perkara pertama (50/G/2026, penggugat Bejo) diputus Pengadilan Tinggi TUN Jakarta pada 24 November 2026 (Putusan No. 228/B/2026/PT.TUN.JKT): putusan tingkat pertama yang menyatakan gugatan tidak diterima dikuatkan, dengan biaya tingkat banding Rp250.000.
 - [Inferensi: berulangnya tuntutan penuntasan kasus 1998 pada peringatan Mei 2025–2026 — dari Indonesia Gelap hingga Aksi Kamisan — menunjukkan agenda reformasi di bidang keadilan dan kebenaran belum ditutup, meskipun institusi demokrasi hasil reformasi (pemilu langsung, kebebasan pers, pembatasan masa jabatan) sudah berjalan. Perkembangan November 2026 — tim koordinasi 13 kasus dan rencana banding 151/G — memperpanjang daftar yang sama.]
 
 ## Sumber
@@ -142,9 +152,11 @@ Bagian ini mencatat perkembangan 2025–2026 yang mengaitkan diri dengan agenda 
 - **Tim Koordinasi 13 kasus HAM berat (2026):** diumumkan Menko Kumham Imipas Yusril Ihza Mahendra, 9 November 2026; dipimpin Wamenko Otto Hasibuan; Komnas HAM membantah menyepakati keterlibatan — https://nusantara-news.id/berita/pemerintah-bentuk-tim-koordinasi-untuk-urai-13-kasus-pelanggaran-ham-berat
 - **Putusan 151/G/2026 (2026):** PTUN Jakarta menolak seluruh gugatan terhadap Keppres No. 116/TK/2025, 17 November 2026; koalisi menyatakan akan banding — https://kontras.org/penjahat-ham-tetap-jadi-pahlawan-keadilan-telah-mati-dan-impunitas-menjelma-di-pengadilan-tata-usaha-negara-jakarta/
 - **Buku Sejarah Indonesia (2026):** peluncuran lima jilid pertama, 31 Agustus 2026, 123 pakar dari 34 perguruan tinggi — https://ruangbicara.co.id/kementerian-kebudayaan-rilis-buku-sejarah-indonesia-123-pakar-terlibat
-- **Banding 228/B/2026 (2026):** banding atas perkara 50/G/2026 diputus Pengadilan Tinggi TUN Jakarta 24 November 2026 — putusan tingkat pertama dikuatkan; status banding atas 151/G/2026 belum diketahui hingga 29 November 2026 — https://wiki.iraamalia.id/peristiwa/soeharto-pahlawan-nasional
+- **Banding 228/B/2026 (2026):** banding atas perkara 50/G/2026 diputus Pengadilan Tinggi TUN Jakarta 24 November 2026 — putusan tingkat pertama dikuatkan; status banding atas 151/G/2026 masih belum terkonfirmasi hingga 6 Desember 2026 — https://wiki.iraamalia.id/peristiwa/soeharto-pahlawan-nasional
+- **Desakan Komnas HAM atas 13 kasus HAM berat (2026):** Amiruddin desak Jaksa Agung tak ragu menyidik 13 peristiwa (Diskusi Publik 26 Tahun Pengadilan HAM, 24 Nov 2026) — https://validnews.id/nasional/2026/11/25/komnas-ham-minta-kejagung-sikapi-13-pelanggaran-ham-berat-091900528 ; 35 terdakwa di 4 perkara disidangkan diputus bebas; 13 peristiwa "hampir 20 tahun terkatung-katung" — https://koreksi.org/2026/11/25/26-tahun-uu-pengadilan-ham-gagal-menghadirkan-keadilan-dan-menghukum-pelaku/
 
 ## Catatan presisi
 - **Kontroversi Surat Pengunduran Diri vs Pertanggungjawaban:** Soeharto memilih mekanisme "menyatakan berhenti" (*resignation*) di hadapan Mahkamah Agung di Istana Negara, bukan menyampaikan pertanggungjawaban di hadapan Sidang Istimewa MPR. Para pengamat menilai pilihan itu menghindari forum politik parlemen yang dapat memperdebatkan legalitas transisi kekuasaan ke BJ Habibie.
 - **Status Korban Penghilangan Paksa:** Sepanjang awal 1998, Tim Mawar Kopassus terbukti menculik aktivis mahasiswa dan pro-demokrasi. Sebagian aktivis dilepaskan (seperti Desmond J. Mahesa dan Pius Lustrilanang), namun 13 aktivis lainnya (termasuk penyair Wiji Thukul) hingga hari ini masih belum ditemukan keberadaannya.
 - **Varian angka korban kerusuhan Mei:** TGPF mencatat 1.188 orang tewas (angka yang dipakai halaman ini), sementara Komnas Perempuan dalam peringatan 28 tahun reformasi (2026) menyebut "sedikitnya 1.190 orang". Perbedaan kecil ini mencerminkan perbedaan pendataan antar-lembaga, bukan fakta yang bertentangan.
+- **Varian peluncuran Buku Sejarah Indonesia:** selain peluncuran lima jilid pertama pada 31 Agustus 2026, peluncuran 10 jilid juga dilaporkan pada 14 Desember 2025 (Joss.co.id, 15 Desember 2025) — hubungan kedua peristiwa itu belum terverifikasi, sehingga halaman ini tetap memakai rangkaian 31 Agustus 2026.
