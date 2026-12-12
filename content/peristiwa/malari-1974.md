@@ -2,8 +2,8 @@
 title: "Peristiwa Malari 1974"
 description: "Kerusuhan 15–16 Januari 1974 saat kunjungan PM Jepang Kakuei Tanaka: protes mahasiswa terhadap modal asing yang berujung pembakaran Pasar Senen, 11 tewas, koreksi kebijakan ekonomi 22 Januari 1974, dan pengetatan politik kampus serta pers."
 date: 1974-01-15
-updated: 2026-11-25
-last_updated: "2026-11-25"
+updated: 2026-12-10
+last_updated: "2026-12-10"
 entity_type: peristiwa
 entity_id: "malari-1974"
 aliases:
@@ -65,6 +65,9 @@ sumber:
   - url: https://ojs.fkip.ummetro.ac.id/index.php/sejarah/article/viewFile/13145/pdf
     judul: "Wibbiola & Bashori (2026), 'Representation of Jeans as a Form of Resistance in Jakarta Demonstrations 1970–1998', HISTORIA 14(2), hlm. 563–580, DOI 10.24127/hj.v14i2.13145 — varian angka korban Malari [TERVERIFIKASI 2026-11-25]"
     tanggal: 2026-11-25
+  - url: https://www.arina.id/berita/ar-yubid/imam-aziz--dianugerahi-tokoh-demokrasi-dan-ham-
+    judul: "Arina.id (12 Des 2025), 'Imam Aziz Dianugerahi Tokoh Demokrasi dan HAM' — Hariman Siregar satu dari enam penerima penghargaan Tokoh HAM Kementerian HAM, Hari HAM Sedunia 2025, Keputusan Menteri HAM 8 Des 2025 [TERVERIFIKASI 2026-12-10]"
+    tanggal: 2026-12-10
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -161,6 +164,9 @@ Jurnal *HISTORIA* 14(2) 2026 mencatat varian lain yang diklaimnya dari "data res
 ### 2025-01-15
 - Peringatan 51 tahun Peristiwa Malari digelar di Hotel Green Forest, Bogor, dirangkai dengan 25 tahun INDEMO. Hariman Siregar menyerukan akuntabilitas presiden: "Kita belum memiliki presiden yang akuntabel," dan berharap Presiden Prabowo "mampu menjadi pemimpin yang benar-benar akuntabel, melampaui jejak pendahulunya."
 
+### 2025-12-10
+- Pada puncak peringatan Hari HAM Sedunia 2025 di Jakarta, Kementerian HAM menganugerahkan penghargaan Tokoh HAM kepada enam orang, termasuk Hariman Siregar — Ketua Dewan Mahasiswa UI yang memimpin aksi Malari 1974 dan kemudian divonis 6 tahun 6 bulan penjara atas tuduhan subversi. Penerima lainnya: Jimly Asshiddiqie, Makarim Wibisono, Haris Azhar, Yan Christian Warinussy, dan mendiang Muhammad Imam Aziz. Anugerah itu didasarkan pada Keputusan Menteri HAM yang diteken di Jakarta pada 8 Desember 2025; Menteri HAM Natalius Pigai menyatakan keenam tokoh tersebut berkontribusi dalam pemajuan dan perlindungan HAM serta berperan besar mewujudkan Indonesia yang demokratis. [Inferensi: negara yang pada 1974 memenjarakan pemimpin aksi Malari kini memberi penghargaan resmi atas peran tokoh yang sama dalam demokrasi — pengakuan itu menyangkut jasa demokrasi dan HAM secara umum, bukan penilaian ulang resmi atas peristiwa Malari itu sendiri.]
+
 ### 2026-01-15
 - Peringatan 52 tahun Peristiwa Malari digelar di Universitas Paramadina, Jakarta Timur, dirangkai dengan HUT INDEMO ke-26. Hariman Siregar hadir dan berpidato: "Keadaan hari ini mengulang suasana sekitar tahun 2000," menyerukan perang terhadap korupsi dan kepastian hukum yang melindungi masyarakat.
 
@@ -182,6 +188,7 @@ Dua kajian baru tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universit
 - **Kabel Kedutaan Besar AS Jakarta No. 1976JAKART05218, 21 April 1976, "Hariman Siregar Sentence Reduced" (Arsip Nasional AS/NARA, dideklasifikasi 4 Mei 2006)** — https://ia802908.us.archive.org/24/items/StateDeptcable1976-17537/State%20Dept%20cable%201976-17537.pdf — banding 20 April 1976: hukuman Hariman dipangkas 6 tahun → 4,5 tahun (dikurangi masa tahanan); perkiraan bebas Juli 1978.
 - **Peringatan 51 tahun Malari (15 Januari 2025), Hotel Green Forest, Bogor** — https://inilahsulsel.com/tokoh-malari-hariman-siregar-saatnya-prabowo-jadi-presiden-yang-akuntabel/
 - **Peringatan 52 tahun Malari (15 Januari 2026), Universitas Paramadina, Jakarta Timur** — https://jurnalekbis.com/2026/01/15/ketika-sejarah-mengingatkan-kebebasan-konstitusi-dan-etika-yang-terancam-ulang/
+- **Arina.id (12 Desember 2025), "Imam Aziz Dianugerahi Tokoh Demokrasi dan HAM"** — https://www.arina.id/berita/ar-yubid/imam-aziz--dianugerahi-tokoh-demokrasi-dan-ham- — enam penerima penghargaan Tokoh HAM Kementerian HAM pada Hari HAM Sedunia 2025 (10 Desember 2025), termasuk Hariman Siregar; dasar Keputusan Menteri HAM 8 Desember 2025; pernyataan Menteri HAM Natalius Pigai.
 - **Maulana, Donny dkk. (2026), "Signifikansi Peristiwa Malari 74: Mahasiswa dalam Lanskap Politik Indonesia", *Reformasi: Jurnal Ilmiah Ilmu Sosial dan Ilmu Politik* 16(1), hlm. 26–36, DOI 10.33366/rfr.v16i1.7529** — https://jurnal.unitri.ac.id/index.php/reformasi/article/view/7529 — Malari sebagai puncak keresahan publik; PMA/IGGI menekan inflasi tetapi melahirkan ketergantungan dan ketimpangan; Hariman mengonsolidasikan aksi sporadis menjadi gerakan massa.
 - **Wijaya, Ernita Nadya (2026), "Proses dan Eskalasi Konflik dalam Peristiwa Malari 1974 di Jakarta: Sebuah Tinjauan Sejarah Mikro", *KRONIK: Journal of History Education and Historiography* 10(1), hlm. 58–73** — https://journal.unesa.ac.id/index.php/jhi/article/download/56351/16478 — eskalasi demonstrasi damai menjadi kerusuhan; Hariman menyerahkan diri malam 16 Januari 1974; narasi resmi pascakerusuhan dan sentralisasi kepemimpinan Soeharto.
 - **Wibbiola, Shalfara & Muzakki Bashori (2026), "Representation of Jeans as a Form of Resistance in Jakarta Demonstrations 1970–1998", *HISTORIA: Jurnal Program Studi Pendidikan Sejarah* 14(2), hlm. 563–580, DOI 10.24127/hj.v14i2.13145** — https://ojs.fkip.ummetro.ac.id/index.php/sejarah/article/viewFile/13145/pdf — varian angka dari "data resmi": 177 luka berat, 128 luka ringan, 775 ditangkap, 595 kendaraan rusak/dibakar.
@@ -210,4 +217,5 @@ Dua kajian baru tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universit
 - **Perbedaan Sikap Demonstrasi vs Kerusuhan:** Aksi mahasiswa pada pagi 15 Januari berlangsung tertib di dalam lingkungan kampus dan jalan raya, sementara pembakaran Pasar Senen dilakukan oleh kelompok massa luar yang bergerak secara terorganisir beberapa jam setelah unjuk rasa mahasiswa dibubarkan.
 - **Tanggal bebas Hariman Siregar (catatan 2026-11-18):** kabel Deplu AS 21 April 1976 hanya memberi *proyeksi* bebas Juli 1978 berdasarkan hukuman banding 4,5 tahun; tanggal bebas aktual belum terverifikasi dari sumber primer. Klaim halaman yang lebih lama — Hariman "menjalani kurang dari 3 tahun" (*Tempo*, 2014) — tidak ditimpa sebelum ada verifikasi; ketegangan antara keduanya dicatat di sini, bukan diputuskan.
 - **Ditolak/ditunda (2026-11-18):** klaim "160 kg emas hilang saat penjarahan Senen" (satu situs sekolah mengutip Kompas Cek Fakta 2022; artikel aslinya tidak dapat dibuka/diverifikasi); kabar Hariman Siregar wafat (tidak ada sumber; terbantahkan oleh kehadirannya berpidato 15 Januari 2025 dan 2026); buku/jurnal baru 2025–2026 khusus Malari (tidak ditemukan); pernyataan Amnesty soal Malari Januari 2026 (tidak ditemukan; yang terakhir tetap 15 Januari 2024).
+- **Ditolak/ditunda (2026-12-10):** publikasi atau peristiwa baru terkait Malari pada November–Desember 2026 (tidak ditemukan); penyebutan "Hari HAM Sedunia 2015" dalam satu tulisan opini soal penghargaan Hariman Siregar (salah ketik — konteks dan sumber lain menunjukkan 10 Desember 2025; tidak dipakai).
 - **Ditolak/ditunda (2026-11-25):** klaim Wijaya (2026) bahwa Hariman "dijatuhi hukuman penjara" pada 1 Agustus 1974 — bertentangan dengan vonis 21 Desember 1974 (6 tahun 6 bulan) yang dipakai halaman ini; kemungkinan yang dimaksud artikel itu adalah dimulainya persidangan, tetapi tidak dipakai sebelum terverifikasi.
