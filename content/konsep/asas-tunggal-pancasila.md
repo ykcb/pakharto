@@ -31,9 +31,9 @@ relasi:
   - predikat: ditentang_oleh
     objek: "petisi-50"
     sumber: https://soehartolibrary.id/
-last_modified: 2026-11-24
-last_updated: "2026-11-24"
-updated: 2026-11-24
+last_modified: 2026-12-08
+last_updated: "2026-12-08"
+updated: 2026-12-08
 verification_status: "verified"
 ---
 
@@ -121,6 +121,7 @@ Mekanisme pembubaran administratif yang diperkenalkan Perppu 2/2017 (UU 16/2017)
 - **Uji materi Pasal 59 UU Ormas (2026):** pada 1 April 2026, Mahkamah Konstitusi menyidangkan permohonan pengujian materiil Pasal 59 UU No. 16 Tahun 2017 (Permohonan No. 97/PUU-XXIV/2026), yang mempersoalkan pemberlakuan larangan bagi ormas terhadap yayasan — pemohon meminta pasal itu dimaknai tidak berlaku bagi yayasan. Perkara ini masih berjalan pada saat halaman ini diperbarui.
 - **Desakan pembubaran GRIB Jaya (September 2026):** pada 7 September 2026, Aliansi Masyarakat Anti Kekerasan dan Premanisme mendatangi Kementerian Hukum dan mendesak pemeriksaan serta pembubaran ormas Gerakan Rakyat Indonesia Bersatu Jaya (GRIB Jaya), dengan alasan dugaan pelanggaran Pasal 59 ayat (3) huruf d UU Ormas — larangan ormas melakukan kegiatan yang menjadi tugas dan wewenang penegak hukum — terkait kerusuhan 27 Agustus 2026. Kementerian Hukum menyatakan akan memberikan jawaban tertulis setelah pengkajian dan rapat koordinasi antarkementerian; hingga halaman ini diperbarui, belum ada keputusan pembubaran.
 - **Penertiban ormas ber-atribut lembaga negara (November 2026):** pada November 2026, Wakil Menteri Dalam Negeri Bima Arya Sugiarto meminta kepala daerah menertibkan ormas yang memakai nama, lambang, atau atribut menyerupai lembaga negara — antara lain TNI, Polri, dan Kejaksaan — dengan dasar Pasal 59 ayat (1) huruf a–c dan Pasal 61 UU Ormas (UU No. 16 Tahun 2017), yang mengatur sanksi administratif hingga pencabutan status badan hukum. Penertiban ini menyasar pelanggaran yang sama dengan yang dipersoalkan dalam uji materi Pasal 59 di Mahkamah Konstitusi (Permohonan No. 97/PUU-XXIV/2026, lihat di atas).
+- **Desakan revisi UU Ormas lewat kajian masyarakat sipil (November 2026):** pada 26 November 2026, LBH Jakarta bersama Yayasan Penabulu dan Consid menyerahkan risalah kebijakan (*policy brief*) dan kertas posisi (*position paper*) tentang problematika UU Ormas 2017 kepada Direktur Organisasi Kemasyarakatan Kementerian Dalam Negeri dan Badan Pembinaan Hukum Nasional (BPHN) Kementerian Hukum. Kajian itu menyoroti lima permasalahan krusial: pergeseran konseptual ke pendekatan ketertiban umum yang menggerus jaminan kebebasan berserikat, tumpang tindih pengaturan badan hukum (termasuk yayasan yang sudah diatur UU Yayasan), kewenangan pemerintah yang berlebih lewat ketentuan pidana dan asas *contrarius actus*, hilangnya prinsip *due process of law* dalam pembubaran ormas, serta potensi penegakan hukum yang tebang pilih — dan mendesak revisi atau pencabutan UU Ormas 2017.
 
 [Inferensi: pola pembubaran HTI (2017) dan FPI (2020) menunjukkan mekanisme administratif warisan Perppu 2/2017 menjadi instrumen utama negara menertibkan ormas, dan perdebatan 2025–2026 menunjukkan mekanisme itu masih dipersoalkan dari dua arah — masyarakat sipil menilai pembubaran tanpa pengadilan terlalu represif, sementara pemerintah menilai mekanisme itu perlu untuk ormas yang melanggar ketertiban.]
 
@@ -149,3 +150,4 @@ Mekanisme pembubaran administratif yang diperkenalkan Perppu 2/2017 (UU 16/2017)
 - Mahkamah Konstitusi, Permohonan No. 97/PUU-XXIV/2026 tentang pengujian Pasal 59 UU Ormas (sidang pendahuluan 1 April 2026; mkri.id, diakses 17 November 2026).
 - Aliansi Masyarakat Anti Kekerasan dan Premanisme — desakan pemeriksaan dan pembubaran GRIB Jaya (7 September 2026; Repelita, diakses 24 November 2026).
 - Kementerian Dalam Negeri — instruksi penertiban ormas yang memakai atribut menyerupai lembaga negara, Pasal 59 ayat (1) huruf a–c dan Pasal 61 UU Ormas (November 2026; Info Kejaksaan/Detikcom, diakses 24 November 2026).
+- LBH Jakarta, Penabulu, dan Consid — penyerahan kajian problematika UU Ormas 2017 kepada Kemendagri dan Kemenkum (26 November 2026; Logika Indonesia, 4 Desember 2026).
