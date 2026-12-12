@@ -2,8 +2,8 @@
 title: "Ekonomi Orde Baru"
 description: "Arsitektur pembangunan ekonomi terencana era Orde Baru: stabilisasi moneter, Rencana Pembangunan Lima Tahun (Repelita), pengelolaan modal asing, konglomerasi, dan utang luar negeri 1966–1998."
 date: 1966-08-11
-updated: 2026-11-28
-last_updated: "2026-11-28"
+updated: 2026-12-12
+last_updated: "2026-12-12"
 entity_type: topik
 entity_id: "ekonomi-orde-baru"
 aliases:
@@ -43,6 +43,12 @@ sumber:
   - url: https://www.bi.go.id/id/iru/highlight-news/Pages/Neraca-Pembayaran-Indonesia-Triwulan-III-2026-Surplus,-Ketahanan-Eksternal-Terjaga.aspx
     judul: "Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga — BI (20 Nov 2026)"
     tanggal: 2026-11-28
+  - url: https://bakom.go.id/data-perdagangan-hingga-manufaktur-positif-fundamental-ekonomi-indonesia-mantap-jelang-akhir-tahun/
+    judul: "Data Perdagangan Hingga Manufaktur Positif, Fundamental Ekonomi Indonesia Mantap Jelang Akhir Tahun — Bakom (data BPS 1 Des 2026: neraca perdagangan Okt 2026 surplus US$1,65 M, inflasi Nov 2026 3,01%)"
+    tanggal: 2026-12-12
+  - url: https://www.garudacitizen.com/ekspor-ri-melonjak-surplus-dagang-165-miliar/
+    judul: "Neraca Perdagangan Surplus US$1,65 Miliar, Ekspor Melonjak 15,08% — Garuda Citizen (data BPS 1 Des 2026: ekspor Okt 2026 US$27,83 M, impor US$26,18 M)"
+    tanggal: 2026-12-12
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -132,6 +138,9 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 ### 2026-11-05
 - Badan Pusat Statistik (BPS) mencatat ekonomi Indonesia tumbuh 5,47% (y-on-y) pada triwulan III-2026 — naik dari 5,29% pada triwulan II-2026; secara kumulatif Januari–September 2026 tumbuh 5,45%. PDB atas dasar harga berlaku mencapai Rp6.741,0 triliun. Konsumsi rumah tangga tumbuh 5,04% dan menjadi penopang utama (kontribusi 2,62 poin). Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyebut belanja pemerintah pada triwulan II–III 2026 digenjot, antara lain lewat program Makan Bergizi Gratis (MBG) dan Koperasi Desa/Kelurahan Merah Putih (KDKMP). [Inferensi: laju pertumbuhan di kisaran 5% ini melanjutkan pola pertumbuhan era Orde Baru akhir, tetapi BPS sendiri mencatat kesenjangan antar-sektor — akomodasi dan makan minum tumbuh 11,22% sementara sektor padat karya tumbuh lebih lambat — sehingga angka agregat ini belum tentu dirasakan merata oleh pekerja.]
 
+### 2026-12-01
+- Badan Pusat Statistik (BPS) merilis neraca perdagangan Oktober 2026 surplus US$1,65 miliar — ekspor US$27,83 miliar (naik 15,08% y-on-y) dan impor US$26,18 miliar (naik 20,03% y-on-y); lonjakan impor terutama didorong impor migas yang naik 86,55% menjadi US$5,24 miliar. Secara kumulatif Januari–Oktober 2026, neraca perdagangan surplus US$12,26 miliar. Dalam rilis yang sama, BPS mencatat inflasi November 2026 sebesar 3,01% (y-on-y) — melandai dari 3,23% pada Oktober 2026 — dengan deflasi bulanan 0,04% dan inflasi inti 2,41%; Nilai Tukar Petani naik menjadi 132,84 dan PMI manufaktur November 2026 berada di level 54,8.
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden dan "Bapak Pembangunan Nasional", penentu arah kebijakan ekonomi tertinggi.
 - **Widjojo Nitisastro** — Menteri Perencanaan Pembangunan Nasional/Ketua Bappenas, arsitek utama tim teknokrat ekonomi Orde Baru.
@@ -145,6 +154,8 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 - **BPS (2 Nov 2026):** *BPS Catat Inflasi Tahunan Oktober 2026 Mencapai 3,23 Persen* — neraca perdagangan September 2026 surplus US$3,36 miliar (nonmigas US$5,67 miliar, migas defisit US$2,31 miliar; ekspor US$27,59 miliar, impor US$24,23 miliar; kumulatif Jan–Sep 2026 US$10,61 miliar); inflasi Oktober 2026 3,23% (y-on-y): https://www.bps.go.id/id/news/2026/11/02/944/bps-catat-inflasi-tahunan-oktober-2026-mencapai-3-23-persen.html
 - **Bank Indonesia (18 Nov 2026):** *Tinjauan Kebijakan Moneter November 2026* — RDG 17–18 Nov 2026 menaikkan BI-Rate 25 bps menjadi 6,00%, Deposit Facility 5,25%, Lending Facility 6,75% (Siaran Pers No. 28/254/DKom): https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx
 - **Bank Indonesia (20 Nov 2026):** *Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga* — NPI surplus US$0,1 miliar; defisit transaksi berjalan US$2,0 miliar (0,5% PDB); transaksi modal dan finansial surplus US$2,1 miliar; cadangan devisa US$146,3 miliar akhir September 2026: https://www.bi.go.id/id/iru/highlight-news/Pages/Neraca-Pembayaran-Indonesia-Triwulan-III-2026-Surplus,-Ketahanan-Eksternal-Terjaga.aspx
+- **Badan Komunikasi Pemerintah (1 Des 2026, data BPS):** *Data Perdagangan Hingga Manufaktur Positif, Fundamental Ekonomi Indonesia Mantap Jelang Akhir Tahun* — neraca perdagangan Oktober 2026 surplus US$1,65 miliar (ekspor US$27,83 miliar, +15,08% y-on-y; impor US$26,18 miliar, +20,03% y-on-y; kumulatif Jan–Okt 2026 US$12,26 miliar); inflasi November 2026 3,01% (y-on-y), deflasi bulanan 0,04%, inflasi inti 2,41%; NTP 132,84; PMI manufaktur 54,8: https://bakom.go.id/data-perdagangan-hingga-manufaktur-positif-fundamental-ekonomi-indonesia-mantap-jelang-akhir-tahun/
+- **Garuda Citizen (data BPS, 1 Des 2026):** *Neraca Perdagangan Surplus US$1,65 Miliar, Ekspor Melonjak 15,08%* — impor migas Oktober 2026 US$5,24 miliar (+86,55% y-on-y): https://www.garudacitizen.com/ekspor-ri-melonjak-surplus-dagang-165-miliar/
 - **John Bresnan, *Managing Indonesia* (1993), Bab 7 "The Pertamina Crisis":** https://ciaotest.cc.columbia.edu/book/bresnan/bresnan17.html
 - **"Kelompok Antarpemerintah bagi Indonesia (IGGI)"**, Wikipedia bahasa Indonesia: https://id.wikipedia.org/wiki/Kelompok_Antarpemerintah_bagi_Indonesia
 - **"Consultative Group on Indonesia (CGI)"**, Wikipedia bahasa Inggris: https://en.wikipedia.org/wiki/Consultative_Group_on_Indonesia
