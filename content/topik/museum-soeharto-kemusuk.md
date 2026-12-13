@@ -2,8 +2,8 @@
 title: "Museum Soeharto Kemusuk"
 description: "Museum Memorial Jenderal Besar Soeharto di Dusun Kemusuk, Bantul — dibangun keluarga Soeharto di tanah kelahirannya dan diresmikan 8 Juni 2013."
 date: 2013-06-08
-updated: 2026-11-27
-last_updated: "2026-11-27"
+updated: 2026-12-13
+last_updated: "2026-12-13"
 entity_type: topik
 entity_id: "museum-soeharto-kemusuk"
 aliases:
@@ -44,6 +44,15 @@ sumber:
   - url: https://lintastidarnews.id/antusiasme-warga-magelang-kunjungi-museum-soeharto-napak-tilas-perjalanan-anak-desa-hingga-presiden-ri/
     judul: "Antusiasme Warga Magelang Kunjungi Museum Soeharto, Napak Tilas Perjalanan Anak Desa hingga Presiden RI — Lintas Tidar News (25 Okt 2026)"
     tanggal: 2026-11-27
+  - url: https://budaya.jogjaprov.go.id/berita/detail/2145-menyusuri-ingatan-menemukan-teladan
+    judul: "Menyusuri Ingatan, Menemukan Teladan — kunjungan Wajib Kunjung Museum SD Taman Siswa Jetis, 11 Agu 2026 — Dinas Kebudayaan DIY"
+    tanggal: 2026-12-13
+  - url: https://sleman.kemenag.go.id/home/2024/07/18/mtsn-5-sleman-kunjungi-museum-pada-hari-ketiga-matsama
+    judul: "MTsN 5 Sleman Kunjungi Museum pada Hari Ketiga Matsama — museum di bawah kepemilikan dan pengelolaan Yayasan Wangsa Manggala Yogyakarta — Kemenag Sleman (18 Jul 2024)"
+    tanggal: 2026-12-13
+  - url: https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40
+    judul: "Profil Museum Memorial Jenderal Besar HM Soeharto — Wajib Kunjung Museum, Dinas Kebudayaan DIY"
+    tanggal: 2026-12-13
 relasi:
   - predikat: terkait_dengan
     objek: "Soeharto"
@@ -71,6 +80,7 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 | Bangunan | Pendopo utama (600 m²), ruang diorama, masjid kecil, Rumah Notosudiro (475 m²), Rumah Atmosudiro (250 m²), joglo (60 m²) |
 | Patung | Patung besar Soeharto (2,5 m) karya Edhi Sunarso di pintu masuk, di samping batu prasasti peresmian |
 | Petilasan | Sumur tua peninggalan kakek-buyut Soeharto, di timur Gedung Notosudiro |
+| Pengelola | Yayasan Wangsa Manggala Yogyakarta (menurut Kemenag Sleman, 18 Juli 2024; sejalan dengan bab Springer tentang museum kepresidenan) |
 | Tiket | Gratis; pengunjung mengisi buku tamu |
 | Jam buka | Selasa–Minggu 08.30–15.30 (menurut artikel 2024; dapat berubah — lihat Batas data) |
 | Kunjungan | ±5.000 orang/bulan (Mei 2026), sekitar 70% pelajar TK–SMA; sisanya masyarakat umum |
@@ -88,6 +98,7 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - **5 Juni 2026 — Menteri Kebudayaan Fadli Zon meninjau museum.** Fadli Zon mendorong penguatan museum-museum tokoh bangsa sebagai ruang pembelajaran yang hidup — museum tidak hanya menyimpan benda bersejarah, tetapi harus menghadirkan pengalaman belajar yang relevan bagi generasi muda. Menurut laporan kunjungan itu, dokumentasi peran Soeharto sebagai Kepala Wehrkreise III pada Agresi Militer Belanda II dan Serangan Umum 1 Maret 1949 menjadi salah satu daya tarik utama museum.
 - **Juni 2026 — museum memperingati hari jadi ke-13** (diresmikan 8 Juni 2013). Laporan Oktober 2026 mencatat kunjungan terus meningkat — dari turis lokal sampai mancanegara — dan perhatian publik bertambah setelah Soeharto ditetapkan sebagai Pahlawan Nasional; angka kunjungan terbarunya tidak disebutkan, sehingga halaman ini tidak memakai angka baru.
 - **25 Oktober 2026 — rombongan warga Magelang.** Sekitar 40 warga dari Kota Magelang, Grabag, Secang, dan sekitarnya berkunjung dengan satu bus, menyimak perjalanan Soeharto dari masa kecil di desa, perjuangan sebagai prajurit, hingga kiprahnya sebagai presiden — contoh konkret kunjungan rombongan pasca-penetapan gelar Pahlawan Nasional, setelah laporan Oktober 2026 mencatat kunjungan terus meningkat dari turis lokal sampai mancanegara. Angka kunjungan terbaru per bulan tidak disebutkan, sehingga halaman ini tetap memakai angka Mei 2026 (±5.000/bulan).
+- **11 Agustus 2026 — kunjungan Wajib Kunjung Museum SD Taman Siswa Jetis.** Dinas Kebudayaan (Kundha Kabudayan) DIY melaporkan siswa SD Taman Siswa Jetis, Kota Yogyakarta, berangkat dengan tiga bus dalam program Wajib Kunjung Museum — mengunjungi Museum Taman Tino Sidin lalu berlanjut ke Museum Kemusuk. Di museum mereka didampingi edukator Maryanti, mengamati koleksi, melihat patung Soeharto menaiki kerbau, mengenal sumur kenangan, dan mencoba menimba air; guru pendamping yang dikutip adalah Ammah Shofiyati. Museum ini terdaftar dalam daftar resmi Wajib Kunjung Museum DIY dengan koleksi unggulan "Patung HM. Suharto". [Inferensi: jalur kunjungan sekolah yang terprogram pemerintah daerah ini sejalan dengan komposisi pengunjung yang didominasi pelajar (±70% pada Mei 2026).]
 - **15 November 2026 — ziarah Hari Pahlawan di Makam Somenggalan.** Dewan Kerja Pramuka Penegak dan Pandega Ranting Sedayu berziarah ke Makam Somenggalan — kompleks makam yang dibangun Probosutedjo beserta Monumen Jenderal Besar Soeharto di Kemusuk — dipandu Kepala Pengelola Museum Soeharto dan Makam Somenggalan, Gatot Nugroho, yang menceritakan agresi militer Belanda terhadap warga. Kegiatan ini menunjukkan museum dan kompleks makamnya dipakai sebagai tempat peringatan di luar kunjungan wisata biasa.
 
 ## Batas data
@@ -95,6 +106,7 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - **Luas lahan:** artikel soehartois.com menyebut "lebih dari dua hektare" dan "sekitar 1.000 meter persegi" — keduanya SALAH. Lahan museum 3.620 m² menurut situs resmi Kalurahan Argomulyo, Wikipedia, dan sejumlah liputan; angka 1.000 m² kemungkinan merujuk pada luas bangunan, bukan lahan.
 - **Jumlah artefak:** "lebih dari 1.000 artefak" hanya disebut oleh artikel soehartois.com dan tidak terverifikasi di sumber lain; halaman ini tidak memakai angka itu sebagai fakta.
 - **Jam operasional** (Selasa–Minggu 08.30–15.30) hanya berasal dari satu artikel 2024 dan belum terverifikasi ulang; sumber lain menyebut jam berbeda — 08.00–16.00 setiap hari, atau 08.30–15.00 — jadi jam dapat berubah; konfirmasi ke pihak museum sebelum berkunjung. Layanan Wajib Kunjung Museum DIY (dikutip Kesatriyan Jogja) mencatat varian keempat: buka Senin–Sabtu 08.00–16.00 — juga belum terverifikasi langsung ke pengelola.
+- **Angka kunjungan terbaru:** hingga pemeriksaan 13 Desember 2026 tidak ditemukan liputan kunjungan, kegiatan, atau angka pengunjung baru setelah ziarah 15 November 2026; angka terakhir yang terverifikasi tetap ±5.000 orang/bulan (Mei 2026).
 - **Narasi museum:** sebagai museum keluarga, koleksi dan narasinya menyajikan sisi pencapaian Soeharto; kontroversi pemerintahannya tidak menjadi bagian pameran. Halaman ini mencatat museum sebagai tempat penyimpanan memori, bukan sebagai sumber netral tentang [[hub/orde-baru|Orde Baru]] — lihat [[hub/warisan-orde-baru|Warisan Orde Baru]] untuk penilaian berimbang.
 
 ## Sumber
@@ -115,5 +127,9 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - "Peringati Hari Pahlawan 2026, DKR Sedayu Ziarah ke Makam Somenggalan", Pramuka Jogja, 15 Nov 2026: https://pramukajogja.or.id/peringati-hari-pahlawan-2026-dkr-sedayu-ziarah-ke-makam-somenggalan/
 - "Museum Memorial Jenderal Besar HM Soeharto di Bantul, Wisata Sejarah di Kampung Kemusuk", Kesatriyan Jogja — jam buka versi Wajib Kunjung Museum DIY (Senin–Sabtu 08.00–16.00): https://www.kesatriyanjogja.com/blog/museum-memorial-jenderal-besar-hm-soeharto-di-bantul-wisata-sejarah-di-kampung-kemusuk
 - "Antusiasme Warga Magelang Kunjungi Museum Soeharto, Napak Tilas Perjalanan Anak Desa hingga Presiden RI", Lintas Tidar News, 25 Okt 2026 — rombongan ±40 warga Magelang, satu bus: https://lintastidarnews.id/antusiasme-warga-magelang-kunjungi-museum-soeharto-napak-tilas-perjalanan-anak-desa-hingga-presiden-ri/
+
+- "Menyusuri Ingatan, Menemukan Teladan", Dinas Kebudayaan DIY — kunjungan Wajib Kunjung Museum SD Taman Siswa Jetis, 11 Agu 2026 (tiga bus, edukator Maryanti): https://budaya.jogjaprov.go.id/berita/detail/2145-menyusuri-ingatan-menemukan-teladan
+- "MTsN 5 Sleman Kunjungi Museum pada Hari Ketiga Matsama", Kemenag Sleman, 18 Jul 2024 — kepemilikan dan pengelolaan Yayasan Wangsa Manggala Yogyakarta: https://sleman.kemenag.go.id/home/2024/07/18/mtsn-5-sleman-kunjungi-museum-pada-hari-ketiga-matsama
+- Profil museum pada Wajib Kunjung Museum DIY (koleksi unggulan "Patung HM. Suharto"): https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40
 
 Lihat juga: [[aktor/soeharto|Soeharto]] · [[hub/warisan-orde-baru|Warisan Orde Baru]] · [[hub/orde-baru|Orde Baru]]
