@@ -2,8 +2,8 @@
 title: "Kelompencapir"
 description: "Kelompok Pendengar, Pembaca, dan Pemirsa (Kelompencapir): program penyuluhan pertanian Departemen Penerangan yang mempertemukan petani dan nelayan dengan penyuluh, menteri, bahkan Presiden — lewat radio, televisi, dan lomba cerdas cermat."
 date: 1984-06-18
-updated: 2026-11-27
-last_updated: "2026-11-27"
+updated: 2026-12-11
+last_updated: "2026-12-11"
 entity_type: topik
 entity_id: "kelompencapir"
 aliases:
@@ -48,6 +48,9 @@ sumber:
   - url: https://ketik.com/sleman/daerah/peringatan-hari-pangan-sedunia-2026-di-sleman-siap-digelar-wadahi-inovasi-kuliner-lokal-hingga-lomba-kelompencapir
     judul: "Peringatan Hari Pangan Sedunia 2026 di Sleman Siap Digelar, Wadahi Inovasi Kuliner Lokal hingga Lomba Kelompencapir — Ketik (Okt 2026)"
     tanggal: 2026-11-27
+  - url: https://prokutaitimur.com/perkebunan/diikuti-kutim-penas-ktna-xvii-arena-inovasi-menuju-kedaulatan-pangan
+    judul: "Diikuti Kutim, PENAS KTNA XVII Arena Inovasi Menuju Kedaulatan Pangan — Pro Kutim, Pemkab Kutai Timur (Lomba Kelompencapir di PENAS XVII, Gorontalo, 20–25 Jun 2026)"
+    tanggal: 2026-06-19
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -90,6 +93,7 @@ Sebaliknya, nasib program ini juga menunjukkan batasnya: Kelompencapir sepenuhny
 | Kelanjutan | Kelompok Informasi Masyarakat (KIM) di bawah Dishubkominfo — diharapkan lebih demokratis dan bottom-up, tetapi perkembangannya tersendat karena masyarakat masih "alergi" pada yang berbau Orde Baru |
 | Kelompencapir Digital | 2026: Kementerian Pertanian mendorong ±35–38 ribu penyuluh pertanian tergabung dalam Kelompencapir Digital — sistem komunikasi dan pelaporan penyuluhan berbasis teknologi (rakor 14 Mar 2026, Bogor) |
 | Lomba Kelompencapir | 21 Okt 2026: Lomba Kelompencapir antar-kapanewon dalam peringatan Hari Pangan Sedunia tingkat Kabupaten Sleman (±500 peserta) |
+| Lomba Kelompencapir di PENAS XVII | 20–25 Jun 2026, Gorontalo: Lomba Kelompencapir sebagai salah satu agenda prestisius PENAS KTNA XVII; Kelompencapir Kutai Timur mewakili Kalimantan Timur |
 | Program terkait | Koran Masuk Desa (KMD) — koran masuk desa untuk mengatasi buta huruf, gagasan Harmoko di era yang sama |
 
 ## Penilaian
@@ -107,6 +111,8 @@ Setelah Departemen Penerangan dibubarkan, fungsi Kelompencapir diteruskan dalam 
 Nama Kelompencapir muncul kembali pada 2026 dalam dua bentuk yang berbeda. Pertama, **Kelompencapir Digital** di Kementerian Pertanian: dalam rapat koordinasi di Bogor pada Sabtu, 14 Maret 2026, Kementerian Pertanian (Kementan) mendorong seluruh penyuluh pertanian di Indonesia — sekitar 35 hingga 38 ribu orang — tergabung dalam Kelompencapir Digital, sistem komunikasi dan pelaporan penyuluhan berbasis teknologi. Menteri Pertanian Andi Amran Sulaiman menekankan sistem ini dipakai untuk mempercepat penyebaran informasi teknologi budidaya, penggunaan pupuk, pengendalian hama-penyakit, dan kebijakan pemerintah kepada petani melalui kelembagaan kelompok tani dan penyuluh; Kepala BPPSDMP Idha Widi Arsanti menyebut penyuluh sebagai fasilitator utamanya, yang mendampingi petani mengakses informasi dan memanfaatkan teknologi digital. Pelaporan berjalan berjenjang — dari tingkat bawah ke Balai Penyuluhan Pertanian (BPP), lalu kabupaten, hingga pusat — dan kemampuan penyuluh menyampaikan informasi kepada petani direncanakan menjadi salah satu indikator kinerja utama dengan bobot sekitar 30 hingga 40 persen. [Inferensi: nama Kelompencapir yang lahir sebagai forum tatap muka kini dipakai ulang untuk jaringan digital penyuluh — fungsinya sama, menyebarkan informasi pertanian, medianya berganti dari radio dan temu wicara menjadi grup pesan dan aplikasi; yang belum terjawab adalah apakah petani ikut di dalam jaringannya atau hanya penyuluh.]
 
 Kedua, **lomba cerdas cermat** yang memakai nama lamanya: dalam peringatan Hari Pangan Sedunia (HPS) 2026 tingkat Kabupaten Sleman pada Rabu, 21 Oktober 2026 di halaman Dinas Pertanian, Pangan, dan Perikanan Sleman, digelar Lomba Kelompencapir antar-kapanewon — lomba adu cerdas, cermat, dan tangkas yang menguji pengetahuan, kekompakan, serta pemahaman penyuluh dan kelompok tani mengenai teknologi pertanian modern dan ketahanan pangan, diikuti sekitar 500 peserta dari petani, kelompok tani, kelompok wanita tani, gabungan kelompok tani, dan Desa Mandiri Pangan.
+
+Ketiga, di tingkat nasional: dalam Pekan Nasional (PENAS) Kontak Tani Nelayan Andalan (KTNA) XVII di Gorontalo, 20–25 Juni 2026, Lomba Kelompencapir menjadi salah satu agenda prestisius — Kelompencapir Kabupaten Kutai Timur dipercaya mewakili Provinsi Kalimantan Timur untuk bersaing dengan peserta terbaik dari berbagai provinsi. Kontingen Kutai Timur berjumlah 60 peserta (petani, nelayan, penyuluh pertanian, pelaku agribisnis, dan pengurus KTNA), dilepas secara resmi oleh Bupati Ardiansyah Sulaiman pada 18 Juni 2026. [Inferensi: lomba yang lahir sebagai cerdas cermat era Departemen Penerangan kini bertahan sebagai agenda nasional petani — namanya hidup di luar lembaga yang menciptakannya, dirawat oleh jaringan KTNA, bukan oleh negara.]
 
 ## Batas data
 
@@ -133,6 +139,7 @@ Kedua, **lomba cerdas cermat** yang memakai nama lamanya: dalam peringatan Hari 
 - "Penguatan Sistem Informasi Penyuluhan, Kementan Dorong Seluruh Penyuluh Tergabung dalam Kelompencapir Digital", BPPSDMP Kementerian Pertanian — rakor 14 Mar 2026, ±35–38 ribu penyuluh, pelaporan berjenjang BPP–kabupaten–pusat: https://bppsdmp.pertanian.go.id/post/berita/penguatan-sistem-informasi-penyuluhan-kementan-dorong-seluruh-penyuluh-tergabung-dalam-kelompencapi
 - "Pemkab Sleman Perkuat Ketahanan Daerah Melalui Inovasi Digital, Pangan, dan Pemuda", Kominfo Kabupaten Sleman — HPS 2026, Lomba Kelompencapir antar-kapanewon, 21 Okt 2026: https://kominfo.slemankab.go.id/pemkab-sleman-perkuat-ketahanan-daerah-melalui-inovasi-digital-pangan-dan-pemuda/
 - "Peringatan Hari Pangan Sedunia 2026 di Sleman Siap Digelar, Wadahi Inovasi Kuliner Lokal hingga Lomba Kelompencapir", Ketik, Okt 2026 — ±500 peserta, Lomba Kelompencapir antar-kapanewon: https://ketik.com/sleman/daerah/peringatan-hari-pangan-sedunia-2026-di-sleman-siap-digelar-wadahi-inovasi-kuliner-lokal-hingga-lomba-kelompencapir
+- "Diikuti Kutim, PENAS KTNA XVII Arena Inovasi Menuju Kedaulatan Pangan", Pro Kutim (Protokol & Komunikasi Pimpinan Setda Kutai Timur), 19 Jun 2026 — PENAS KTNA XVII Gorontalo 20–25 Jun 2026, Lomba Kelompencapir sebagai agenda prestisius, Kelompencapir Kutim mewakili Kaltim, kontingen 60 peserta: https://prokutaitimur.com/perkebunan/diikuti-kutim-penas-ktna-xvii-arena-inovasi-menuju-kedaulatan-pangan
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 
 Lihat juga: [[hub/kehidupan-rakyat|Kehidupan Rakyat dan Pembangunan Sosial]] · [[hub/repelita|Repelita]] · [[hub/warisan-orde-baru|Warisan Orde Baru]]

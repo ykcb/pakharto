@@ -2,8 +2,8 @@
 title: "Ekonomi Orde Baru"
 description: "Arsitektur pembangunan ekonomi terencana era Orde Baru: stabilisasi moneter, Rencana Pembangunan Lima Tahun (Repelita), pengelolaan modal asing, konglomerasi, dan utang luar negeri 1966–1998."
 date: 1966-08-11
-updated: 2026-11-28
-last_updated: "2026-11-28"
+updated: 2026-12-05
+last_updated: "2026-12-05"
 entity_type: topik
 entity_id: "ekonomi-orde-baru"
 aliases:
@@ -43,6 +43,15 @@ sumber:
   - url: https://www.bi.go.id/id/iru/highlight-news/Pages/Neraca-Pembayaran-Indonesia-Triwulan-III-2026-Surplus,-Ketahanan-Eksternal-Terjaga.aspx
     judul: "Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga — BI (20 Nov 2026)"
     tanggal: 2026-11-28
+  - url: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx
+    judul: "Surplus Neraca Perdagangan Berlanjut — Bank Indonesia (1 Des 2026; data BPS: neraca perdagangan Oktober 2026 surplus US$1,65 miliar)"
+    tanggal: 2026-12-05
+  - url: https://investor.id/macroeconomy/464021/inflasi-november-301-harga-pangan-jadi-biang-kerok
+    judul: "Inflasi November 3,01%, Harga Pangan Jadi Biang Kerok — Investor Daily (BPS, 1 Des 2026)"
+    tanggal: 2026-12-05
+  - url: https://www.mediakompeten.co.id/produksi-beras-indonesia-turun-oktober-2026
+    judul: "Produksi Beras Indonesia Turun 22,96 Persen pada Oktober 2026 — Media Kompeten (BPS, 1 Des 2026; proyeksi Nov 2026–Jan 2027)"
+    tanggal: 2026-12-05
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -132,6 +141,9 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 ### 2026-11-05
 - Badan Pusat Statistik (BPS) mencatat ekonomi Indonesia tumbuh 5,47% (y-on-y) pada triwulan III-2026 — naik dari 5,29% pada triwulan II-2026; secara kumulatif Januari–September 2026 tumbuh 5,45%. PDB atas dasar harga berlaku mencapai Rp6.741,0 triliun. Konsumsi rumah tangga tumbuh 5,04% dan menjadi penopang utama (kontribusi 2,62 poin). Menteri Koordinator Bidang Perekonomian Airlangga Hartarto menyebut belanja pemerintah pada triwulan II–III 2026 digenjot, antara lain lewat program Makan Bergizi Gratis (MBG) dan Koperasi Desa/Kelurahan Merah Putih (KDKMP). [Inferensi: laju pertumbuhan di kisaran 5% ini melanjutkan pola pertumbuhan era Orde Baru akhir, tetapi BPS sendiri mencatat kesenjangan antar-sektor — akomodasi dan makan minum tumbuh 11,22% sementara sektor padat karya tumbuh lebih lambat — sehingga angka agregat ini belum tentu dirasakan merata oleh pekerja.]
 
+### 2026-12-01
+- Badan Pusat Statistik (BPS) merilis neraca perdagangan Oktober 2026: surplus US$1,65 miliar — ekspor US$27,83 miliar (+15,08% y-on-y) dan impor US$26,18 miliar (+20,03% y-on-y). Surplus nonmigas US$5,81 miliar menutup defisit migas US$4,15 miliar; secara kumulatif Januari–Oktober 2026 surplus US$12,26 miliar, jauh di bawah US$35,92 miliar pada periode yang sama 2025 karena defisit migas kumulatif US$27,76 miliar. Dalam rilis yang sama BPS mencatat inflasi November 2026 sebesar 3,01% (y-on-y), turun dari 3,23% pada Oktober 2026; secara bulanan terjadi deflasi 0,04%, IHK 112,51, inflasi inti 2,41%, dan harga bergejolak 5,23%. BPS juga memproyeksikan produksi beras November 2026–Januari 2027 hanya 3,72 juta ton (−25,29% y-on-y) — potensi produksi padi 6,46 juta ton GKG (−25,33%) dari luas panen 1,16 juta ha (−6,41%) — akibat kekeringan El Niño yang diperkirakan lebih kuat dari 2023; proyeksi produksi beras setahun penuh 2026 direvisi menjadi 33,04 juta ton (−4,77% dari 2025).
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden dan "Bapak Pembangunan Nasional", penentu arah kebijakan ekonomi tertinggi.
 - **Widjojo Nitisastro** — Menteri Perencanaan Pembangunan Nasional/Ketua Bappenas, arsitek utama tim teknokrat ekonomi Orde Baru.
@@ -145,6 +157,9 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 - **BPS (2 Nov 2026):** *BPS Catat Inflasi Tahunan Oktober 2026 Mencapai 3,23 Persen* — neraca perdagangan September 2026 surplus US$3,36 miliar (nonmigas US$5,67 miliar, migas defisit US$2,31 miliar; ekspor US$27,59 miliar, impor US$24,23 miliar; kumulatif Jan–Sep 2026 US$10,61 miliar); inflasi Oktober 2026 3,23% (y-on-y): https://www.bps.go.id/id/news/2026/11/02/944/bps-catat-inflasi-tahunan-oktober-2026-mencapai-3-23-persen.html
 - **Bank Indonesia (18 Nov 2026):** *Tinjauan Kebijakan Moneter November 2026* — RDG 17–18 Nov 2026 menaikkan BI-Rate 25 bps menjadi 6,00%, Deposit Facility 5,25%, Lending Facility 6,75% (Siaran Pers No. 28/254/DKom): https://www.bi.go.id/id/publikasi/laporan/Pages/TKM-November-2026.aspx
 - **Bank Indonesia (20 Nov 2026):** *Neraca Pembayaran Indonesia Triwulan III 2026 Surplus, Ketahanan Eksternal Terjaga* — NPI surplus US$0,1 miliar; defisit transaksi berjalan US$2,0 miliar (0,5% PDB); transaksi modal dan finansial surplus US$2,1 miliar; cadangan devisa US$146,3 miliar akhir September 2026: https://www.bi.go.id/id/iru/highlight-news/Pages/Neraca-Pembayaran-Indonesia-Triwulan-III-2026-Surplus,-Ketahanan-Eksternal-Terjaga.aspx
+- **Bank Indonesia (1 Des 2026):** *Surplus Neraca Perdagangan Berlanjut* — neraca perdagangan Oktober 2026 surplus US$1,65 miliar (data BPS; nonmigas surplus US$5,81 miliar, migas defisit US$4,15 miliar; kumulatif Jan–Okt 2026 US$12,26 miliar): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826126.aspx
+- **Investor Daily (1 Des 2026):** *Inflasi November 3,01%* — BPS: inflasi November 2026 3,01% (y-on-y), deflasi bulanan 0,04%, IHK 112,51; inflasi inti 2,41%: https://investor.id/macroeconomy/464021/inflasi-november-301-harga-pangan-jadi-biang-kerok
+- **Media Kompeten (1 Des 2026):** *Produksi Beras Indonesia Turun 22,96 Persen pada Oktober 2026* — BPS: produksi beras Oktober 2026 2,11 jt ton (−22,96% yoy); proyeksi Nov 2026–Jan 2027 3,72 jt ton (−25,29% yoy), padi 6,46 jt ton GKG, luas panen 1,16 jt ha: https://www.mediakompeten.co.id/produksi-beras-indonesia-turun-oktober-2026
 - **John Bresnan, *Managing Indonesia* (1993), Bab 7 "The Pertamina Crisis":** https://ciaotest.cc.columbia.edu/book/bresnan/bresnan17.html
 - **"Kelompok Antarpemerintah bagi Indonesia (IGGI)"**, Wikipedia bahasa Indonesia: https://id.wikipedia.org/wiki/Kelompok_Antarpemerintah_bagi_Indonesia
 - **"Consultative Group on Indonesia (CGI)"**, Wikipedia bahasa Inggris: https://en.wikipedia.org/wiki/Consultative_Group_on_Indonesia

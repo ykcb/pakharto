@@ -2,8 +2,8 @@
 title: "Kopkamtib (Komando Operasi Pemulihan Keamanan dan Ketertiban)"
 description: "Lembaga keamanan ekstra-yudisial terkuat era Orde Baru yang berwenang melakukan penangkapan tanpa batas waktu peradilan, penyensoran pers, dan penanganan ancaman subversi 1965–1988."
 date: 1965-10-10
-updated: 2026-11-24
-last_updated: "2026-11-24"
+updated: 2026-12-09
+last_updated: "2026-12-09"
 entity_type: organisasi
 entity_id: "kopkamtib"
 aliases:
@@ -55,6 +55,9 @@ sumber:
   - url: https://www.terasjakarta.id/pigai-koordinasi-penanganan-kasus-ham
     judul: "Pigai soroti minimnya koordinasi Kemenko dalam penanganan HAM (17–18 Nov 2026) — Teras Jakarta [TERVERIFIKASI 2026-11-24]"
     tanggal: 2026-11-24
+  - url: https://apakabar.co.id/news/natalius-pigai-pemulihan-korban-pelanggaran-ham-berat-perlu-diperkuat/
+    judul: "Natalius Pigai: Pemulihan Korban Pelanggaran HAM Berat Perlu Diperkuat — rancangan Inpres baru pengganti Inpres 2/2023, 26 menteri/lembaga, Menteri HAM memimpin pelaksanaan (keterangan tertulis 7 Des 2026) [TERVERIFIKASI 2026-12-09]"
+    tanggal: 2026-12-09
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -145,6 +148,8 @@ Pada 9 November 2026, pemerintah membentuk tim khusus (kelompok kerja) untuk men
 
 Di jalur non-yudisial, Kementerian HAM telah merampungkan draf revisi Inpres No. 2 Tahun 2023 tentang pemulihan korban 12 peristiwa pelanggaran HAM berat: menurut Menteri HAM Natalius Pigai dalam rapat dengan Komisi XIII DPR pada 17 November 2026, draf itu selesai sekitar enam bulan sebelumnya dan sudah diserahkan ke Istana sekitar lima bulan sebelumnya, lalu dikoordinasikan harmonisasinya oleh Yusril dan tinggal diserahkan ke Kementerian Sekretariat Negara untuk ditandatangani Presiden. Menurut Komnas HAM, sekitar 7.000 korban telah teridentifikasi, tetapi baru sekitar 600 orang — kurang dari 10 persen — yang sudah dipulihkan haknya (pernyataan Direktur Jenderal Pelayanan dan Kepatuhan HAM Munafrizal Manan, 15 Desember 2025); pemulihan itu meliputi antara lain bantuan perumahan, bantuan sosial, pendidikan, dan ibadah haji, dan baru dapat disalurkan setelah revisi Inpres ditandatangani. Dalam rapat yang sama, Pigai juga menyoroti minimnya koordinasi lintas kementerian: menurutnya, selama dua tahun tiga bulan masa kepemimpinannya, Kementerian HAM, Kementerian Hukum, dan Kementerian Imigrasi tidak pernah diundang rapat koordinasi oleh Kemenko Kumham Imipas.
 
+Perkembangan terbaru di jalur non-yudisial diumumkan Menteri HAM Natalius Pigai dalam keterangan tertulis 7 Desember 2026: rancangan Instruksi Presiden tentang Pelaksanaan Rekomendasi Penyelesaian Non-Yudisial Pelanggaran HAM yang Berat — disiapkan Kementerian HAM dan telah disepakati kementerian/lembaga terkait — akan menggantikan Inpres No. 2 Tahun 2023, dengan substansi yang menurut Pigai tidak berubah ("12 kasus sama, restitusi korban, rekonsiliasi dan rehabilitasi sama"). Rancangan itu memerintahkan 26 menteri dan pimpinan lembaga menjalankan pemulihan secara terpadu; perubahan utamanya adalah penugasan Menteri HAM memimpin pelaksanaan rekomendasi — memverifikasi data dan kebutuhan korban, menetapkan penerima dan program, mengoordinasikan kementerian/lembaga penyedia, dan memantau pelaksanaan — sementara Menko Kumham Imipas menyelaraskan kebijakan, mengevaluasi, dan melapor kepada Presiden, dan setiap kementerian/lembaga wajib melapor paling sedikit setiap enam bulan. Programnya mencakup beasiswa, layanan kesehatan prioritas, konseling/pemulihan trauma, rumah layak huni, dukungan pekerjaan dan usaha, bantuan sosial, layanan administrasi kependudukan, pemulihan hak kepegawaian korban berstatus PNS, layanan keagamaan, dan prioritas dokumen kewarganegaraan/keimigrasian tanpa biaya bagi korban di luar negeri; di sisi pencegahan direncanakan memorial di lokasi peristiwa, Kampung Rekonsiliasi Perdamaian (Kampung Redam) sebagai ruang dialog berbasis komunitas, serta penguatan pendidikan/pelatihan dan kelembagaan HAM di TNI-Polri. Rancangan itu tetap menugaskan Jaksa Agung berkoordinasi dalam penanganan dugaan pelanggaran HAM berat, sehingga jalur non-yudisial dinyatakan tidak menutup proses hukum. Statusnya per 9 Desember 2026: belum disahkan — menurut Pigai, sesuai surat Menteri Sekretaris Negara rancangan itu telah disampaikan kepada Menko Kumham Imipas untuk diproses lebih lanjut sebelum diajukan kepada Presiden. Catatan urutan: pada 17 November 2026 Pigai menyatakan draf tinggal diserahkan ke Kementerian Sekretariat Negara untuk ditandatangani Presiden; keterangan 7 Desember 2026 menempatkan rancangan itu di Menko Kumham Imipas untuk pemrosesan lanjutan — halaman ini mencatat kedua pernyataan itu apa adanya tanpa menyimpulkan ada kemunduran proses. Di jalur yudisial, hingga 9 Desember 2026 tidak ditemukan laporan rapat lanjutan kelompok kerja 13 kasus setelah pembentukannya pada 9 November 2026.
+
 [Inferensi: dua jalur 2026 — kelompok kerja yudisial untuk 13 kasus dan revisi Inpres non-yudisial untuk 12 peristiwa — menunjukkan pemerintah memisahkan penyelesaian yudisial dan pemulihan korban, tetapi keduanya masih tertahan di tahap koordinasi antarlembaga: pokja ditolak Komnas HAM, draf Inpres menunggu tanda tangan Presiden.]
 
 ## Sumber
@@ -157,6 +162,7 @@ Di jalur non-yudisial, Kementerian HAM telah merampungkan draf revisi Inpres No.
 - **Inpres No. 2 Tahun 2023:** Pelaksanaan Rekomendasi Penyelesaian Non-Yudisial Pelanggaran HAM Berat (15 Mar 2023; 12 peristiwa, termasuk 1965–1966 dan Petrus).
 - **Tim khusus 13 kasus HAM berat (9 Nov 2026):** dibentuk Kemenko Kumham Imipas bersama Kejaksaan Agung, dipimpin Otto Hasibuan; Yusril: baru 4 dari 17 kasus disidangkan (RCTI+/iNews).
 - **Komnas HAM (9 Nov 2026):** menolak bergabung dengan kelompok kerja 13 kasus; Yusril: tim tidak campuri independensi Komnas HAM-Kejagung (Majalah Nusantara; ANTARA via Lapor).
+- **Kementerian HAM (7 Des 2026):** rancangan Inpres baru pengganti Inpres No. 2 Tahun 2023 — 26 menteri/lembaga, Menteri HAM memimpin pelaksanaan, laporan berkala enam bulanan, memorial dan Kampung Redam; status belum disahkan, rancangan disampaikan ke Menko Kumham Imipas untuk diproses lebih lanjut (keterangan tertulis Pigai, via Apakabar).
 - **Kementerian HAM (17 Nov 2026):** draf revisi Inpres pemulihan korban 12 peristiwa selesai dan menunggu tanda tangan Presiden; ~7.000 korban teridentifikasi, ~600 sudah dipulihkan (Penadata; Teras Jakarta; ANTARA).
 - **Keppres No. 64 Tahun 1971:** Perombakan Kabinet Pembangunan I (9 Sep 1971; Panggabean pindah ke Menneg/Wakil Panglima ABRI, Soemitro menjadi Pangkopkamtib).
 - **Sudomo (1983):** *Kebijaksanaan dan Langkah-langkah Kopkamtib dalam Pemulihan Keamanan Nasional*.

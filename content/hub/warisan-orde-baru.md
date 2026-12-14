@@ -2,8 +2,8 @@
 title: "Warisan Orde Baru"
 description: "Apa yang tersisa dari Orde Baru: lembaga dan infrastruktur yang masih dipakai hari ini — Bulog, Puskesmas, SD Inpres, jalan tol, satelit Palapa — serta data kemiskinan dan catatan olahraga yang dikoreksi dari sumbernya."
 date: 1967-03-12
-updated: 2026-11-30
-last_updated: "2026-11-30"
+updated: 2026-12-08
+last_updated: "2026-12-08"
 entity_type: topik
 entity_id: "warisan-orde-baru"
 aliases:
@@ -67,6 +67,21 @@ sumber:
   - url: https://lapor.co.id/berita/menteri-ara-pede-program-3-juta-rumah-tembus-1-3-juta-unit-di-2026
     judul: "Menteri Ara Pede Program 3 Juta Rumah Tembus 1,3 Juta Unit di 2026 — CNBC Indonesia via Lapor.co.id, 23 Nov 2026"
     tanggal: 2026-11-30
+  - url: https://investortrust.id/business/124013/bulog-salurkan-1-juta-ton-beras-sphp-demi-perkuat-daya-beli-masyarakat
+    judul: "Bulog Salurkan 1 Juta Ton Beras SPHP demi Perkuat Daya Beli Masyarakat — InvestorTrust (ANTARA), 29 Nov 2026"
+    tanggal: 2026-12-08
+  - url: https://jabaronline.com/jelang-nataru-2027-pemerintah-tambah-kuota-beras-sphp-100-ribu-ton?modib-page=all
+    judul: "Jelang Nataru 2027, Pemerintah Tambah Kuota Beras SPHP 100 Ribu Ton — JabarOnline, 23 Nov 2026"
+    tanggal: 2026-12-08
+  - url: https://jdih.pkp.go.id/berita/pkp-targetkan-350-ribu-rumah-subsidi-menteri-pkp-minta-bp-tapera-genjot-penyaluran-kpr-flpp
+    judul: "Targetkan 350 Ribu Rumah Subsidi, Menteri PKP Minta BP Tapera Genjot Penyaluran KPR FLPP — JDIH Kementerian PKP, 17 Nov 2026"
+    tanggal: 2026-12-08
+  - url: https://jdih.pkp.go.id/berita/pkp-kebut-program-3-juta-rumah-kementerian-pkp-targetkan-realisasi-anggaran-terus-meningkat
+    judul: "Kebut Program 3 Juta Rumah, Kementerian PKP Targetkan Realisasi Anggaran Terus Meningkat — JDIH Kementerian PKP, 2 Nov 2026"
+    tanggal: 2026-12-08
+  - url: https://jdih.pkp.go.id/berita/pkp-hingga-2-desember-2026-realisasi-penyaluran-kredit-program-perumahan-secara-nasional-capai-rp-3205-triliun
+    judul: "Hingga 2 Desember 2026, Realisasi Penyaluran Kredit Program Perumahan Secara Nasional Capai Rp32,05 Triliun — JDIH Kementerian PKP, 3 Des 2026"
+    tanggal: 2026-12-08
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -97,14 +112,14 @@ Pelajaran sebaliknya sama pentingnya: warisan yang bertumpu pada fondasi keuanga
 
 | Warisan | Tahun | Keterangan |
 |---|---|---|
-| **Bulog** (Badan Urusan Logistik) | 1967 | Mengelola cadangan dan stabilisasi harga beras; menjadi Perum Bulog 20 Januari 2003 (PP 7/2003), masih beroperasi hingga kini. Pada Oktober 2026 Cadangan Beras Pemerintah (CBP) yang dikelolanya mencapai sekitar 4,5 juta ton — disebut Perum Bulog sebagai yang terbesar di ASEAN — dengan realisasi pengadaan gabah dan beras dalam negeri lebih dari 4,4 juta ton setara beras hingga 8 November 2026, rekor pengadaan tertinggi sepanjang sejarah Bulog (melampaui target 4 juta ton; capaian 27 Oktober 2026 tercatat 4.238.543 ton atau 105,96% dari target); penyerapan diperintahkan berlanjut hingga Desember 2026 dengan Harga Pembelian Pemerintah Rp6.500/kg; Bantuan Pangan Beras Oktober–Desember 2026 menyasar sekitar 33,2 juta penerima |
+| **Bulog** (Badan Urusan Logistik) | 1967 | Mengelola cadangan dan stabilisasi harga beras; menjadi Perum Bulog 20 Januari 2003 (PP 7/2003), masih beroperasi hingga kini. Pada Oktober 2026 Cadangan Beras Pemerintah (CBP) yang dikelolanya mencapai sekitar 4,5 juta ton — disebut Perum Bulog sebagai yang terbesar di ASEAN — dengan realisasi pengadaan gabah dan beras dalam negeri lebih dari 4,4 juta ton setara beras hingga 8 November 2026, rekor pengadaan tertinggi sepanjang sejarah Bulog (melampaui target 4 juta ton; capaian 27 Oktober 2026 tercatat 4.238.543 ton atau 105,96% dari target); penyerapan diperintahkan berlanjut hingga Desember 2026 dengan Harga Pembelian Pemerintah Rp6.500/kg; Bantuan Pangan Beras Oktober–Desember 2026 menyasar sekitar 33,2 juta penerima; penyaluran beras SPHP 2026 mencapai 1.049.050 ton hingga 29 November 2026 (tahap Maret–September 828.000 ton dan tambahan Oktober–20 November 200.000 ton, keduanya 100% dari target), lalu pemerintah menambah penugasan 100.000 ton untuk 21 November–31 Desember 2026 sehingga total penyaluran SPHP 2026 diproyeksikan 1,35 juta ton; CBP sekitar 4,5 juta ton dan diperkirakan mencukupi hingga pertengahan 2027 |
 | **ASEAN** (pendiri) | 1967 | Deklarasi Bangkok, 8 Agustus 1967; Indonesia salah satu dari lima pendiri |
 | **Puskesmas** | 1968 | Pusat kesehatan masyarakat di kecamatan; layanan kesehatan dasar, terutama pedesaan — 10.354 unit teregistrasi pada Semester I 2026 (Kepmenkes HK.01.07/MENKES/1206/2026, 22 Oktober 2026; 5.989 non rawat inap + 4.365 rawat inap), naik dari 10.268 unit pada 2024; 9.000 di antaranya sudah menerapkan Integrasi Layanan Primer (ILP) per 24 Juli 2026, dengan 156.811 posyandu siklus hidup aktif dan 1.585.254 kader; pemerintah menargetkan 1.988 puskesmas baru pada 2027–2029 |
 | **BKKBN** (Keluarga Berencana) | 1970 | Program KB nasional; menurunkan laju pertumbuhan penduduk |
 | **Bendungan Sutami** (Karangkates), Malang | 1972 | PLTA 105 MW dan irigasi Sungai Brantas |
 | **SD Inpres** | 1973 | Pembangunan sekolah dasar di seluruh Indonesia lewat Instruksi Presiden — 61.807 sekolah dibangun 1973–1978 (Duflo 2001) |
 | **BKPM** (Badan Koordinasi Penanaman Modal) | 1973 | Satu pintu perizinan investasi; masih ada hingga kini |
-| **Perumnas** | 1974 | Perumahan rakyat bersubsidi bagi berpenghasilan rendah dan menengah; kelanjutannya kini antara lain Program 3 Juta Rumah (Kementerian Perumahan dan Kawasan Permukiman) yang mencatat realisasi kumulatif 2.013.434 unit hingga 15 November 2026 (1.188.871 rumah baru + 824.563 renovasi rumah tidak layak huni), dengan 1.161.024 unit sepanjang 2026 hingga tanggal itu dan perkiraan Menteri PKP sekitar 1,3 juta unit sampai akhir 2026 (raker Baleg DPR, 23 November 2026) |
+| **Perumnas** | 1974 | Perumahan rakyat bersubsidi bagi berpenghasilan rendah dan menengah; kelanjutannya kini antara lain Program 3 Juta Rumah (Kementerian Perumahan dan Kawasan Permukiman) yang mencatat realisasi kumulatif 2.013.434 unit hingga 15 November 2026 (1.188.871 rumah baru + 824.563 renovasi rumah tidak layak huni), dengan 1.161.024 unit sepanjang 2026 hingga tanggal itu dan perkiraan Menteri PKP sekitar 1,3 juta unit sampai akhir 2026 (raker Baleg DPR, 23 November 2026); dari sisi pembiayaan, penyaluran KPR subsidi FLPP mencapai 207.023 unit hingga 17 November 2026 (59,15% dari target tahunan 350.000 unit, nilai Rp25,80 triliun) dan Kredit Program Perumahan (KUR Perumahan) mencapai Rp32,05 triliun kepada 128.166 debitur hingga 2 Desember 2026; program Bedah Rumah (BSPS) mencatat progres fisik 332.453 unit (83,11% dari alokasi 400.000 unit) per 1 November 2026 |
 | **PMP** (Pendidikan Moral Pancasila) | 1975 | Mata pelajaran wajib di sekolah; bagian dari kurikulum 1975 |
 | **IPTN** (Industri Pesawat Terbang Nusantara) | 1976 | Industri dirgantara di bawah B.J. Habibie; cikal bakal PT Dirgantara Indonesia |
 | **[[peristiwa/peluncuran-satelit-palapa-1976|Satelit Palapa]]** | 1976 | Satelit komunikasi domestik pertama; menyatukan jaringan telepon dan televisi antarpulau — dilanjutkan Palapa Ring, jaringan serat optik 12.128 km yang diresmikan 14 Oktober 2019 dan menghubungkan 514 kabupaten/kota |
@@ -214,6 +229,11 @@ Artikel "Prestasi olahraga jaman Orde Baru" di soehartois.com memuat banyak kesa
 - Kepmenkes HK.01.07/MENKES/1206/2026 tentang Data Puskesmas Teregistrasi Semester I Tahun 2026 (22 Oktober 2026) — 10.354 puskesmas (5.989 non rawat inap + 4.365 rawat inap): https://regpus.kemkes.go.id/media/dokumen/publikasi/2026-10-28/KMK_No.HK.01.07-MENKES-1206-2026_ttg_Puskesmas_Teregistrasi_Ke91dny.pdf
 - "Layanan Primer Berdasarkan Siklus Hidup Ujung Tombak Layanan", Kementerian Kesehatan — 9.000 puskesmas menerapkan ILP per 24 Juli 2026, 7.508 BLUD, 156.811 posyandu siklus hidup aktif, 1.585.254 kader: https://kemkes.go.id/eng/layanan-primer-berdasarkan-siklus-hidup-ujung-tmbak-layanan
 - "Menteri Ara Pede Program 3 Juta Rumah Tembus 1,3 Juta Unit di 2026", CNBC Indonesia via Lapor.co.id — realisasi kumulatif 2.013.434 unit hingga 15 November 2026 (1.188.871 baru + 824.563 renovasi), 1.161.024 unit sepanjang 2026, proyeksi akhir 2026 sekitar 1,3 juta unit (raker Baleg DPR, 23 November 2026): https://lapor.co.id/berita/menteri-ara-pede-program-3-juta-rumah-tembus-1-3-juta-unit-di-2026
+- "Bulog Salurkan 1 Juta Ton Beras SPHP demi Perkuat Daya Beli Masyarakat", InvestorTrust (ANTARA) — penyaluran SPHP 1.049.050 ton hingga 29 November 2026, tambahan penugasan 100.000 ton untuk 21 November–31 Desember 2026, CBP sekitar 4,5 juta ton: https://investortrust.id/business/124013/bulog-salurkan-1-juta-ton-beras-sphp-demi-perkuat-daya-beli-masyarakat
+- "Jelang Nataru 2027, Pemerintah Tambah Kuota Beras SPHP 100 Ribu Ton", JabarOnline — total penyaluran SPHP 2026 diproyeksikan 1,35 juta ton; cadangan beras nasional sekitar 4,5 juta ton (23 November 2026): https://jabaronline.com/jelang-nataru-2027-pemerintah-tambah-kuota-beras-sphp-100-ribu-ton?modib-page=all
+- "Targetkan 350 Ribu Rumah Subsidi, Menteri PKP Minta BP Tapera Genjot Penyaluran KPR FLPP", JDIH Kementerian PKP — penyaluran FLPP 207.023 unit hingga 17 November 2026 (59,15% dari target 350.000 unit, nilai Rp25,80 triliun): https://jdih.pkp.go.id/berita/pkp-targetkan-350-ribu-rumah-subsidi-menteri-pkp-minta-bp-tapera-genjot-penyaluran-kpr-flpp
+- "Kebut Program 3 Juta Rumah, Kementerian PKP Targetkan Realisasi Anggaran Terus Meningkat", JDIH Kementerian PKP — BSPS progres fisik 332.453 unit (83,11% dari alokasi 400.000 unit) per 1 November 2026: https://jdih.pkp.go.id/berita/pkp-kebut-program-3-juta-rumah-kementerian-pkp-targetkan-realisasi-anggaran-terus-meningkat
+- "Hingga 2 Desember 2026, Realisasi Penyaluran Kredit Program Perumahan Secara Nasional Capai Rp32,05 Triliun", JDIH Kementerian PKP — KPP Rp32,05 triliun kepada 128.166 debitur hingga 2 Desember 2026: https://jdih.pkp.go.id/berita/pkp-hingga-2-desember-2026-realisasi-penyaluran-kredit-program-perumahan-secara-nasional-capai-rp-3205-triliun
 - PP No. 7 Tahun 2003 tentang Pendirian Perum Bulog — status Bulog menjadi Perum sejak 20 Januari 2003 (teks peraturan via 123dok): https://text-id.123dok.com/document/yjdn8v6y-index-of-produkhukum-sekneg-pp-no-7-th-2003.html
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 - Tambahan batch 3 (Program Orde Baru) — serial "50 Program", soehartois.com: Bagian 2 (IDT, KUT, Posyandu, GNOTA): https://www.soehartois.com/2024/10/2-10-program-orde-baru-atau-dimasa.html ; Bagian 3 (Wajar 9 Tahun): https://www.soehartois.com/2024/10/3-20-program-orde-baru-atau-dimasa.html

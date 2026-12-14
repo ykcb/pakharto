@@ -2,8 +2,8 @@
 title: "Kasus Kedung Ombo (1985–1994)"
 description: "Pembangunan Waduk Kedung Ombo (1985–1994): irigasi 60.000 hektare dan PLTA 22,5 MW untuk swasembada pangan — dengan biaya penggusuran 5.399 keluarga dan sengketa ganti rugi yang berujung ke Mahkamah Agung."
 date: 1985-05-01
-updated: 2026-11-26
-last_updated: "2026-11-26"
+updated: 2026-12-12
+last_updated: "2026-12-12"
 entity_type: peristiwa
 entity_id: "kasus-kedung-ombo"
 aliases:
@@ -59,6 +59,12 @@ sumber:
   - url: https://www.perhutani.co.id/perhutani-dan-dinas-lhk-laksanakan-pertek-rencana-pembangunan-plts-terapung-kedungombo/
     judul: "Perhutani (30 Sep 2025), 'Perhutani dan Dinas LHK Laksanakan Pertek Rencana Pembangunan PLTS Terapung Kedungombo' — sumber primer peninjauan lapangan PPKH SUTT 150 kV [TERVERIFIKASI 2026-11-26]"
     tanggal: 2026-11-26
+  - url: https://listrikindonesia.com/detail/22017/pln-teken-ppa-dengan-acwa-serap-listrik-dari-plts-kedungombo-100-mwac
+    judul: "PLN & ACWA Teken PPA PLTS Kedungombo 100 MWac — Listrik Indonesia (PPA 4 Des 2026, target operasi akhir 2028, skema BOO 25 tahun, ~206 GWh/tahun)"
+    tanggal: 2026-12-12
+  - url: https://investortrust.id/business/125100/pln-gandeng-perusahaan-energi-arab-saudi-bangun-plts-terapung-100-mw-di-waduk-kedungombo
+    judul: "PLN Gandeng Perusahaan Energi Arab Saudi Bangun PLTS Terapung 100 MW di Waduk Kedungombo — InvestorTrust (PPA 4 Des 2026, NAF Bali)"
+    tanggal: 2026-12-12
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -113,7 +119,7 @@ Sedimentasi menggerus tampungan waduk dari tahun ke tahun: studi dinamika sedime
 
 Kajian akademik 2026 (tesis magister Universitas Sebelas Maret, Teguh Wibowo Mukti) mengoptimalkan pola operasi waduk berdasarkan data inflow 2005–2025 dari BBWS Pemali Juana: kebutuhan air irigasi tertinggi terjadi pada Mei Periode II (128,81 juta m³) dan terendah pada Maret Periode II (31,16 juta m³); optimasi menaikkan reliabilitas pasokan dari 70,83% menjadi 95,83% pada skenario debit andalan Q20, dan hasilnya dipakai sebagai dasar penyusunan Rencana Tahunan Operasi Waduk (RTOW) alternatif.
 
-Rencana berikutnya adalah PLTS terapung 100 MW (Proyek Strategis Nasional, PLN Indonesia Power): pembangunan ditargetkan mulai 2025 dengan operasi komersial akhir 2026/awal 2027; per September 2025 proyek masih pada tahap perizinan penggunaan kawasan hutan. Perizinan itu melangkah ke tahap pertimbangan teknis: pada 30 September 2025, Perhutani (KPH Telawa dan KPH Gundih) bersama Dinas Lingkungan Hidup dan Kehutanan Jawa Tengah melakukan peninjauan lapangan untuk Persetujuan Penggunaan Kawasan Hutan (PPKH) atas saluran udara tegangan tinggi (SUTT) 150 kV PLTS Terapung Kedungombo–Gardu Induk Kedungombo. Proyek kembarnya di Waduk Gajahmungkur, Wonogiri — sesama PSN PLTS terapung Jawa Tengah — sudah mulai dibangun: groundbreaking 25 Agustus 2026 bersamaan dengan peluncuran program nasional PLTS 100 GWp oleh Presiden Prabowo Subianto, kapasitas 134,2 MWp (100 MWac), investasi sekitar Rp1,6 triliun, dan target beroperasi Desember 2027 dengan proyeksi 218 GWh listrik per tahun. Untuk PLTS Terapung Kedungombo sendiri belum ada kabar pembangunan setelah tahap Pertek September 2025.
+Rencana berikutnya adalah PLTS terapung 100 MW (Proyek Strategis Nasional): per September 2025 proyek masih pada tahap perizinan penggunaan kawasan hutan. Perizinan itu melangkah ke tahap pertimbangan teknis: pada 30 September 2025, Perhutani (KPH Telawa dan KPH Gundih) bersama Dinas Lingkungan Hidup dan Kehutanan Jawa Tengah melakukan peninjauan lapangan untuk Persetujuan Penggunaan Kawasan Hutan (PPKH) atas saluran udara tegangan tinggi (SUTT) 150 kV PLTS Terapung Kedungombo–Gardu Induk Kedungombo. Proyek kembarnya di Waduk Gajahmungkur, Wonogiri — sesama PSN PLTS terapung Jawa Tengah — sudah mulai dibangun: groundbreaking 25 Agustus 2026 bersamaan dengan peluncuran program nasional PLTS 100 GWp oleh Presiden Prabowo Subianto, kapasitas 134,2 MWp (100 MWac), investasi sekitar Rp1,6 triliun, dan target beroperasi Desember 2027 dengan proyeksi 218 GWh listrik per tahun. Untuk PLTS Terapung Kedungombo sendiri, langkah maju terjadi pada 4 Desember 2026: PLN dan ACWA Power menandatangani Perjanjian Jual Beli Listrik (PPA) di sela New Asia Forum 2026 di Bali — proyek 100 MWac yang dikembangkan PT Hijaunesia ACWA Kedungombo dengan skema *Build, Own, Operate* (BOO) selama 25 tahun, diproyeksikan menghasilkan sekitar 206 GWh listrik per tahun untuk sistem Jawa–Madura–Bali (Jamali), dengan PLN sebagai penyerap seluruh listriknya. Target operasi komersial bergeser ke akhir 2028 — dari target sebelumnya akhir 2026/awal 2027 — dan setelah PPA proyek masuk tahap pemenuhan pembiayaan (*financial close*), dengan konstruksi diharapkan mulai 2027.
 
 Pada kemarau 2026, waduk kembali berfungsi sebagai penyelamat panen: BBWS Pemali Juana merilis air melalui Bendung Klambu menuju Daerah Irigasi Klambu Kanan pada 21–23 Agustus 2026 (debit sekitar 3,141 m³/detik) untuk menyelamatkan tanaman padi di Kabupaten Pati yang terancam kekeringan — bukan untuk membuka musim tanam baru. Aliran dari waduk dibuka kembali pada 15 September 2026 dan air mulai memasuki Sungai Juwana di Pati; petani membersihkan eceng gondok dan pendangkalan sungai pada 22 September 2026 agar air dapat dimanfaatkan.
 
@@ -161,6 +167,9 @@ Pada kemarau 2026, waduk kembali berfungsi sebagai penyelamat panen: BBWS Pemali
 ### 2026-11-24
 - Pengadilan Tinggi Tata Usaha Negara Jakarta mengucapkan Putusan Nomor 228/B/2026/PT.TUN.JKT yang **menguatkan** putusan tingkat pertama (gugatan dinyatakan Tidak Diterima) atas Keppres No. 116/TK/Tahun 2025 tentang gelar Pahlawan Nasional almarhum Soeharto. Penggugat Bejo — ahli waris almarhum Parman Sopawiro, yang namanya tercatat dalam gugatan warga Kedung Ombo di Pengadilan Negeri Semarang — dinyatakan tidak mempunyai kepentingan langsung dengan Keppres; majelis berpedoman pada *notoire feiten* dan Peninjauan Kembali MA Nomor 650 PK/Pdt/1994. Biaya perkara tingkat banding sebesar Rp250.000,00 dibebankan kepada Pembanding. Rincian lengkap: [[hub/orde-baru|Orde Baru setelah 1998]].
 
+### 2026-12-04
+- PLN dan ACWA Power menandatangani Perjanjian Jual Beli Listrik (PPA) untuk PLTS Terapung Kedungombo 100 MWac di sela New Asia Forum 2026, Bali — pengembang PT Hijaunesia ACWA Kedungombo (skema BOO 25 tahun), proyeksi ±206 GWh/tahun untuk sistem Jamali, target operasi komersial akhir 2028 (bergeser dari target lama akhir 2026/awal 2027); tahap berikutnya *financial close*, konstruksi diharapkan mulai 2027.
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden RI yang meresmikan waduk dan menegaskan prioritas proyek strategis di atas keberatan warga.
 - **Romo Y. B. Mangunwijaya** — Rohaniwan dan aktivis kemanusiaan yang mendampingi dan mendirikan sekolah bagi anak-anak pengungsi genangan.
@@ -194,6 +203,8 @@ Pada kemarau 2026, waduk kembali berfungsi sebagai penyelamat panen: BBWS Pemali
 - **Teguh Wibowo Mukti (Universitas Sebelas Maret, Tesis 2026):** "Optimalisasi Operasi Waduk Kedungombo Untuk Pemenuhan Kebutuhan Air Irigasi" — https://digilib.uns.ac.id/dokumen/abstrak/1008136/Optimalisasi-Operasi-Waduk-Kedungombo-Untuk-Pemenuhan-Kebutuhan-Air-Irigasi — optimasi operasi waduk (inflow 2005–2025, HEC-ResSim & Excel Solver); reliabilitas Q20 naik 70,83%→95,83%; dasar RTOW alternatif.
 - **Perum Jasa Tirta I:** "Pengelolaan Ketersediaan Air" — https://jasatirta1.co.id/pengelolaan-ketersediaan-air/ — tampungan Waduk Kedungombo 2024 sebesar 544,28 juta m³; laju sedimentasi 1,96 juta m³/tahun (pengukuran 2025).
 - **Perhutani (30 September 2025):** "Perhutani dan Dinas LHK Laksanakan Pertek Rencana Pembangunan PLTS Terapung Kedungombo" — https://www.perhutani.co.id/perhutani-dan-dinas-lhk-laksanakan-pertek-rencana-pembangunan-plts-terapung-kedungombo/ — sumber primer peninjauan lapangan PPKH SUTT 150 kV PLTS Terapung Kedungombo–Gardu Induk Kedungombo.
+- **Listrik Indonesia (4 Desember 2026):** "PLN & ACWA Teken PPA PLTS Kedungombo 100 MWac" — https://listrikindonesia.com/detail/22017/pln-teken-ppa-dengan-acwa-serap-listrik-dari-plts-kedungombo-100-mwac — PPA PLN–ACWA di New Asia Forum 2026 Bali; pengembang PT Hijaunesia ACWA Kedungombo, skema BOO 25 tahun, ±206 GWh/tahun ke Jamali, target operasi akhir 2028, financial close berikutnya, konstruksi diharapkan 2027.
+- **InvestorTrust (9 Desember 2026):** "PLN Gandeng Perusahaan Energi Arab Saudi Bangun PLTS Terapung 100 MW di Waduk Kedungombo" — https://investortrust.id/business/125100/pln-gandeng-perusahaan-energi-arab-saudi-bangun-plts-terapung-100-mw-di-waduk-kedungombo — konfirmasi PPA 4 Desember 2026 dan target operasi akhir 2028.
 - **PTTUN Jakarta (24 November 2026):** *Salinan Putusan Nomor 228/B/2026/PT.TUN.JKT* (berkas PDF salinan putusan) — banding atas PTUN Jakarta No. 50/G/2026/PTUN.JKT; gugatan Bejo dinyatakan Tidak Diterima dan putusan tingkat pertama dikuatkan.
 
 ## Catatan presisi
@@ -202,4 +213,5 @@ Pada kemarau 2026, waduk kembali berfungsi sebagai penyelamat panen: BBWS Pemali
 - **Angka kapasitas tampung berbeda antar sumber:** 703 juta m³ adalah daya tampung awal (lihat tabel Fakta kunci), 634,6 juta m³ kapasitas aktif (Wikipedia, "Waduk Kedungombo"), dan 561,2 juta m³ kapasitas tampung normal menurut Kementerian PU (2025). Perbedaan ini mencerminkan definisi dan tahun pengukuran yang berbeda, ditambah penyusutan akibat sedimentasi — bukan kesalahan salah satu sumber.
 - **Tanggal putusan kasasi:** halaman ini sebelumnya menulis 11 Juli 1994; yang benar **18 Juli 1993** (Jurnal Hukum dan Peradilan, 2016; dikuatkan KYRI), dan PK pembatalnya **29 Oktober 1994** (bukan 1995). Salinan putusan dalam tesis UGM bertanggal 23 Juli 1993 — kemungkinan tanggal salinan, bukan tanggal putusan.
 - **Sungai Juwana / Silugonggo:** dua nama untuk sungai yang sama di Pati (Portal Harian, 24 September 2026, menulis "Sungai Juwana atau Silugonggo") — halaman memakai "Sungai Juwana" mengikuti sumber Portal Harian; rencana pembukaan aliran 15 September 2026 yang disebut Humas Pemkab Pati (7 September 2026) menuju "Sungai Silugonggo" merujuk aliran yang sama.
-- **Ditolak/ditunda (2026-11-26):** angka luas kekeringan Pati 2.655 ha vs 1.700 ha (Portal Harian 24 September 2026 memuat keduanya — tetap bertentangan, tidak dipakai); status pembangunan PLTS Terapung Kedungombo sendiri setelah Pertek September 2025 (belum ada kabar — hanya proyek kembarnya di Gajahmungkur yang sudah groundbreaking); pengajuan kasasi atas putusan 228/B/2026/PT.TUN.JKT (belum ada kabar hingga 26 November 2026).
+- **Target operasi PLTS Terapung Kedungombo:** target lama akhir 2026/awal 2027 (Dinas ESDM Jawa Tengah, Juli 2025) kini digantikan target akhir 2028 setelah PPA PLN–ACWA 4 Desember 2026; konstruksi diharapkan mulai 2027 setelah *financial close* — masih berupa harapan PLN Indonesia Power, bukan jadwal kontrak yang diumumkan.
+- **Ditolak/ditunda (2026-12-12):** angka luas kekeringan Pati 2.655 ha vs 1.700 ha (Portal Harian 24 September 2026 memuat keduanya — tetap bertentangan, tidak dipakai); pengajuan kasasi atas putusan 228/B/2026/PT.TUN.JKT (belum ada kabar hingga 12 Desember 2026).
