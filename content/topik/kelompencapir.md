@@ -2,8 +2,8 @@
 title: "Kelompencapir"
 description: "Kelompok Pendengar, Pembaca, dan Pemirsa (Kelompencapir): program penyuluhan pertanian Departemen Penerangan yang mempertemukan petani dan nelayan dengan penyuluh, menteri, bahkan Presiden — lewat radio, televisi, dan lomba cerdas cermat."
 date: 1984-06-18
-updated: 2026-11-27
-last_updated: "2026-11-27"
+updated: 2026-12-04
+last_updated: "2026-12-04"
 entity_type: topik
 entity_id: "kelompencapir"
 aliases:
@@ -48,6 +48,12 @@ sumber:
   - url: https://ketik.com/sleman/daerah/peringatan-hari-pangan-sedunia-2026-di-sleman-siap-digelar-wadahi-inovasi-kuliner-lokal-hingga-lomba-kelompencapir
     judul: "Peringatan Hari Pangan Sedunia 2026 di Sleman Siap Digelar, Wadahi Inovasi Kuliner Lokal hingga Lomba Kelompencapir — Ketik (Okt 2026)"
     tanggal: 2026-11-27
+  - url: https://ppid.ppnp.ac.id/2026/07/14/dosen-agribisnis-ppnp-tingkatkan-kompetensi-penyuluh-pertanian-situjuah-melalui-pelatihan-media-digital/
+    judul: "Dosen Agribisnis PPNP Tingkatkan Kompetensi Penyuluh Pertanian Situjuah Melalui Pelatihan Media Digital — PPID Politeknik Pertanian Negeri Payakumbuh (14 Jul 2026)"
+    tanggal: 2026-07-14
+  - url: https://aceh.brmp.pertanian.go.id/berita/brmp-aceh-raih-anugerah-keterbukaan-informasi-publik-2026-dengan-predikat-informatif
+    judul: "BRMP Aceh Raih Anugerah Keterbukaan Informasi Publik 2026 dengan Predikat Informatif — BRMP Aceh (30 Nov 2026)"
+    tanggal: 2026-11-30
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -90,6 +96,7 @@ Sebaliknya, nasib program ini juga menunjukkan batasnya: Kelompencapir sepenuhny
 | Kelanjutan | Kelompok Informasi Masyarakat (KIM) di bawah Dishubkominfo — diharapkan lebih demokratis dan bottom-up, tetapi perkembangannya tersendat karena masyarakat masih "alergi" pada yang berbau Orde Baru |
 | Kelompencapir Digital | 2026: Kementerian Pertanian mendorong ±35–38 ribu penyuluh pertanian tergabung dalam Kelompencapir Digital — sistem komunikasi dan pelaporan penyuluhan berbasis teknologi (rakor 14 Mar 2026, Bogor) |
 | Lomba Kelompencapir | 21 Okt 2026: Lomba Kelompencapir antar-kapanewon dalam peringatan Hari Pangan Sedunia tingkat Kabupaten Sleman (±500 peserta) |
+| Perluasan 2026 | 30 Nov 2026: Sekretaris Jenderal Kementan menyebut Kelompencapir Digital sebagai bagian dari ekosistem keterbukaan informasi Kementan — perluasan komunikasi dua arah |
 | Program terkait | Koran Masuk Desa (KMD) — koran masuk desa untuk mengatasi buta huruf, gagasan Harmoko di era yang sama |
 
 ## Penilaian
@@ -108,6 +115,8 @@ Nama Kelompencapir muncul kembali pada 2026 dalam dua bentuk yang berbeda. Perta
 
 Kedua, **lomba cerdas cermat** yang memakai nama lamanya: dalam peringatan Hari Pangan Sedunia (HPS) 2026 tingkat Kabupaten Sleman pada Rabu, 21 Oktober 2026 di halaman Dinas Pertanian, Pangan, dan Perikanan Sleman, digelar Lomba Kelompencapir antar-kapanewon — lomba adu cerdas, cermat, dan tangkas yang menguji pengetahuan, kekompakan, serta pemahaman penyuluh dan kelompok tani mengenai teknologi pertanian modern dan ketahanan pangan, diikuti sekitar 500 peserta dari petani, kelompok tani, kelompok wanita tani, gabungan kelompok tani, dan Desa Mandiri Pangan.
 
+Pada akhir 2026, Kelompencapir Digital mulai disebut sebagai bagian dari ekosistem informasi Kementerian Pertanian, bukan sekadar proyek penyuluhan: dalam Rapat Koordinasi Kehumasan dan Anugerah Keterbukaan Informasi Publik lingkup Kementan di Jakarta pada Senin, 30 November 2026, Sekretaris Jenderal Kementan Suwandi memaparkan penguatan ekosistem keterbukaan informasi — "mulai dari perluasan komunikasi dua arah melalui Kelompencapir Digital, percepatan layanan informasi, hingga tindak lanjut aduan masyarakat melalui kanal Lapor Pak Amran". Di tingkat daerah, program ini juga masuk ke kegiatan pendampingan penyuluh: dosen Agribisnis Politeknik Pertanian Negeri Payakumbuh (PPNP) melatih delapan penyuluh Balai Penyuluhan Pertanian Kecamatan Situjuah Limo Nagari, Kabupaten Lima Puluh Kota, dalam pengembangan media penyuluhan berbasis digital pada 24 Juni 2026 — kegiatan yang dinyatakan sebagai dukungan terhadap implementasi Kelompencapir Digital.
+
 ## Batas data
 
 - Artikel soehartois.com tentang Kelompencapir tidak memberi tanggal; tanggal 1978 dan 18 Juni 1984 di halaman ini berasal dari buku Sejarah Indonesia SMA Kelas XII dan catatan kontemporer.
@@ -116,7 +125,8 @@ Kedua, **lomba cerdas cermat** yang memakai nama lamanya: dalam peringatan Hari 
 - **Klaim Harmoko sebagai "pendiri" Kelompencapir** (Supriatma, 2024) tidak dimasukkan sebagai fakta: program diperkenalkan 1978, sementara Harmoko baru menjadi Menteri Penerangan pada 1983 — peran pastinya pada fase awal belum terverifikasi; yang terdokumentasi adalah formalisasi program lewat Kepmenpen No. 110/Kep/Menpen/1984 di masa jabatannya. Beberapa sumber lain justru menyebut Harmoko sebagai penggagasnya — Bimas Islam Kemenag menulis "Ia menggagas Kelompencapir … dan mengadakan lomba Kelompencapir sampai tingkat nasional"; jurnal SUSURGALUR (2020) menyebut Harmoko "membangun institusi baru di tengah masyarakat desa, yaitu KELOMPENCAPIR"; tesis UPI (2016) menyebut ia "menciptakan Kelompencapir". Ketiganya tidak menjelaskan tanggal 1978, sehingga konflik dengan tanggal perkenalan program tetap terbuka: yang terverifikasi adalah peran Harmoko pada formalisasi 1984 dan lomba tingkat nasional, bukan pada fase perkenalan 1978.
 - **Tanggal pembubaran Departemen Penerangan** kini dicatat 26 Oktober 1999 — departemen itu tidak dicantumkan dalam susunan Kabinet Persatuan Nasional (Keppres 355/M/1999); penggantinya, BIKN, dibentuk 7 Desember 1999 (Keppres 153/1999).
 - **Kelompencapir Digital bukan kelanjutan lembaga yang sama:** menurut Kementan, yang tergabung adalah penyuluh pertanian (±35–38 ribu orang), bukan kelompok petani/nelayan/peternak seperti Kelompencapir 1978–1984. Halaman ini mencatatnya sebagai kelanjutan nama dan fungsi penyuluhan, bukan kelanjutan lembaganya.
-- **Rencana RRI–Pemkab Rembang (2026) yang mengadopsi konsep Kelompencapir** tidak dimasukkan: tanggal beritanya (31 Januari) belum terverifikasi tahunnya dari sumber yang tersedia.
+- **Rencana RRI–Pemkab Rembang (2026) yang mengadopsi konsep Kelompencapir** tidak dimasukkan: tanggal beritanya (31 Januari) belum terverifikasi tahunnya dari sumber yang tersedia — pencarian ulang 4 Desember 2026 tidak menemukan sumber yang memverifikasi tahun beritanya.
+- **Perluasan akronim pada versi digital:** sejumlah unit Kementan menulis Kelompencapir Digital sebagai "Kelompok Penerima dan Pencari Informasi" (mis. PPNP, Juli 2026), berbeda dengan "Kelompok Pendengar, Pembaca, dan Pemirsa" pada program 1978–1984. Halaman ini memakai perluasan yang terakhir untuk program aslinya dan mencatat varian digitalnya apa adanya, tanpa memutuskan mana yang resmi.
 
 ## Sumber
 
@@ -133,6 +143,8 @@ Kedua, **lomba cerdas cermat** yang memakai nama lamanya: dalam peringatan Hari 
 - "Penguatan Sistem Informasi Penyuluhan, Kementan Dorong Seluruh Penyuluh Tergabung dalam Kelompencapir Digital", BPPSDMP Kementerian Pertanian — rakor 14 Mar 2026, ±35–38 ribu penyuluh, pelaporan berjenjang BPP–kabupaten–pusat: https://bppsdmp.pertanian.go.id/post/berita/penguatan-sistem-informasi-penyuluhan-kementan-dorong-seluruh-penyuluh-tergabung-dalam-kelompencapi
 - "Pemkab Sleman Perkuat Ketahanan Daerah Melalui Inovasi Digital, Pangan, dan Pemuda", Kominfo Kabupaten Sleman — HPS 2026, Lomba Kelompencapir antar-kapanewon, 21 Okt 2026: https://kominfo.slemankab.go.id/pemkab-sleman-perkuat-ketahanan-daerah-melalui-inovasi-digital-pangan-dan-pemuda/
 - "Peringatan Hari Pangan Sedunia 2026 di Sleman Siap Digelar, Wadahi Inovasi Kuliner Lokal hingga Lomba Kelompencapir", Ketik, Okt 2026 — ±500 peserta, Lomba Kelompencapir antar-kapanewon: https://ketik.com/sleman/daerah/peringatan-hari-pangan-sedunia-2026-di-sleman-siap-digelar-wadahi-inovasi-kuliner-lokal-hingga-lomba-kelompencapir
+- "Dosen Agribisnis PPNP Tingkatkan Kompetensi Penyuluh Pertanian Situjuah Melalui Pelatihan Media Digital", PPID Politeknik Pertanian Negeri Payakumbuh, 14 Jul 2026 — pelatihan 24 Jun 2026 untuk 8 penyuluh BPP Situjuah Limo Nagari; Kelompencapir Digital ditulis "Kelompok Penerima dan Pencari Informasi": https://ppid.ppnp.ac.id/2026/07/14/dosen-agribisnis-ppnp-tingkatkan-kompetensi-penyuluh-pertanian-situjuah-melalui-pelatihan-media-digital/
+- "BRMP Aceh Raih Anugerah Keterbukaan Informasi Publik 2026 dengan Predikat Informatif", BRMP Aceh — Rakor Kehumasan Kementan 30 Nov 2026, Sekjen Suwandi: perluasan komunikasi dua arah melalui Kelompencapir Digital: https://aceh.brmp.pertanian.go.id/berita/brmp-aceh-raih-anugerah-keterbukaan-informasi-publik-2026-dengan-predikat-informatif
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 
 Lihat juga: [[hub/kehidupan-rakyat|Kehidupan Rakyat dan Pembangunan Sosial]] · [[hub/repelita|Repelita]] · [[hub/warisan-orde-baru|Warisan Orde Baru]]
