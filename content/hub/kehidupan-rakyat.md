@@ -2,8 +2,8 @@
 title: "Kehidupan Rakyat dan Pembangunan Sosial"
 description: "Dinamika kehidupan masyarakat bawah era Orde Baru: Revolusi Hijau pedesaan, program Keluarga Berencana, SD Inpres, Transmigrasi massal, dan pengendalian perburuhan 1969–1998."
 date: 1969-04-01
-updated: 2026-12-06
-last_updated: "2026-12-06"
+updated: 2026-12-13
+last_updated: "2026-12-13"
 entity_type: topik
 entity_id: "kehidupan-rakyat"
 aliases:
@@ -80,6 +80,18 @@ sumber:
   - url: https://arasvara.id/news/2026/12/04/data-kemiskinan-kabupaten-kota-2026-bps/amp
     judul: "BPS: Data dan Informasi Kemiskinan Kabupaten/Kota 2026 (terbit 24 Nov 2026) — 268 dari 514 kab/kota di atas rata-rata nasional — Arasvara (4 Des 2026)"
     tanggal: 2026-12-06
+  - url: https://setneg.go.id/baca/index/presiden_prabowo_paparkan_capaian_ekonomi_nasional_soroti_kinerja_danantara_dan_penguatan_bumn
+    judul: "Presiden Prabowo Paparkan Capaian Ekonomi Nasional — Sidang Kabinet Paripurna 11 Des 2026: kemiskinan turun 0,16 persen dibanding Sep 2025 — Sekretariat Negara"
+    tanggal: 2026-12-13
+  - url: https://bernasnews.com/2026/12/09/bsu-2026-sebesar-rp600000-siap-disalurkan-1227-juta-pekerja-lolos-verifikasi/
+    judul: "BSU 2026 sebesar Rp600.000 siap disalurkan, 12,27 juta pekerja lolos verifikasi (Bakom RI, 8 Des 2026) — Bernas News"
+    tanggal: 2026-12-13
+  - url: https://literasihukum.com/berita/kemendes-pdt-perkuat-pengawasan-aturan-prioritas-dana-desa
+    judul: "Kemendes PDT Perkuat Pengawasan Aturan Prioritas Dana Desa — sosialisasi Permendesa PDT 11/2026, 9 Des 2026 — Literasi Hukum"
+    tanggal: 2026-12-13
+  - url: https://www.transmigrasi.go.id/mentrans-tantang-perguruan-tinggi-bangun-ekosistem-ekonomi-kawasan-transmigrasi-dari-hulu-hingga-hilir-pada-2027/
+    judul: "Mentrans Tantang Perguruan Tinggi Bangun Ekosistem Ekonomi Kawasan Transmigrasi dari Hulu hingga Hilir pada 2027 — penutupan Diseminasi Hasil TEP 2026, 11 Des 2026 — Kementerian Transmigrasi"
+    tanggal: 2026-12-13
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -163,6 +175,16 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 ### 2026-12-03
 - Tim 13 Ekspedisi Patriot ITB meresmikan *pilot project* pipanisasi air bersih di Kampung Bumi Sahaja (SP 2), Kawasan Transmigrasi Lereh, Distrik Yapsi, Kabupaten Jayapura — peresmian dilakukan 14 November 2026; air sumur bor dialirkan ke enam fasilitas umum (puskesmas pembantu, balai kampung, TK, PAUD, Polsek, masjid) sebagai implementasi awal Masterplan Pengembangan Infrastruktur Air Bersih Lereh (ITB, 3 Desember 2026).
 
+### 2026-12-08
+- Badan Komunikasi Pemerintah mengumumkan 12,27 juta pekerja memenuhi kriteria Bantuan Subsidi Upah (BSU) 2026 berdasarkan verifikasi dan validasi. Permenaker No. 18 Tahun 2026 (berlaku 4 Desember 2026) menetapkan BSU sebesar Rp600.000 per pekerja, dibayarkan sekaligus untuk periode November–Desember 2026, bagi peserta aktif BPJS Ketenagakerjaan sampai Agustus 2026 dengan upah paling banyak Rp3.500.000 per bulan (disesuaikan bila UMK/UMP setempat lebih tinggi). Menko Perekonomian Airlangga Hartarto menyatakan penyaluran diharapkan mulai setelah 14 Desember 2026; hingga 9 Desember 2026 bantuan belum dinyatakan cair. Angka 13,3 juta yang beredar adalah target/perkiraan awal, bukan hasil verifikasi.
+
+### 2026-12-09
+- Kementerian Desa dan PDT mensosialisasikan Permendesa PDT No. 11 Tahun 2026 tentang Rincian Prioritas Penggunaan Dana Desa (ditetapkan 13 November 2026, diundangkan 2 Desember 2026, Berita Negara 2026 Nomor 883; mencabut Permendesa PDTT No. 7 Tahun 2023). Prioritasnya mencakup pemenuhan kebutuhan dasar, sarana dan prasarana desa, pengembangan potensi ekonomi lokal, serta pemanfaatan sumber daya alam berkelanjutan. Total Dana Desa 2027 belum dapat dipastikan: Menteri Desa dan PDT Yandri Susanto (10 Desember 2026) menyebut kisaran sekitar Rp71 triliun dalam APBN 2027, sedangkan klaim Rp77 triliun yang beredar belum terverifikasi dari dokumen Kemenkeu/UU APBN — halaman ini tidak menetapkan salah satunya sebagai pagu final.
+- Kementerian Transmigrasi menggelar Diseminasi Hasil Tim Ekspedisi Patriot 2026 di Jakarta (9–11 Desember 2026), melibatkan 10 perguruan tinggi mitra. Pada penutupan 11 Desember 2026, Menteri Transmigrasi M. Iftitah Sulaiman meminta perguruan tinggi mitra membangun ekosistem ekonomi terintegrasi hulu–hilir di kawasan transmigrasi pada 2027 dan membuka peluang dukungan anggaran bagi usulan mereka; nominal anggaran belum diumumkan.
+
+### 2026-12-11
+- Dalam Sidang Kabinet Paripurna, Presiden Prabowo Subianto menyatakan tingkat kemiskinan turun 0,16 persen dibandingkan September 2025, tingkat pengangguran Agustus turun 0,1 persen, dan nilai tukar petani mencapai 132,84. Siaran pers Sekretariat Negara tidak menyebut level kemiskinan terbaru maupun periode pengukurannya, dan rilis BPS kemiskinan September 2026 belum ditemukan hingga 13 Desember 2026 — angka resmi terakhir yang terverifikasi tetap Maret 2026 sebesar 8,07%. Halaman ini tidak menurunkan sendiri level September 2026 dari pernyataan tersebut. Peraturan Pemerintah pelaksana UU No. 27 Tahun 2026 juga belum tercatat di JDIH Kemnaker per 11 Desember 2026 (tenggat 28 Oktober 2027).
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Pemrakarsa utama program Inpres (SD Inpres, Pasar Inpres, Jalan Inpres) dan tokoh sentral di balik penghargaan kependudukan PBB (*UN Population Award* 1989).
 - **Haryono Suyono** — Kepala BKKBN terlama (1983–1998) yang memimpin orkestrasi kampanye sosial KB hingga ke tingkat desa.
@@ -188,10 +210,14 @@ Di sisi lain, kebijakan penyeragaman administrasi desa melalui UU No. 5 Tahun 19
 - **PMK No. 7 Tahun 2026 (JDIH Kemenkeu, ditetapkan 9 Feb 2026, diundangkan 12 Feb 2026):** Pagu Dana Desa 2026 Rp60,57 triliun (Rp59,57 triliun formula + Rp1 triliun insentif); 58,03% (Rp34,57 triliun) untuk KDMP — https://jdih.kemenkeu.go.id/api/download/da4ae3ff-7568-4d40-9fc9-f762636d96b3/7 Tahun 2026.pdf
 - **Penutupan TEP 2026 non-Papua (23–27 Nov 2026):** Diseminasi Fakfak (Unpad) — https://wartatrans.com/program-ekspedisi-patriot-berakhir-kontribusi-bagi-masyarakat-fakfak-terap-dilanjutkan/ ; Kolaka (Unhas, 12 luaran) — https://matakita.co/2026/11/27/empat-bulan-mengabdi-di-anawua-tim-ekspedisi-patriot-unhas-serahkan-12-capaian-program-kepada-pemkab-kolaka/ ; Manokwari (UNAIR) — https://unair.ac.id/dari-meja-posyandu-ke-pasar-lokal-kader-prafi-siapkan-langkah-usai-ekspedisi-patriot/ ; Senggi, Keerom (UNDIP) — https://undip.ac.id/post/60645/gelar-karya-ekspedisi-patriot-undip-2026-senggi-keerom-papua.html
 - **BPS, *Proyeksi Penduduk Indonesia 2020–2050*:** TFR terus turun hingga ±2,1 pada 2024–2025, mendekati level pengganti — https://tricruise.id/column/indonesias-birth-rate-trends-and-projections/
+- **Sidang Kabinet Paripurna 11 Des 2026 (Sekretariat Negara):** kemiskinan turun 0,16 persen dibanding Sep 2025, pengangguran Agustus turun 0,1 persen, NTP 132,84; level & periode kemiskinan tidak disebut — https://setneg.go.id/baca/index/presiden_prabowo_paparkan_capaian_ekonomi_nasional_soroti_kinerja_danantara_dan_penguatan_bumn
+- **BSU 2026 (Bakom RI, 8 Des 2026):** Rp600.000 per pekerja (Permenaker 18/2026, berlaku 4 Des 2026), 12,27 juta pekerja lolos verifikasi, penyaluran direncanakan setelah 14 Des 2026 — https://bernasnews.com/2026/12/09/bsu-2026-sebesar-rp600000-siap-disalurkan-1227-juta-pekerja-lolos-verifikasi/
+- **Permendesa PDT 11/2026 (sosialisasi 9 Des 2026):** rincian prioritas penggunaan Dana Desa; pagu Dana Desa 2027 masih bertentangan (±Rp71 T menurut Mendes vs klaim Rp77 T) — https://literasihukum.com/berita/kemendes-pdt-perkuat-pengawasan-aturan-prioritas-dana-desa
+- **Diseminasi Hasil TEP 2026 (Kementerian Transmigrasi, 9–11 Des 2026):** 10 perguruan tinggi mitra; rencana ekosistem ekonomi hulu–hilir 2027 — https://www.transmigrasi.go.id/mentrans-tantang-perguruan-tinggi-bangun-ekosistem-ekonomi-kawasan-transmigrasi-dari-hulu-hingga-hilir-pada-2027/
 - **Jan Breman (1982):** *Control of Land and Labour in Colonial and Post-Colonial Java* — Kajian sosiologi kritis mengenai modernisasi pertanian dan buruh tani di Jawa.
 
 ## Catatan presisi
 - **Dua Sisi Revolusi Hijau:** Peningkatan panen padi melipatgandakan ketersediaan kalori nasional. Menurut para peneliti, perubahan ini juga menggeser peran buruh tani perempuan yang sebelumnya bekerja memotong padi dengan alat tradisional ani-ani (tergantikan oleh sistem tebasan dan sabit), dan ratusan varietas padi lokal Nusantara hilang.
 - **Beban Utang Transmigrasi:** Program Transmigrasi didanai dengan pinjaman lunak Bank Dunia. Di beberapa wilayah sasaran (seperti Riau, Kalimantan Barat, dan Papua), proyek mengalami persoalan ketidakcocokan lahan gambut, kegagalan infrastruktur jalan, dan ketegangan hak ulayat dengan masyarakat adat setempat.
-- **Kemiskinan kini (BPS):** Tingkat kemiskinan Maret 2026 tercatat 8,07% (22,93 juta jiwa), turun dari 8,47% (Maret 2025) dan 8,25% (September 2025) — angka terendah dalam dua dekade terakhir menurut BPS. Publikasi BPS *Data dan Informasi Kemiskinan Kabupaten/Kota 2026* (terbit 24 November 2026, data Susenas Maret 2026) mencatat 268 dari 514 kabupaten/kota memiliki persentase penduduk miskin di atas rata-rata nasional — tertinggi Kabupaten Intan Jaya (Papua Tengah) 43,74%, terendah Kota Denpasar 1,73%. Data kemiskinan September 2026 belum dirilis BPS hingga awal Desember 2026. [Inferensi: penurunan ini melanjutkan tren jangka panjang sejak era Orde Baru, tetapi tidak dengan sendirinya membuktikan pemerataan — ketimpangan (gini 0,368 pada Maret 2026, naik dari 0,363 pada September 2025) dan kelompok rentan miskin tetap menjadi catatan.]
+- **Kemiskinan kini (BPS):** Tingkat kemiskinan Maret 2026 tercatat 8,07% (22,93 juta jiwa), turun dari 8,47% (Maret 2025) dan 8,25% (September 2025) — angka terendah dalam dua dekade terakhir menurut BPS. Publikasi BPS *Data dan Informasi Kemiskinan Kabupaten/Kota 2026* (terbit 24 November 2026, data Susenas Maret 2026) mencatat 268 dari 514 kabupaten/kota memiliki persentase penduduk miskin di atas rata-rata nasional — tertinggi Kabupaten Intan Jaya (Papua Tengah) 43,74%, terendah Kota Denpasar 1,73%. Data kemiskinan September 2026 belum dirilis BPS hingga 13 Desember 2026; pernyataan Presiden pada Sidang Kabinet Paripurna 11 Desember 2026 (kemiskinan turun 0,16 persen dibanding September 2025, menurut Sekretariat Negara) tidak menyebut level maupun periode pengukuran, sehingga tidak dipakai sebagai angka September 2026. [Inferensi: penurunan ini melanjutkan tren jangka panjang sejak era Orde Baru, tetapi tidak dengan sendirinya membuktikan pemerataan — ketimpangan (gini 0,368 pada Maret 2026, naik dari 0,363 pada September 2025) dan kelompok rentan miskin tetap menjadi catatan.]
 - **Tanggal Inpres 10/1973:** Tanggal persis Inpres No. 10 Tahun 1973 (pernah ditulis 18 Oktober 1973 di halaman ini) belum terverifikasi di sumber mana pun dan menunggu teks Inpres; halaman ini memakai tahun 1973 saja.
