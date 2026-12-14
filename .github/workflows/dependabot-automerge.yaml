@@ -2,7 +2,7 @@ name: Dependabot Auto-merge
 
 on:
   workflow_run:
-    workflows: ["Build and Test"]
+    workflows: ["Pakharto CI"]
     types: [completed]
 
 permissions:
@@ -12,7 +12,6 @@ permissions:
 jobs:
   auto-merge:
     if: >-
-      github.repository == 'jackyzha0/quartz' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'pull_request' &&
       github.event.workflow_run.actor.login == 'dependabot[bot]' &&
