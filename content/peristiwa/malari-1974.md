@@ -2,8 +2,8 @@
 title: "Peristiwa Malari 1974"
 description: "Kerusuhan 15–16 Januari 1974 saat kunjungan PM Jepang Kakuei Tanaka: protes mahasiswa terhadap modal asing yang berujung pembakaran Pasar Senen, 11 tewas, koreksi kebijakan ekonomi 22 Januari 1974, dan pengetatan politik kampus serta pers."
 date: 1974-01-15
-updated: 2026-12-10
-last_updated: "2026-12-10"
+updated: 2026-12-02
+last_updated: "2026-12-02"
 entity_type: peristiwa
 entity_id: "malari-1974"
 aliases:
@@ -219,3 +219,4 @@ Dua kajian baru tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universit
 - **Ditolak/ditunda (2026-11-18):** klaim "160 kg emas hilang saat penjarahan Senen" (satu situs sekolah mengutip Kompas Cek Fakta 2022; artikel aslinya tidak dapat dibuka/diverifikasi); kabar Hariman Siregar wafat (tidak ada sumber; terbantahkan oleh kehadirannya berpidato 15 Januari 2025 dan 2026); buku/jurnal baru 2025–2026 khusus Malari (tidak ditemukan); pernyataan Amnesty soal Malari Januari 2026 (tidak ditemukan; yang terakhir tetap 15 Januari 2024).
 - **Ditolak/ditunda (2026-12-10):** publikasi atau peristiwa baru terkait Malari pada November–Desember 2026 (tidak ditemukan); penyebutan "Hari HAM Sedunia 2015" dalam satu tulisan opini soal penghargaan Hariman Siregar (salah ketik — konteks dan sumber lain menunjukkan 10 Desember 2025; tidak dipakai).
 - **Ditolak/ditunda (2026-11-25):** klaim Wijaya (2026) bahwa Hariman "dijatuhi hukuman penjara" pada 1 Agustus 1974 — bertentangan dengan vonis 21 Desember 1974 (6 tahun 6 bulan) yang dipakai halaman ini; kemungkinan yang dimaksud artikel itu adalah dimulainya persidangan, tetapi tidak dipakai sebelum terverifikasi.
+- **Klarifikasi varian 1 Agustus 1974 (2026-12-02):** Wibbiola & Bashori (2026) menulis Hariman ditetapkan sebagai terdakwa pertama pada Agustus 1974 — mendukung dugaan bahwa tanggal 1 Agustus 1974 pada Wijaya (2026) berkaitan dengan penetapan terdakwa, bukan vonis; tetap dicatat sebagai varian, tidak diputuskan. Pemeriksaan 2 Desember 2026 tidak menemukan publikasi atau peristiwa baru terkait Malari pada akhir November 2026.
