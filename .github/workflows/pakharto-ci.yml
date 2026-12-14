@@ -1,10 +1,8 @@
 # CI khusus ykcb/pakharto (branch main).
-# Workflow upstream Quartz (ci.yaml) hanya berjalan untuk repo
-# jackyzha0/quartz di branch v5, jadi tidak pernah menguji repo ini.
-# Workflow ini menguji pipeline Python wiki: generator llms.txt
-# (fail-fast bila halaman CORE hilang), validator skema frontmatter,
-# indexer FTS5 (build atomik), dan self-test MCP 12 tools dengan
-# assertion nyata.
+# Menguji pipeline Python wiki (generator llms.txt fail-fast bila
+# halaman CORE hilang, validator skema frontmatter, indexer FTS5
+# build atomik, self-test MCP 12 tools) dan build Quartz situsnya
+# (guard jumlah HTML >= Markdown, sama seperti deploy.sh).
 name: Pakharto CI
 
 on:
@@ -54,3 +52,35 @@ jobs:
 
       - name: MCP self-test (12 tools)
         run: python scripts/mcp/server.py --test
+
+  quartz-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Quartz plugins
+        run: npx quartz plugin install
+
+      - name: Build Quartz
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: npx quartz build
+
+      - name: Guard jumlah halaman
+        run: |
+          MD_COUNT=$(find content -name "*.md" | wc -l)
+          HTML_COUNT=$(find public -name "*.html" | wc -l)
+          echo "Markdown: $MD_COUNT | HTML hasil build: $HTML_COUNT"
+          if [ "$HTML_COUNT" -lt "$MD_COUNT" ]; then
+            echo "ERROR: HTML hasil build ($HTML_COUNT) < Markdown sumber ($MD_COUNT)"
+            exit 1
+          fi
