@@ -2,8 +2,8 @@
 title: "Glosarium Istilah Orde Baru"
 description: "Empat konsep inti Orde Baru — Trilogi Pembangunan, Stabilitas Nasional, Demokrasi Pancasila, dan Dwifungsi ABRI — yang sebelumnya berdiri sebagai halaman-halaman pendek, dikumpulkan dalam satu glosarium."
 date: 2026-11-06
-updated: 2026-12-09
-last_updated: "2026-12-09"
+updated: 2026-12-14
+last_updated: "2026-12-14"
 entity_type: konsep
 entity_id: "glosarium-istilah-orde-baru"
 aliases:
@@ -47,6 +47,11 @@ aliases:
   - "Bintara Pembina Desa"
   - "PPHN"
   - "Pokok-Pokok Haluan Negara"
+  - "KDMP"
+  - "Koperasi Desa Merah Putih"
+  - "Kopdes Merah Putih"
+  - "LIMS"
+  - "Lawful Interception Management System"
 tags: [konsep, glosarium, orde-baru]
 kategori: konsep
 kategori_tambahan: []
@@ -111,6 +116,24 @@ sumber:
   - url: https://jdih.mkri.id/produk-hukum/putusan?page=2
     judul: "Putusan MK 381/PUU-XXIV/2026 (12 Nov 2026, frasa 'jabatan tertentu' UU TNI) — JDIH MK"
     tanggal: 2026-11-23
+  - url: https://ppid.kemenkopangan.go.id/informasi-publik/siaran-pers-prabowo-resmikan-kelembagaan-80-000-koperasi-desa-kelurahan-merah-putih-dalam-rangka-dorong-ketahanan-ekonomi-dan-pangan-rakyat
+    judul: "Prabowo Resmikan Kelembagaan 80.000 Koperasi Desa/Kelurahan Merah Putih (21 Jul 2025) — Kemenko Pangan"
+    tanggal: 2026-12-01
+  - url: https://www.bloombergtechnoz.com/detail-news/129269/proyek-kopdes-digugat-mk-gelar-sidang-panggil-presiden-dan-dpr
+    judul: "Proyek Kopdes Digugat, MK Gelar Sidang Panggil Presiden dan DPR — Bloomberg Technoz (30 Nov 2026)"
+    tanggal: 2026-12-01
+  - url: https://www.abcnews.co.id/korpri-hut-ke-55-upacara-doa
+    judul: "KORPRI Peringati HUT ke-55 dengan Upacara dan Doa Nasional — ABC News (29 Nov 2026)"
+    tanggal: 2026-12-01
+  - url: https://lokapalanews.id/2026/11/28/akhiri-pembangunan-poco-poco-menuju-2045-ika-dh-uki-dan-mpr-bedah-pphn/
+    judul: "Akhiri 'Pembangunan Poco-Poco' Menuju 2045, IKA DH UKI dan MPR Bedah PPHN (27 Nov 2026) — Lokapala News"
+    tanggal: 2026-12-01
+  - url: https://kabardpr.com/k3-mpr-maksimalkan-pelibatan-publik-dalam-pembahasan-pphn.html
+    judul: "K3 MPR Maksimalkan Pelibatan Publik dalam Pembahasan PPHN — Kabar DPR (Nov 2026)"
+    tanggal: 2026-12-01
+  - url: https://www.area-hukum.id/berita/aktivis-gugat-pasal-47-ayat-5-uu-tni-ke-mk-yurisdiksi-militer-sebagai-tameng-impunitas
+    judul: "Aktivis Gugat Pasal 47 Ayat (5) UU TNI ke MK (434/PUU-XXIV/2026) — Area Hukum (Nov 2026)"
+    tanggal: 2026-12-01
   - url: https://en.mkri.id/news/details/2026-11-26/Provision_on_Military_Personnel_in_Civil_Service_Challenged_Again
     judul: "Provision on Military Personnel in Civil Service Challenged Again — perkara 434/PUU-XXIV/2026, sidang pendahuluan 26 Nov 2026 (Mahkamah Konstitusi) [TERVERIFIKASI PRIMER 2026-12-09]"
     tanggal: 2026-12-09
@@ -129,7 +152,7 @@ Empat konsep inti Orde Baru ini sebelumnya berdiri sebagai halaman-halaman pende
 
 Konsep lain yang lebih panjang tetap punya halaman sendiri: [[konsep/asas-tunggal-pancasila|Asas Tunggal Pancasila]], [[konsep/floating-mass|Floating Mass (Massa Mengambang)]], dan [[konsep/kkn|KKN (Korupsi, Kolusi, dan Nepotisme)]].
 
-Tiga istilah lain yang berulang di banyak halaman — GBHN, PJP, dan rangkaian Bimas–Inmas–Insus — ikut dicatat di sini (ditambahkan 15 November 2026). Istilah-istilah lain yang muncul dari halaman lain — KORPRI, Opsus, HKTI & KUD, Litsus, Bakorstanas, dan Babinsa — ditambahkan 23 November 2026; bagian GBHN diperbarui dengan wacana PPHN 2026 dan bagian Dwifungsi dengan putusan MK atas UU TNI 3/2025. Pembaruan 9 Desember 2026: perkara 434/PUU-XXIV/2026 soal pembinaan karier prajurit di jabatan sipil (bagian Dwifungsi) dan peran pendampingan Babinsa pada Koperasi Desa/Kelurahan Merah Putih (bagian Babinsa).
+Tiga istilah lain yang berulang di banyak halaman — GBHN, PJP, dan rangkaian Bimas–Inmas–Insus — ikut dicatat di sini (ditambahkan 15 November 2026). Istilah-istilah lain yang muncul dari halaman lain — KORPRI, Opsus, HKTI & KUD, Litsus, Bakorstanas, dan Babinsa — ditambahkan 23 November 2026; bagian GBHN diperbarui dengan wacana PPHN 2026 dan bagian Dwifungsi dengan putusan MK atas UU TNI 3/2025. Pada 1 Desember 2026 ditambahkan dua istilah baru dari halaman lain — KDMP (Koperasi Desa Merah Putih) dan LIMS — serta pembaruan KORPRI (HUT ke-55), PPHN (diskusi akhir November 2026), dan Dwifungsi (perkara 434/PUU-XXIV/2026). Pembaruan 9 Desember 2026: perkara 434/PUU-XXIV/2026 soal pembinaan karier prajurit di jabatan sipil (bagian Dwifungsi) dan peran pendampingan Babinsa pada Koperasi Desa/Kelurahan Merah Putih (bagian Babinsa).
 
 ## Trilogi Pembangunan
 
@@ -241,6 +264,8 @@ Dwifungsi ABRI memungkinkan perwira militer mengisi jabatan sipil di pemerintaha
 
 Pada 2026 MPR kembali menghidupkan wacana haluan negara dalam bentuk **Pokok-Pokok Haluan Negara (PPHN)**. Ketua MPR Ahmad Muzani mengumumkan draf PPHN — disusun Badan Pengkajian dan Komisi Kajian Ketatanegaraan MPR — diunggah ke laman resmi MPR pada 29 Agustus 2026 untuk menyerap masukan publik, dengan target menjadi produk hukum pada 2027. Tiga opsi bentuk hukum dikaji: perubahan UUD 1945, Ketetapan MPR, atau undang-undang. Substansinya mencakup tiga ranah: pembangunan karakter dan kualitas manusia; kelembagaan sosial-politik dan tata kelola pemerintahan; serta ekonomi dan kesejahteraan (Anggota Badan Pengkajian MPR Ida Fauziyah, seminar UIN Jakarta, 28 Oktober 2026). Kajian itu dibahas dalam Seminar Nasional Diponegoro Law Fair 2026 (25 Oktober 2026; Ketua Badan Pengkajian Yasonna H. Laoly dan Kepala Biro Hukum MK Fajar Laksono Suroso) dan FGD Setjen MPR dengan Dewan Profesor Universitas Sebelas Maret (29 Oktober 2026; Plt. Deputi Wachid Nugroho — gagasan PPHN dikaji MPR sejak 2009). Wakil Ketua MPR Eddy Soeparno menegaskan pada 6 Agustus 2026 bahwa PPHN hanya memuat arah besar pembangunan, bukan kebijakan teknis maupun sistem pemilu. PPHN masih berupa draf kajian — belum ditetapkan — dan pemberlakuannya sebagai Ketetapan MPR memerlukan amandemen terbatas UUD 1945, karena kewenangan MPR menetapkan GBHN telah dihapus oleh amandemen.
 
+**Perkembangan akhir November 2026.** Komisi Kajian Ketatanegaraan (K3) MPR merampungkan dokumen rancangan awal PPHN dan membukanya untuk tanggapan publik melalui situs resmi MPR dan kanal aspirasi daring; sepanjang 2026 K3 mengadakan diskusi di enam perguruan tinggi (Universitas Airlangga, Universitas Islam Indonesia, Universitas Sumatera Utara, Universitas Hasanuddin, Universitas Diponegoro, dan Universitas Lampung), termasuk diskusi di Universitas Lampung pada 25 November 2026, dan Ketua K3 Taufik Basari menargetkan kepastian kelanjutan pembahasan rancangan PPHN dapat diputuskan pada 2027. Pada 27 November 2026, Ikatan Alumni Doktor Hukum UKI bersama Setjen MPR menggelar forum curah pendapat di Kompleks Parlemen; Ketua Umum IKA DH UKI I Wayan Sudirta — anggota Badan Pengkajian MPR — mendesak pelembagaan PPHN agar arah pembangunan tidak berubah setiap pergantian kepemimpinan ("pembangunan poco-poco"), dengan bekal kajian 382 Daftar Inventarisasi Masalah (DIM) Badan Pengkajian MPR, dan mengusulkan penguatan landasan konstitusional lewat amandemen terbatas UUD 1945, termasuk penambahan Pasal 3A yang mengatur kewenangan MPR menetapkan haluan negara atas usul Presiden dan DPD.
+
 ## PJP
 
 **Pembangunan Jangka Panjang (PJP)** adalah kerangka pembangunan 25 tahun yang dijabarkan lewat lima Repelita. PJP I (1969–1994) diselesaikan oleh Repelita I–V; PJP II (1994–2019) baru berjalan satu tahap — Repelita VI (1994–1999) — sebelum terhenti oleh krisis 1997 dan tidak pernah dilanjutkan. Pasca-reformasi, istilah PJP digantikan RPJP (Rencana Pembangunan Jangka Panjang) dalam sistem UU No. 25 Tahun 2004: RPJP Nasional 2005–2025 (UU 17/2007), lalu RPJP Nasional 2025–2045 (UU 59/2024).
@@ -259,7 +284,7 @@ Seluruh pegawai negeri wajib menjadi anggota; serikat-serikat pegawai yang indep
 
 ### Pasca-1998
 
-Setelah Reformasi, KORPRI melepaskan afiliasi politik praktis dan bertekad netral; pegawai negeri tetap wajib menjadi anggota. KORPRI memperingati hari jadi ke-54 pada 29 November 2025.
+Setelah Reformasi, KORPRI melepaskan afiliasi politik praktis dan bertekad netral; pegawai negeri tetap wajib menjadi anggota. KORPRI memperingati hari jadi ke-54 pada 29 November 2025, dan hari jadi ke-55 pada 29 November 2026 dengan tema "55 Tahun KORPRI Bergerak, Berkarya, Wujudkan Asta Cita" — merujuk pada delapan misi pemerintahan Prabowo; puncak peringatan nasional berupa Doa Bersama untuk Bangsa pada Senin, 30 November 2026, dengan pedoman penyelenggaraan yang diatur Surat Edaran Dewan Pengurus KORPRI Nasional No. SE-26/KU/IX/2026 (28 September 2026).
 
 ## Opsus (Operasi Khusus)
 
@@ -293,6 +318,14 @@ Setelah Reformasi, KORPRI melepaskan afiliasi politik praktis dan bertekad netra
 
 Pada 2026 Babinsa kembali tampil sebagai pendamping program ekonomi desa negara, Koperasi Desa/Kelurahan Merah Putih (KDKMP): di Penajam Paser Utara, Kodim 0913/PPU menjalankan pendampingan pembangunan dan pengawasan fasilitas KDKMP melalui satuan kewilayahan dan Babinsa, dan menurut Dandim Letkol Inf Fandy Satria Dwi Wahyuono (7 Desember 2026) kunci kendaraan distribusi koperasi — truk dan mobil 4x4/pikap — masih dipegang Babinsa sesuai perintah Kepala Staf Angkatan Darat, agar tidak ada kendaraan keluar tanpa izin; pengelolaan operasional koperasi selama dua tahun dilakukan Agrinas sebelum diserahkan kepada desa. Pangdam I/Bukit Barisan Mayjen TNI Hendy Antariksa (30 November 2026) menegaskan peran TNI sebatas membantu percepatan pembangunan infrastruktur dan pendampingan — pengelolaan dan pengembangan koperasi sepenuhnya tanggung jawab masyarakat dan pengurus sipil, bukan institusi militer — dengan pendampingan TNI-Polri direncanakan satu hingga dua tahun. [Inferensi: pola ini berbeda dari peran politik Babinsa era Orde Baru — pendampingan dinyatakan terbatas waktu dan pengelolaan dinyatakan milik warga — tetapi kehadiran aparat teritorial sampai memegang kunci aset koperasi menunjukkan negara kembali memakai jaringan teritorial sebagai infrastruktur pelaksanaan program desa; apakah batas pendampingan itu bertahan dalam praktik adalah pertanyaan empiris yang belum terjawab data.]
 
+## KDMP (Koperasi Desa Merah Putih)
+
+**Koperasi Desa/Kelurahan Merah Putih (KDMP)** adalah koperasi desa/kelurahan bentukan program nasional era Presiden Prabowo Subianto, sebagai wadah kegiatan ekonomi desa berbasis asas kekeluargaan (Pasal 33 UUD 1945, UU No. 25 Tahun 1992 tentang Perkoperasian). Dasar kebijakannya Instruksi Presiden No. 9 Tahun 2025 tentang Percepatan Pembentukan Koperasi Desa/Kelurahan Merah Putih (27 Maret 2025), yang menargetkan pembentukan 80.000 koperasi melalui pendirian, pengembangan, dan revitalisasi. Pada 21 Juli 2025 Presiden meresmikan kelembagaan 80.081 KDMP di Desa Bentangan, Klaten — setelah 81.147 musyawarah desa khusus — dengan unit usaha antara lain sembako, simpan pinjam, apotek dan klinik desa, cold storage dan logistik, serta penyediaan pupuk, benih, dan serapan hasil tani. KDMP adalah kelanjutan dari gagasan koperasi desa era Orde Baru — [[konsep/glosarium-istilah-orde-baru#Organisasi tunggal petani: HKTI & KUD|KUD]] dan [[pelajaran/gotong-royong|Gotong Royong]] — tetapi dibentuk sebagai koperasi modern yang diklaim profesional dan inklusif, bukan organisasi tunggal bentukan pemerintah. Perkara konstitusionalitasnya masih berjalan: pada 30 November 2026 Mahkamah Konstitusi menggelar sidang lanjutan Permohonan No. 399/PUU-XXIV/2026 (Koalisi Gugat Koperasi Desa Merah Putih) dengan agenda mendengarkan keterangan DPR dan Presiden (lihat [[pelajaran/gotong-royong|Gotong Royong]]).
+
+## LIMS (Lawful Interception Management System)
+
+**Lawful Interception Management System (LIMS)** adalah sistem intersepsi (penyadapan) yang dipakai Polri untuk mendukung penegakan hukum. Penyadapan lewat LIMS wajib melalui prosedur verifikasi dan hanya untuk kepentingan penyelidikan/penyidikan, sebagaimana diatur Peraturan Kapolri No. 5 Tahun 2010. Sistem ini menjadi sorotan pada November 2026, ketika Bareskrim Polri mengungkap dugaan sejumlah nomor telepon — termasuk milik Presiden Prabowo Subianto — dimasukkan ke dalam server LIMS tanpa verifikasi dan tanpa kaitan dengan penegakan hukum sepanjang 2025–2026, dengan berkas hasil sadapan diduga dihapus pada Oktober 2026 (lihat [[lembaga/bakin|Bakin]]).
+
 ---
 
 ## Sumber
@@ -319,6 +352,12 @@ Pada 2026 Babinsa kembali tampil sebagai pendamping program ekonomi desa negara,
 - **"MPR Ajak UIN Jakarta Bedah Draf PPHN, Libatkan Pemuda"**, Kabar DPR (28 Oktober 2026): https://kabardpr.com/mpr-ajak-uin-jakarta-bedah-draf-pphn-libatkan-pemuda.html
 - **"Permohonan Uji UU TNI dan UU Peradilan Militer Tidak Dapat Diterima"**, Mahkamah Konstitusi RI (29 Juni 2026): https://www.mkri.id/berita/permohonan-uji-uu-tni-dan-uu-peradilan-militer-tidak-dapat-diterima-25304
 - **Putusan MK 381/PUU-XXIV/2026** (12 November 2026) — JDIH MK: https://jdih.mkri.id/produk-hukum/putusan?page=2
+- **"Prabowo Resmikan Kelembagaan 80.000 Koperasi Desa/Kelurahan Merah Putih"**, Kemenko Pangan (21 Juli 2025): https://ppid.kemenkopangan.go.id/informasi-publik/siaran-pers-prabowo-resmikan-kelembagaan-80-000-koperasi-desa-kelurahan-merah-putih-dalam-rangka-dorong-ketahanan-ekonomi-dan-pangan-rakyat
+- **"Proyek Kopdes Digugat, MK Gelar Sidang Panggil Presiden dan DPR"**, Bloomberg Technoz (30 November 2026): https://www.bloombergtechnoz.com/detail-news/129269/proyek-kopdes-digugat-mk-gelar-sidang-panggil-presiden-dan-dpr
+- **"KORPRI Peringati HUT ke-55 dengan Upacara dan Doa Nasional"**, ABC News (29 November 2026): https://www.abcnews.co.id/korpri-hut-ke-55-upacara-doa
+- **"Akhiri 'Pembangunan Poco-Poco' Menuju 2045, IKA DH UKI dan MPR Bedah PPHN"**, Lokapala News (28 November 2026): https://lokapalanews.id/2026/11/28/akhiri-pembangunan-poco-poco-menuju-2045-ika-dh-uki-dan-mpr-bedah-pphn/
+- **"K3 MPR Maksimalkan Pelibatan Publik dalam Pembahasan PPHN"**, Kabar DPR (November 2026): https://kabardpr.com/k3-mpr-maksimalkan-pelibatan-publik-dalam-pembahasan-pphn.html
+- **"Aktivis Gugat Pasal 47 Ayat (5) UU TNI ke MK"**, Area Hukum (November 2026): https://www.area-hukum.id/berita/aktivis-gugat-pasal-47-ayat-5-uu-tni-ke-mk-yurisdiksi-militer-sebagai-tameng-impunitas
 - **Perkara MK 434/PUU-XXIV/2026** (Pasal 47 ayat (5) UU TNI 3/2025; pemohon Saras Sandriyanti & Lisdawati Manao; sidang pendahuluan 26 November 2026) — Mahkamah Konstitusi: https://en.mkri.id/news/details/2026-11-26/Provision_on_Military_Personnel_in_Civil_Service_Challenged_Again ; tracking perkara (penyerahan perbaikan 8 Desember 2026, sidang perbaikan dijadwalkan 9 Desember 2026): https://tracking.mkri.id/index.php?page=web.TrackPerkara&id=434%2FPUU-XXIV%2F2026
 - **Babinsa dan KDKMP Penajam Paser Utara** (7 Desember 2026; kunci kendaraan distribusi dipegang Babinsa) — Seputar Fakta: https://seputarfakta.com/seputar-kaltim/kodim-0913-ppu-kawal-percepatan-kdkmp-37-gerai-sudah-terbangun-dilengkapi-kendaraan-distribusi-23493
 - **Pangdam I/BB soal batas peran TNI di Koperasi Merah Putih** (30 November 2026) — Berita Pelita Karawang: https://www.beritapelitakarawang.com/2026/11/pangdam-tegaskan-tni-hanya-dampingi.html
