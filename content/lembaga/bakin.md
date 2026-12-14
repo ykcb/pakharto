@@ -2,8 +2,8 @@
 title: "Bakin (Badan Koordinasi Intelijen Negara)"
 description: "Lembaga intelijen strategis pusat era Orde Baru yang bertugas mengkoordinasikan pengumpulan informasi rahasia, operasi kontra-subversi, dan rekayasa politik domestik 1967–2001."
 date: 1967-05-22
-updated: 2026-11-24
-last_updated: "2026-11-24"
+updated: 2026-12-08
+last_updated: "2026-12-08"
 entity_type: organisasi
 entity_id: "bakin"
 aliases:
@@ -46,6 +46,18 @@ sumber:
   - url: https://validnews.id/nasional/2026/11/06/penyadapan-presiden-bin-mengarah-ke-makar-174700440
     judul: "Penyadapan Presiden, BIN: Mengarah ke Makar (6 Nov 2026) — Validnews [TERVERIFIKASI 2026-11-24]"
     tanggal: 2026-11-24
+  - url: https://www.newday.id/post/bareskrim-polri-geledah-18-lokasi-kasus-dugaan-makar-listyo-sigit-senjata-api-dan-amunisi-disita
+    judul: "Bareskrim Polri Geledah 18 Lokasi Kasus Dugaan Makar Listyo Sigit, Senjata Api dan Amunisi Disita (2 Des 2026) — NewDay [TERVERIFIKASI 2026-12-08]"
+    tanggal: 2026-12-08
+  - url: https://www.ntvnews.id/news/01129632/polri-sita-86-senjata-api-dan-21-ribu-peluru-dalam-kasus-makar
+    judul: "Polri Sita 86 Senjata Api dan 21 Ribu Peluru dalam Kasus Makar (7 Des 2026) — NTV News [TERVERIFIKASI 2026-12-08]"
+    tanggal: 2026-12-08
+  - url: https://investortrust.id/national/124860/polri-sebut-listyo-sigit-cs-siapkan-2-skema-pergantian-presiden-mangkat-dan-impeachment
+    judul: "Polri Sebut Listyo Sigit Cs Siapkan 2 Skema Pergantian Presiden: Mangkat dan Impeachment (7 Des 2026) — InvestorTrust [TERVERIFIKASI 2026-12-08]"
+    tanggal: 2026-12-08
+  - url: https://bsinews.id/bareskrim-senjata-pemantauan-prabowo
+    judul: "Bareskrim Ungkap 86 Senjata dan Rencana Pemantauan Prabowo (7 Des 2026) — BSI News [TERVERIFIKASI 2026-12-08]"
+    tanggal: 2026-12-08
   - url: https://www.asatunews.co.id/penyadapan-prabowo-mengarah-makar
     judul: "Kepala BIN sebut penyadapan Prabowo mengarah makar; tiga tersangka di Rutan Mako Brimob Depok (6 Nov 2026) — Asatu News [TERVERIFIKASI 2026-11-24]"
     tanggal: 2026-11-24
@@ -111,6 +123,14 @@ Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktob
 
 [Inferensi: kasus ini menguji mandat deteksi dini dan peringatan dini intelijen negara sebagaimana diatur UU No. 17 Tahun 2011 — penyadapan terhadap kepala negara dari dalam institusi negara diduga berlangsung lebih dari setahun sebelum terbongkar, dan pengungkapnya bukan BIN.]
 
+Pengembangan penyidikan berlanjut pada akhir November 2026: pada 30 November 2026 penyidik menggeledah serentak 18 lokasi — kediaman para tersangka dan sejumlah rumah saksi — dan menyita senjata api beserta amunisi serta dokumen dan barang bukti elektronik (konferensi pers Direktur Tindak Pidana Umum Bareskrim Polri, 2 Desember 2026). Penyidik menyatakan masih membuka peluang penetapan tersangka baru dan akan menggelar perkara untuk menentukan apakah bukti yang terkumpul memenuhi syarat penetapan tersangka tambahan.
+
+Pada 7 Desember 2026, Kabareskrim Polri Komjen Asep Safrudin memaparkan hasil penyidikan yang lebih luas: penyidik telah memeriksa 114 saksi dan lima ahli serta menggeledah 42 lokasi (tujuh posko yang diduga dipakai para tersangka dan 35 kediaman tersangka dan saksi). Barang bukti yang disita antara lain 86 pucuk senjata api — 19 pucuk di antaranya dari Listyo Sigit dan 16 pucuk dari Tedjo Kusumo — serta 21.832 butir peluru tajam dan 24 butir peluru karet, uang tunai Rp3.259.505.000 ditambah US$156.500, SGD 221.200, dan THB 61.260, lima unit mobil dan sembilan unit sepeda motor yang diduga dipakai untuk pengintaian, serta perangkat elektronik (119 telepon genggam, 23 laptop, satu MacBook, tiga notebook, enam tablet, sembilan CPU, tiga server, delapan hard disk, tiga SSD, 10 flashdisk, tiga set Cellebrite, dan satu PC all-in-one).
+
+Dari laptop seorang saksi, penyidik menemukan dokumen analisis dan evaluasi (anev) bertanggal 4 Juni 2026 yang memuat dua skema pergantian presiden — presiden mangkat dan pemakzulan (*impeachment*) — serta survei tentang pemilihan presiden baru yang menurut penyidik dipesan Listyo Sigit kepada sebuah lembaga survei dan dilaksanakan 14–24 Juli 2026, dengan salah satu pertanyaan "Bagaimana apabila dilakukan pemilihan presiden saat ini?". Kabareskrim menilai temuan itu menunjukkan dugaan "permufakatan ekstra konstitusional", mengingat pergantian presiden dan wakil presiden secara konstitusional baru dijadwalkan pada 2029. Para tersangka mengingkari tuduhan tersebut. Perkara masih berjalan pada saat halaman ini diperbarui; penetapan tersangka dan dakwaan penyidik bukan putusan pengadilan.
+
+[Inferensi: temuan 7 Desember 2026 memperluas skala perkara ini dari dugaan penyadapan menjadi dugaan perencanaan politik — skema pergantian presiden dan survei pilpres dini — tetapi seluruh temuan itu masih berupa konstruksi penyidikan Bareskrim yang dibantah para tersangka; bagi BIN, pertanyaannya tetap sama seperti yang dicatat di atas: operasi yang menurut dakwaan penyidik berjalan sejak Oktober 2024 itu tidak terdeteksi oleh mandat deteksi dini intelijen negara.]
+
 ## Sumber
 - **Keppres No. 70 Tahun 1967:** Pembentukan Badan Koordinasi Intelijen Negara (22 Mei 1967; mencabut Keppres No. 181 Tahun 1966 tentang KIN).
 - **Keppres No. 103 Tahun 2001:** Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja LPND (13 Sep 2001; mencantumkan BIN).
@@ -125,6 +145,9 @@ Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktob
 - **Kepala BIN Herindra (6 November 2026):** penyadapan ilegal "mengarah ke tindakan yang makar"; Herindra mengaku terkejut dan tidak menjawab dugaan kaitan Joko Widodo (Validnews; Asatu News, 6 November 2026).
 - **Daftar Kepala BIN:** silsilah kepala BIN 2004–2024 (Wikipedia bahasa Indonesia, diakses 17 November 2026).
 - **Imran Nugroho (2022):** "Jenderal Yoga Soegama: Kiprahnya Seorang Loyalis dan Tangan Kanan Intelijen Soeharto (1955–1989)", skripsi S1 Pendidikan Sejarah, Universitas Negeri Jakarta.
+- **Bareskrim Polri (30 November–2 Desember 2026):** penggeledahan serentak 18 lokasi; penyidik membuka peluang tersangka baru (NewDay, 2 Desember 2026).
+- **Kabareskrim Polri (7 Desember 2026):** 114 saksi dan lima ahli diperiksa, 42 lokasi digeledah, 86 senjata api dan 21.832 butir peluru tajam disita (NTV News; BSI News, 7 Desember 2026).
+- **Kabareskrim Polri (7 Desember 2026):** dokumen anev 4 Juni 2026 — dua skema pergantian presiden (mangkat dan impeachment) — dan survei pilpres 14–24 Juli 2026 atas permintaan Listyo Sigit (InvestorTrust; Mata Hukum, 7 Desember 2026).
 
 ## Catatan presisi
 - **Perbedaan Bakin vs BAIS:** Bakin adalah badan intelijen negara strategis yang berfokus pada dinamika politik, ekonomi, dan sosial nasional/internasional, sedangkan Badan Intelijen Strategis (BAIS) ABRI berfokus pada doktrin militer operasional, persenjataan, dan operasi pertahanan teritorial ABRI.
@@ -132,3 +155,4 @@ Kasus ini terungkap setelah seorang petugas membuat laporan polisi pada 30 Oktob
 - **Dua versi soal kepala formal Bakin 1967–1970 (belum diputuskan — perlu keputusan user):** daftar resmi Kepala BIN menyebut Soedirgo sebagai kepala 1967–1968, lalu Yoga 1968–1969, lalu Sutopo dari 1969. Namun Richard Tanter (Bab 9, berdasarkan wawancara dan arsip) menulis kepala formal Bakin adalah Soeharto sendiri, dengan Soedirgo sebagai wakil pelaksana harian, dan Sutopo baru mengambil alih dari Soeharto pada Januari 1970. Halaman ini memakai versi daftar resmi pada tabel di atas dan mencatat versi Tanter di sini; jangan pilih satu versi sebelum ada sumber primer (Keppres pengangkatan) yang memastikan.
 - **Soedirgo ditangkap 1968 (atribusi Tanter):** menurut Richard Tanter (Bab 9), Soedirgo ditangkap pada 1968 atas dugaan keterlibatan dengan Gerakan 30 September — konteks yang mungkin menjelaskan mengapa masa jabatannya berakhir November 1968. Halaman ini mencatatnya sebagai atribusi Tanter, bukan fakta yang sudah dipastikan sumber primer.
 - **Varian ejaan nama:** "Yoga Soegomo" (daftar BIN) vs "Yoga Sugama" (biografi); "Sudibyo" (daftar BIN) vs "Soedibyo" (ejaan lama). Halaman ini memakai ejaan daftar BIN.
+- **Varian tanggal survei pilpres (2026-12-08):** InvestorTrust dan Mata Hukum menulis survei pesanan Listyo Sigit itu dilaksanakan 14–24 Juli 2026; satu sumber lain (IndoWarta) menulis 14–20 Juli 2026 di satu bagian dan 14–24 Juli 2026 di bagian lain. Halaman ini memakai 14–24 Juli 2026.
