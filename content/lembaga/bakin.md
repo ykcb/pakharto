@@ -2,8 +2,8 @@
 title: "Bakin (Badan Koordinasi Intelijen Negara)"
 description: "Lembaga intelijen strategis pusat era Orde Baru yang bertugas mengkoordinasikan pengumpulan informasi rahasia, operasi kontra-subversi, dan rekayasa politik domestik 1967–2001."
 date: 1967-05-22
-updated: 2026-12-14
-last_updated: "2026-12-14"
+updated: 2026-12-15
+last_updated: "2026-12-15"
 entity_type: organisasi
 entity_id: "bakin"
 aliases:
@@ -73,6 +73,12 @@ sumber:
   - url: https://samudrafakta.com/istana-dan-bin-menyebut-makar-pasal-itu-belum-dipakai-polisi/
     judul: "Istana dan BIN Menyebut Makar, Pasal Itu Belum Dipakai Polisi — Samudra Fakta (Nov 2026) [TERVERIFIKASI 2026-12-01]"
     tanggal: 2026-12-01
+  - url: https://www.rctiplus.com/news/detail/terkini/5535714/prabowo-minta-polisi-usut-hubungan-listyo-sigit-dengan-keracunan-mbg--ada-apa-
+    judul: "Prabowo Minta Polisi Usut Hubungan Listyo Sigit dengan Keracunan MBG, Ada Apa? — RCTI+/iNews.id, 11 Desember 2026"
+    tanggal: 2026-12-15
+  - url: https://ringkasnow.com/news/evt-1797024716900-81e2d6f7?lang=id
+    judul: "Prabowo Minta Polisi Dalami Dugaan Kaitan Penangkapan Listyo Sigit dengan Penurunan Kasus Keracunan MBG — RingkasNow, 11 Desember 2026"
+    tanggal: 2026-12-15
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -149,6 +155,12 @@ Dari laptop seorang saksi, penyidik menemukan dokumen analisis dan evaluasi (ane
 
 [Inferensi: temuan 7 Desember 2026 memperluas skala perkara ini dari dugaan penyadapan menjadi dugaan perencanaan politik — skema pergantian presiden dan survei pilpres dini — tetapi seluruh temuan itu masih berupa konstruksi penyidikan Bareskrim yang dibantah para tersangka; bagi BIN, pertanyaannya tetap sama seperti yang dicatat di atas: operasi yang menurut dakwaan penyidik berjalan sejak Oktober 2024 itu tidak terdeteksi oleh mandat deteksi dini intelijen negara.]
 
+Sanksi etik atas para tersangka berlanjut: Brigjen Tedjo Kusumo dijatuhi pemberhentian tidak dengan hormat (PTDH) pada 24 November 2026, Listyo Sigit Prabowo pada 30 November 2026, dan Irjen Slamet Uliandi pada 2 Desember 2026 — menyusul Ahrie Sonta (10 November 2026) dan Eko Hadi Santoso (17 November 2026) yang sudah dicatat di atas.
+
+Pada Sidang Kabinet Paripurna di Istana Negara, 11 Desember 2026, Presiden Prabowo meminta kepolisian mendalami dugaan kaitan antara penangkapan Listyo Sigit dan penurunan kasus keracunan program Makan Bergizi Gratis (MBG). Prabowo menyatakan insiden keracunan makanan menurun drastis, terutama setelah Listyo Sigit — yang disebutnya dengan inisial LSP — ditangkap, sambil menegaskan ia belum mengetahui apakah ada hubungan langsung di antara keduanya: "Saya tidak tahu mungkin nanti kepolisian akan dalami apakah ada hubungan langsung atau tidak korelasi antara LSP dengan tingkat keracunan." Hingga pemberitaan malam 11 Desember 2026, belum ada keterangan resmi kepolisian mengenai rencana pendalaman itu dan belum ada bukti atau hasil penyidikan yang diumumkan kepada publik yang menghubungkan Listyo Sigit dengan peristiwa keracunan MBG. Data pemantauan independen yang dikutip pemberitaan menunjukkan jumlah korban keracunan MBG memang menurun pada November 2026, tetapi penurunan serupa juga pernah terjadi pada Maret dan Juni 2026, sebelum penangkapan Listyo Sigit. Perkara penyadapan dan makar itu sendiri masih berjalan pada saat halaman ini diperbarui; penetapan tersangka dan pernyataan Presiden bukan putusan pengadilan.
+
+[Inferensi: pernyataan Presiden pada 11 Desember 2026 memperluas dugaan terhadap para tersangka dari penyadapan dan permufakatan politik ke kemungkinan gangguan terhadap program strategis pemerintah, tetapi pada saat disampaikan dugaan itu belum disertai angka pembanding maupun bukti yang diumumkan — korelasi waktu antara penangkapan dan penurunan kasus, yang oleh Presiden sendiri dinyatakan belum ia ketahui hubungannya, belum dapat dibaca sebagai hubungan sebab-akibat.]
+
 ## Sumber
 - **Keppres No. 70 Tahun 1967:** Pembentukan Badan Koordinasi Intelijen Negara (22 Mei 1967; mencabut Keppres No. 181 Tahun 1966 tentang KIN).
 - **Keppres No. 103 Tahun 2001:** Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja LPND (13 Sep 2001; mencantumkan BIN).
@@ -168,6 +180,8 @@ Dari laptop seorang saksi, penyidik menemukan dokumen analisis dan evaluasi (ane
 - **Imran Nugroho (2022):** "Jenderal Yoga Soegama: Kiprahnya Seorang Loyalis dan Tangan Kanan Intelijen Soeharto (1955–1989)", skripsi S1 Pendidikan Sejarah, Universitas Negeri Jakarta.
 - **Bareskrim Polri (30 November–2 Desember 2026):** penggeledahan serentak 18 lokasi; penyidik membuka peluang tersangka baru (NewDay, 2 Desember 2026).
 - **Kabareskrim Polri (7 Desember 2026):** 114 saksi dan lima ahli diperiksa, 42 lokasi digeledah, 86 senjata api dan 21.832 butir peluru tajam disita (NTV News; BSI News, 7 Desember 2026).
+- **Sidang etik Polri (24 November–2 Desember 2026):** PTDH terhadap Tedjo Kusumo (24 November 2026), Listyo Sigit Prabowo (30 November 2026), dan Slamet Uliandi (2 Desember 2026) (RCTI+/iNews.id, 11 Desember 2026).
+- **Presiden Prabowo di Sidang Kabinet Paripurna (11 Desember 2026):** permintaan agar kepolisian mendalami dugaan kaitan penangkapan Listyo Sigit dengan penurunan kasus keracunan MBG; Presiden menyatakan belum mengetahui ada-tidaknya hubungan langsung (RCTI+/iNews.id, 11 Desember 2026; RingkasNow, 11 Desember 2026).
 - **Kabareskrim Polri (7 Desember 2026):** dokumen anev 4 Juni 2026 — dua skema pergantian presiden (mangkat dan impeachment) — dan survei pilpres 14–24 Juli 2026 atas permintaan Listyo Sigit (InvestorTrust; Mata Hukum, 7 Desember 2026).
 
 ## Catatan presisi
@@ -178,3 +192,4 @@ Dari laptop seorang saksi, penyidik menemukan dokumen analisis dan evaluasi (ane
 - **Varian ejaan nama:** "Yoga Soegomo" (daftar BIN) vs "Yoga Sugama" (biografi); "Sudibyo" (daftar BIN) vs "Soedibyo" (ejaan lama). Halaman ini memakai ejaan daftar BIN.
 - **Varian tanggal laporan polisi perkara penyadapan (2026):** Bernas News (4 November 2026) menulis laporan dibuat 30 Oktober 2026, sedangkan Kapolri dalam rapat kerja Komisi III DPR (12 November 2026) menyebut laporan polisi terbit 31 Oktober 2026. Halaman ini memakai 30 Oktober 2026 untuk tanggal dibuatnya laporan dan mencatat varian 31 Oktober 2026; keduanya bisa merujuk pada pembuatan vs penerbitan laporan yang sama.
 - **Varian tanggal survei pilpres (2026-12-08):** InvestorTrust dan Mata Hukum menulis survei pesanan Listyo Sigit itu dilaksanakan 14–24 Juli 2026; satu sumber lain (IndoWarta) menulis 14–20 Juli 2026 di satu bagian dan 14–24 Juli 2026 di bagian lain. Halaman ini memakai 14–24 Juli 2026.
+- **Kaitan Listyo Sigit dan keracunan MBG (2026-12-15):** dugaan ini baru berupa permintaan pendalaman dari Presiden pada 11 Desember 2026. Presiden sendiri menyatakan belum mengetahui ada-tidaknya hubungan langsung, tidak menyertakan angka pembanding atau periode dasar penilaian, dan hingga 11 Desember 2026 malam belum ada bukti atau hasil penyidikan yang diumumkan kepolisian. Halaman ini mencatat permintaan pendalaman itu sebagai fakta pernyataan, bukan sebagai temuan keterlibatan.
