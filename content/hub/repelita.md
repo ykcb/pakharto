@@ -2,8 +2,8 @@
 title: "Repelita"
 description: "Rencana Pembangunan Lima Tahun (Repelita) 1969–1998: enam tahap perencanaan pembangunan Orde Baru — dari stabilisasi dan pangan, industrialisasi, sampai terhenti oleh krisis 1997."
 date: 1969-04-01
-updated: 2026-12-07
-last_updated: "2026-12-07"
+updated: 2026-12-15
+last_updated: "2026-12-15"
 entity_type: topik
 entity_id: "repelita"
 aliases:
@@ -61,6 +61,15 @@ sumber:
   - url: https://cwibc.co.id/produksi-beras-turun-awal-2027
     judul: "BPS Catat Produksi Beras Turun hingga Awal 2027 — CWIBC"
     tanggal: 2026-12-07
+  - url: https://setneg.go.id/baca/index/dua_tahun_kabinet_merah_putih_presiden_prabowo_paparkan_capaian_dari_pangan_hingga_investasi
+    judul: "Dua Tahun Kabinet Merah Putih, Presiden Prabowo Paparkan Capaian dari Pangan hingga Investasi — Sekretariat Negara, 11 Desember 2026"
+    tanggal: 2026-12-15
+  - url: https://bbpmsoh.ditjenpkh.pertanian.go.id/berita/presiden-tegaskan-swasembada-8-komoditas-pangan-produksi-lampaui-kebutuhan-nasional
+    judul: "Presiden Tegaskan Swasembada 8 Komoditas Pangan, Produksi Lampaui Kebutuhan Nasional — Kementerian Pertanian"
+    tanggal: 2026-12-15
+  - url: https://www.viv.co.id/read/275018/bulog-serap-434-juta-ton-beras-dan-perkuat-harga-petani
+    judul: "Bulog Serap 4,34 Juta Ton Beras dan Perkuat Harga Petani — VIV, 9 Desember 2026"
+    tanggal: 2026-12-15
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -115,11 +124,14 @@ Ritme lima tahunan itu berlanjut di bawah nama baru. Peraturan Presiden No. 12 T
 
 Swasembada beras yang dicapai Repelita III pada 1984 kembali dinyatakan pemerintah empat dekade kemudian. Presiden Prabowo Subianto mengumumkan Indonesia swasembada beras per 31 Desember 2025 (5 Januari 2026), diikuti deklarasi swasembada pangan di Karawang pada 7 Januari 2026. Produksi beras 2025 mencapai 34,69 juta ton (BPS, angka tetap) — naik 13,29% dari 30,62 juta ton pada 2024 — dan sepanjang 2025 Indonesia tidak mengimpor beras, setelah mengimpor 3,06 juta ton pada 2023 dan 4,52 juta ton pada 2024. Impor yang dihentikan adalah beras umum untuk konsumsi; beras khusus yang belum dapat diproduksi di dalam negeri tetap diimpor dalam volume kecil. Pada Agustus 2026 Indonesia dilaporkan mengekspor 1.000 ton beras ke Malaysia dan 2.280 ton ke Arab Saudi (untuk kebutuhan jemaah haji), dan Menteri Pertanian pada 8 November 2026 menyatakan 2026 menjadi tahun kedua tanpa impor beras. Data Badan Pusat Statistik (BPS) per akhir November 2026 memperkuat klaim itu: produksi padi Januari–Agustus 2026 mencapai 43,89 juta ton Gabah Kering Giling (GKG), naik 0,07% dari periode yang sama 2025, dengan luas panen 8,32 juta hektare (+0,11%) dan luas panen kumulatif hingga September 9,24 juta hektare; potensi produksi Oktober–Desember 2026 diperkirakan 8,69 juta ton GKG atau setara 5,01 juta ton beras. Dari sisi pengadaan, Perum BULOG hingga November 2026 telah menyerap sekitar 4,4 juta ton setara beras — melampaui target pemerintah 4 juta ton dan, menurut Direktur Utama Perum BULOG Ahmad Rizal Ramdhani, menjadi rekor pengadaan tertinggi sepanjang sejarah perusahaan — dengan Cadangan Beras Pemerintah sekitar 4,5 juta ton. Namun klaim swasembada itu menghadapi ujian musiman: Badan Pusat Statistik (BPS) dalam rilis 1 Desember 2026 memperkirakan produksi beras November 2026–Januari 2027 hanya 3,72 juta ton — turun 25,29% dari periode yang sama tahun sebelumnya — dengan potensi produksi padi 6,46 juta ton GKG (−25,33%) dan luas panen 1,16 juta hektare (−6,41%). Deputi BPS Ateng Hartono mengaitkan penurunan itu dengan menyusutnya luas panen dan kekeringan akibat El Niño yang diperkirakan lebih kuat daripada kejadian 2023; produksi beras Oktober 2026 sendiri tercatat 2,11 juta ton (−22,96% yoy). Untuk keseluruhan 2026, BPS merevisi proyeksi produksi beras menjadi 33,04 juta ton (−4,77% dari 2025). [Inferensi: angka-angka ini tidak membatalkan klaim swasembada 2025 — yang diukur dari produksi dan impor tahun kalender — tetapi menunjukkan bahwa swasembada yang dicapai pada tahun panen yang baik belum tentu bertahan melewati musim paceklik; cadangan BULOG sekitar 4,5 juta ton menjadi penopang di antara kedua angka itu.]
 
+Klaim swasembada itu ditegaskan lagi pada Sidang Kabinet Paripurna di Istana Negara, 11 Desember 2026: Presiden Prabowo menyatakan Indonesia telah swasembada delapan komoditas pangan — tercapai dalam satu tahun dari target empat tahun — dan nilai tukar petani naik menjadi yang tertinggi sepanjang sejarah Republik Indonesia (Sekretariat Negara). Delapan komoditas itu, menurut Kementerian Pertanian, adalah beras, jagung, gula konsumsi, daging ayam ras, telur ayam ras, bawang merah, cabai besar, dan cabai rawit, dengan produksi total sekitar 72,91 juta ton berbanding kebutuhan nasional sekitar 68,22 juta ton; proyeksi neraca pangan 2026 Kementerian Pertanian memperkirakan produksi beras 34,77 juta ton berbanding kebutuhan 31,10 juta ton. Dari sisi pengadaan, Perum Bulog mencatat penyerapan gabah dan beras dalam negeri 4,34 juta ton setara beras hingga 6 Desember 2026 — 108,68% dari target pemerintah empat juta ton dan, menurut Direktur Utama Perum Bulog Ahmad Rizal Ramdhani, realisasi pengadaan tertinggi sepanjang sejarah Bulog — dengan stok beras yang dikelola mencapai 4.370.924 ton (Cadangan Beras Pemerintah dan stok komersial). Namun harga di tingkat konsumen belum sepenuhnya sejalan: Panel Harga Badan Pangan Nasional mencatat rata-rata harga beras premium pada 5 Desember 2026 sebesar Rp16.254 per kilogram, melampaui Harga Eceran Tertinggi (HET) di seluruh zona, sedangkan beras Stabilisasi Pasokan dan Harga Pangan (SPHP) tercatat Rp12.460 per kilogram, di bawah HET ketiga zona. [Inferensi: swasembada agregat dan cadangan yang besar belum dengan sendirinya menurunkan harga premium ke bawah HET — yang menahan harga bagi konsumen berpenghasilan rendah pada Desember 2026 adalah kanal SPHP, bukan pasar premium; pola ini mirip pelajaran Repelita bahwa target produksi tercapai tidak sama dengan pemerataan hasil tercapai.]
+
 ## Batas data
 
 - Ringkasan fokus tiap tahap berbeda-beda antar sumber sekunder — misalnya Repelita V ditekankan sebagai industri berorientasi ekspor di satu sumber, dan sebagai transportasi–komunikasi–pendidikan di sumber lain. Tabel di atas memakai rumusan yang didukung lebih dari satu sumber.
 - Target pertumbuhan Repelita I (5%) dan Repelita II (7,5%) kini terverifikasi silang — untuk Repelita II lewat kabel diplomatik AS 1974 yang merangkum pidato Soeharto ke DPR 7 Januari 1974 (target sektoral: pertanian 4,6%, industri 13%). Varian angka sektoral lain (mis. pertambangan 9% vs 10,1%) tidak dipakai karena sumbernya bertentangan.
 - Sumber utama halaman ini, serial Repelita soehartois.com (8 artikel, 2023–2024), adalah situs komunitas tanpa sitasi. Dua klaimnya **tidak dipakai** di halaman ini karena tidak cocok dengan kronologi: (1) artikel Repelita I menyebut padi IR-64 sebagai varietas BIMAS — IR-64 baru dilepas sebagai varietas unggul pada 1986; varietas era Repelita I adalah IR8 dan seangkatannya; (2) artikel Repelita IV menyebut "telemedicine sederhana" — anakronistis untuk 1984–1989. Generalisasi dalam artikel pengantar (mis. deregulasi dan privatisasi sebagai ciri seluruh Repelita) juga tidak dipakai; deregulasi perbankan ditempatkan pada periodenya (Pakjun 1983, Pakto 1988).
+- Angka produksi beras 2026 berbeda antar-lembaga: proyeksi neraca pangan Kementerian Pertanian menyebut 34,77 juta ton, sedangkan rilis BPS 1 Desember 2026 memperkirakan 33,04 juta ton — selisih 1,73 juta ton. Halaman ini mencatat keduanya apa adanya; sumber yang tersedia tidak menjelaskan perbedaan definisi, cakupan, atau waktu proyeksi di balik selisih itu, jadi tidak diputuskan angka mana yang dipakai sebagai angka final 2026.
 - Penilaian atas Repelita — misalnya bahwa Repelita menjadi "alat konsolidasi kekuasaan" — dicatat sebagai atribusi dari sumbernya, bukan sebagai suara wiki.
 
 ## Sumber
@@ -149,6 +161,9 @@ Swasembada beras yang dicapai Repelita III pada 1984 kembali dinyatakan pemerint
 - "BPS Catat Produksi Beras Turun hingga Awal 2027", CWIBC — produksi beras Oktober 2026 2,11 juta ton (−22,96% yoy); El Niño 2026 diperkirakan lebih kuat dari 2023: https://cwibc.co.id/produksi-beras-turun-awal-2027
 - UU No. 59 Tahun 2024 tentang RPJP Nasional 2025–2045 (disahkan 13 September 2024): https://www.slideshare.net/slideshow/uu-rencana-pembangunan-jangka-pamjang-n-asional-2025-2045-no-59-tahun-2024-pdf/275945803
 - "Garis-garis Besar Haluan Negara (GBHN) dalam Penyelenggaraan Negara", ResearchGate — GBHN 1998 merencanakan Repelita VII: https://www.researchgate.net/publication/364947241_Garis-garis_Besar_Haluan_Negara_GBHN_dalam_Penyelenggaraan_Negara
+- "Dua Tahun Kabinet Merah Putih, Presiden Prabowo Paparkan Capaian dari Pangan hingga Investasi", Sekretariat Negara — Sidang Kabinet Paripurna 11 Desember 2026: swasembada delapan komoditas pangan tercapai dalam satu tahun dari target empat tahun; nilai tukar petani tertinggi sepanjang sejarah: https://setneg.go.id/baca/index/dua_tahun_kabinet_merah_putih_presiden_prabowo_paparkan_capaian_dari_pangan_hingga_investasi
+- "Presiden Tegaskan Swasembada 8 Komoditas Pangan, Produksi Lampaui Kebutuhan Nasional", Kementerian Pertanian — daftar delapan komoditas; produksi total 72,91 juta ton vs kebutuhan 68,22 juta ton; proyeksi neraca beras 34,77 juta ton vs kebutuhan 31,10 juta ton: https://bbpmsoh.ditjenpkh.pertanian.go.id/berita/presiden-tegaskan-swasembada-8-komoditas-pangan-produksi-lampaui-kebutuhan-nasional
+- "Bulog Serap 4,34 Juta Ton Beras dan Perkuat Harga Petani", VIV, 9 Desember 2026 — pengadaan Bulog 4,34 juta ton setara beras hingga 6 Desember 2026 (108,68% target, tertinggi sepanjang sejarah menurut Dirut Bulog); stok 4.370.924 ton; harga premium Rp16.254/kg melampaui HET seluruh zona, SPHP Rp12.460/kg di bawah HET (Panel Harga Bapanas, 5 Desember 2026): https://www.viv.co.id/read/275018/bulog-serap-434-juta-ton-beras-dan-perkuat-harga-petani
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 
 Lihat juga: [[hub/ekonomi-orde-baru|Ekonomi Orde Baru]] · [[hub/orde-baru|Orde Baru]] · [[hub/krisis-dan-reformasi-1998|Krisis Moneter dan Gerakan Reformasi 1998]]
