@@ -2,8 +2,8 @@
 title: "Peristiwa Malari 1974"
 description: "Kerusuhan 15–16 Januari 1974 saat kunjungan PM Jepang Kakuei Tanaka: protes mahasiswa terhadap modal asing yang berujung pembakaran Pasar Senen, 11 tewas, koreksi kebijakan ekonomi 22 Januari 1974, dan pengetatan politik kampus serta pers."
 date: 1974-01-15
-updated: 2026-12-02
-last_updated: "2026-12-02"
+updated: 2026-12-17
+last_updated: "2026-12-17"
 entity_type: peristiwa
 entity_id: "malari-1974"
 aliases:
@@ -68,6 +68,15 @@ sumber:
   - url: https://www.arina.id/berita/ar-yubid/imam-aziz--dianugerahi-tokoh-demokrasi-dan-ham-
     judul: "Arina.id (12 Des 2025), 'Imam Aziz Dianugerahi Tokoh Demokrasi dan HAM' — Hariman Siregar satu dari enam penerima penghargaan Tokoh HAM Kementerian HAM, Hari HAM Sedunia 2025, Keputusan Menteri HAM 8 Des 2025 [TERVERIFIKASI 2026-12-10]"
     tanggal: 2026-12-10
+  - url: https://vuir.vu.edu.au/26439/3/TAPOL6_compressed.pdf
+    judul: "TAPOL Bulletin No. 6 (August 1974), 'January Incident Trials Begin' — sidang Hariman Siregar dimulai 1 Agu 1974 di PN Jakarta Pusat, dakwaan subversi, ancaman mati/seumur hidup; sidang lanjut 12 Agu, ditunda ke 20 Agu 1974 (arsip Victoria University) [TERVERIFIKASI 2026-12-17]"
+    tanggal: 2026-12-17
+  - url: https://intisari.grid.id/amp/034342310/peristiwa-malari-meletus-700-an-orang-ditangkap-aparat-orde-baru
+    judul: "Intisari, 'Peristiwa Malari Meletus, 700-an Orang Ditangkap Aparat Orde Baru' — mengutip Kompas 23 Des 1974; Hariman disebut merasakan penjara dua tahun enam bulan (varian masa penjara) [TERVERIFIKASI 2026-12-17]"
+    tanggal: 2026-12-17
+  - url: https://berkeadilan.com/read/59448/2025/12/hariman-siregar-sang-demonstran-intelektual/
+    judul: "Berkeadilan (Des 2025), 'Hariman Siregar, Sang Demonstran Intelektual' — Hariman disebut menjalani tiga tahun penjara dan bebas 1976 (varian masa penjara) [TERVERIFIKASI 2026-12-17]"
+    tanggal: 2026-12-17
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -152,6 +161,9 @@ Jurnal *HISTORIA* 14(2) 2026 mencatat varian lain yang diklaimnya dari "data res
 ### 1974-02-04
 - Pemerintah membentuk Dewan Stabilisasi Politik dan Keamanan Nasional, diketuai langsung Presiden Soeharto dengan Wakil Presiden Hamengkubuwono IX sebagai wakil ketua, untuk membahas dan memantapkan stabilitas politik dan keamanan demi kelancaran pelaksanaan Repelita II.
 
+### 1974-08-01
+- Persidangan Hariman Siregar dimulai di Pengadilan Negeri Jakarta Pusat — persidangan pertama atas tahanan Peristiwa Januari 1974. Ia didakwa subversi dan merencanakan penggulingan pemerintah berdasarkan Penetapan Presiden 1963 tentang Pemberantasan Subversi, dengan ancaman hukuman mati atau penjara seumur hidup; tim pengacaranya ditunjuk Rektor UI Prof. Mahar Mardjono. Sidang berlanjut 12 Agustus 1974 dan ditunda untuk dilanjutkan 20 Agustus 1974 (TAPOL Bulletin No. 6, Agustus 1974, arsip Victoria University). Tanggal 1 Agustus 1974 ini menjelaskan varian yang selama ini dicatat halaman ini: tanggal itu adalah awal persidangan, bukan vonis (21 Desember 1974) dan bukan sekadar penetapan terdakwa.
+
 ### 1974
 - Menteri Pendidikan dan Kebudayaan menerbitkan SK No. 028/U/1974 tentang Petunjuk-Petunjuk Kebijaksanaan dalam rangka Pembinaan Kehidupan Kampus Perguruan Tinggi: kegiatan kemahasiswaan — terutama yang bersifat politis — hanya boleh dilaksanakan dengan bimbingan dan atas tanggung jawab pimpinan perguruan tinggi; otonomi lembaga kemahasiswaan intra kampus dicabut dan tanggung jawab aktivitas kampus sepenuhnya berada di tangan rektor. Kebijakan ini menjadi awal pengetatan kontrol negara atas gerakan mahasiswa pasca-Malari, sebelum NKK/BKK 1978.
 
@@ -172,7 +184,7 @@ Jurnal *HISTORIA* 14(2) 2026 mencatat varian lain yang diklaimnya dari "data res
 
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden RI yang membuka dialog dengan mahasiswa, mengambil alih Kopkamtib, dan menetapkan paket koreksi kebijakan ekonomi pro-pribumi.
-- **Hariman Siregar** — Ketua Dewan Mahasiswa Universitas Indonesia (DM-UI), diadili dan dijatuhi hukuman 6 tahun 6 bulan penjara pada 21 Desember 1974 (tuntutan jaksa 12 tahun); ia menjalani kurang dari 3 tahun. Pengadilan banding pada 20 April 1976 memangkas hukumannya dari 6 tahun menjadi 4,5 tahun (dikurangi masa tahanan yang sudah dijalani); kabel Kedutaan Besar AS (dideklasifikasi NARA) memperkirakan ia bebas Juli 1978 — tanggal bebas aktualnya belum terverifikasi, sehingga klaim "menjalani kurang dari 3 tahun" (*Tempo*, Edisi Khusus Malari, 2014) tetap dicatat apa adanya dan tidak ditimpa. Sjahrir divonis 6 tahun 6 bulan pada 12 Juni 1975, Aini Chalid 2 tahun 2 bulan.
+- **Hariman Siregar** — Ketua Dewan Mahasiswa Universitas Indonesia (DM-UI), diadili dan dijatuhi hukuman 6 tahun 6 bulan penjara pada 21 Desember 1974 (tuntutan jaksa 12 tahun); ia menjalani kurang dari 3 tahun. Pengadilan banding pada 20 April 1976 memangkas hukumannya dari 6 tahun menjadi 4,5 tahun (dikurangi masa tahanan yang sudah dijalani); kabel Kedutaan Besar AS (dideklasifikasi NARA) memperkirakan ia bebas Juli 1978. Dua catatan sekunder lain menyebut masa penjara yang lebih singkat: *Intisari* menulis Hariman merasakan penjara dua tahun enam bulan, dan profil di *Berkeadilan* (Desember 2025) menyebut ia menjalani tiga tahun penjara dan bebas pada 1976. Tanggal bebas aktualnya belum terverifikasi dari sumber primer, sehingga klaim "menjalani kurang dari 3 tahun" (*Tempo*, Edisi Khusus Malari, 2014) dan varian-varian di atas dicatat apa adanya dan tidak diputuskan. Sjahrir divonis 6 tahun 6 bulan pada 12 Juni 1975, Aini Chalid 2 tahun 2 bulan.
 - **Jenderal Soemitro** — Wakil Panglima ABRI dan Panglima [[lembaga/kopkamtib|Kopkamtib]], yang dicopot dan dipensiunkan pasca-kerusuhan.
 - **Mayjen Ali Moertopo & Mayjen Soedjono Hoemardani** — Asisten Pribadi Presiden (Aspri) dan operator Opsus, sasaran utama kritik mahasiswa terkait dominasi modal Jepang dan manipulasi politik.
 - **Mochtar Lubis & Rosihan Anwar** — Tokoh jurnalis senior nasional yang media cetaknya dibredel secara permanen oleh pemerintah.
@@ -212,6 +224,10 @@ Dua kajian baru tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universit
 - **Berkas Pengadilan Negeri Jakarta Pusat (1974–1975):** Naskah Tuntutan dan Putusan Perkara Subversi Hariman Siregar dkk. — *dokumen dirujuk, salinan digitalnya belum terverifikasi*.
 - **Laporan sejarah berimbang peristiwa Malari 1974** (dokumen tim wiki, 8 Nov 2026) — bahan dasar revisi halaman ini: latar belakang, dua sudut pandang, kronologi, dan rujukan.
 
+- **TAPOL Bulletin No. 6 (August 1974), "January Incident Trials Begin"** (arsip Victoria University) — https://vuir.vu.edu.au/26439/3/TAPOL6_compressed.pdf — sidang Hariman Siregar dimulai 1 Agustus 1974 di PN Jakarta Pusat; dakwaan subversi (Penpres 1963), ancaman mati/seumur hidup; pengacara ditunjuk Rektor UI Mahar Mardjono; sidang lanjut 12 Agustus, ditunda ke 20 Agustus 1974.
+- ***Intisari*, "Peristiwa Malari Meletus, 700-an Orang Ditangkap Aparat Orde Baru"** — https://intisari.grid.id/amp/034342310/peristiwa-malari-meletus-700-an-orang-ditangkap-aparat-orde-baru — mengutip *Kompas* 23 Desember 1974 soal vonis subversi; Hariman disebut merasakan penjara dua tahun enam bulan (varian masa penjara).
+- ***Berkeadilan* (Desember 2025), "Hariman Siregar, Sang Demonstran Intelektual"** — https://berkeadilan.com/read/59448/2025/12/hariman-siregar-sang-demonstran-intelektual/ — Hariman disebut menjalani tiga tahun penjara dan bebas 1976 (varian masa penjara).
+
 ## Catatan presisi
 - **Dalang Kerusuhan Senen:** Hingga hari ini terdapat dua narasi utama sejarah mengenai pemicu kerusuhan: narasi resmi penguasa Orde Baru menuduh adanya konspirasi elemen sisa PSI dan Masyumi bersama Dewan Mahasiswa untuk menggulingkan Presiden Soeharto; sedangkan narasi independen dan kalangan aktivis meyakini kerusuhan Pasar Senen diprovokasi oleh jaringan binaan intelijen (Opsus) untuk mendiskreditkan Jenderal Soemitro dan melegitimasi penindakan politik.
 - **Perbedaan Sikap Demonstrasi vs Kerusuhan:** Aksi mahasiswa pada pagi 15 Januari berlangsung tertib di dalam lingkungan kampus dan jalan raya, sementara pembakaran Pasar Senen dilakukan oleh kelompok massa luar yang bergerak secara terorganisir beberapa jam setelah unjuk rasa mahasiswa dibubarkan.
@@ -219,4 +235,5 @@ Dua kajian baru tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universit
 - **Ditolak/ditunda (2026-11-18):** klaim "160 kg emas hilang saat penjarahan Senen" (satu situs sekolah mengutip Kompas Cek Fakta 2022; artikel aslinya tidak dapat dibuka/diverifikasi); kabar Hariman Siregar wafat (tidak ada sumber; terbantahkan oleh kehadirannya berpidato 15 Januari 2025 dan 2026); buku/jurnal baru 2025–2026 khusus Malari (tidak ditemukan); pernyataan Amnesty soal Malari Januari 2026 (tidak ditemukan; yang terakhir tetap 15 Januari 2024).
 - **Ditolak/ditunda (2026-12-10):** publikasi atau peristiwa baru terkait Malari pada November–Desember 2026 (tidak ditemukan); penyebutan "Hari HAM Sedunia 2015" dalam satu tulisan opini soal penghargaan Hariman Siregar (salah ketik — konteks dan sumber lain menunjukkan 10 Desember 2025; tidak dipakai).
 - **Ditolak/ditunda (2026-11-25):** klaim Wijaya (2026) bahwa Hariman "dijatuhi hukuman penjara" pada 1 Agustus 1974 — bertentangan dengan vonis 21 Desember 1974 (6 tahun 6 bulan) yang dipakai halaman ini; kemungkinan yang dimaksud artikel itu adalah dimulainya persidangan, tetapi tidak dipakai sebelum terverifikasi.
-- **Klarifikasi varian 1 Agustus 1974 (2026-12-02):** Wibbiola & Bashori (2026) menulis Hariman ditetapkan sebagai terdakwa pertama pada Agustus 1974 — mendukung dugaan bahwa tanggal 1 Agustus 1974 pada Wijaya (2026) berkaitan dengan penetapan terdakwa, bukan vonis; tetap dicatat sebagai varian, tidak diputuskan. Pemeriksaan 2 Desember 2026 tidak menemukan publikasi atau peristiwa baru terkait Malari pada akhir November 2026.
+- **Klarifikasi varian 1 Agustus 1974 (2026-12-02; diperkuat 2026-12-17):** Wibbiola & Bashori (2026) menulis Hariman ditetapkan sebagai terdakwa pertama pada Agustus 1974. Buletin TAPOL No. 6 (Agustus 1974, sezaman) mencatat persidangan Hariman dimulai 1 Agustus 1974 di Pengadilan Negeri Jakarta Pusat, berlanjut 12 Agustus, dan ditunda ke 20 Agustus 1974 — dengan demikian tanggal 1 Agustus 1974 pada Wijaya (2026) adalah awal persidangan, bukan vonis dan bukan sekadar penetapan terdakwa.
+- **Ditolak/ditunda (2026-12-17):** publikasi atau peristiwa baru terkait Malari pada 11–17 Desember 2026 (tidak ditemukan; Konferensi Nasional Sejarah XII di Bandung, 11–14 Desember 2026, membedah sepuluh jilid *Sejarah Indonesia: Dinamika Kebangsaan dalam Arus Global*, tetapi pembahasan khusus Malari di dalamnya tidak ditemukan); klaim situs INDEMO bahwa Hariman "dijatuhi hukuman penjara selama dua tahun" (bertentangan dengan vonis 6 tahun 6 bulan yang terverifikasi — yang bervariasi antar-sumber adalah masa penjara yang benar-benar dijalani, bukan vonisnya).
