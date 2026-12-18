@@ -2,8 +2,8 @@
 title: "Peristiwa Tanjung Priok 1984"
 description: "Bentrokan berdarah 12 September 1984 di Tanjung Priok: massa menuntut pembebasan empat tahanan dihadang regu Arhanudse-6; puluhan tewas; latar belakangnya Asas Tunggal Pancasila dan kebutuhan stabilitas nasional di masa pembangunan."
 date: 1984-09-12
-updated: 2026-12-17
-last_updated: "2026-12-17"
+updated: 2026-12-18
+last_updated: "2026-12-18"
 entity_type: peristiwa
 entity_id: "peristiwa-tanjung-priok-1984"
 aliases:
@@ -73,6 +73,12 @@ sumber:
   - url: https://investortrust.id/national/123005/ma-batalkan-vonis-bebas-terdakwa-kasus-ham-berat-paniai-dihukum-5-tahun-penjara
     judul: "Investor Trust (18 Nov 2026, mengutip ANTARA), 'MA Batalkan Vonis Bebas, Terdakwa Kasus HAM Berat Paniai Dihukum 5 Tahun Penjara' — majelis kasasi dipimpin Prof Yanto; tuntutan jaksa 10 tahun [TERVERIFIKASI 2026-11-26]"
     tanggal: 2026-11-26
+  - url: https://kemenham.go.id/publikasi/negara-lanjutkan-pemulihan-korban-pelanggaran-ham-berat-26-kementerian-dan-lembaga-digerakkan
+    judul: "Kementerian HAM, Siaran Pers No. SEK.4-HM.01.07-3336/XII/2026 (7 Des 2026) — rancangan Inpres baru pengganti Inpres 2/2023 tetap mencakup 12 kasus yang sama (Pigai); Tanjung Priok di luar 12 kasus itu [TERVERIFIKASI PRIMER 2026-12-10]"
+    tanggal: 2026-12-10
+  - url: https://protimes.co/23033/yusril-targetkan-inpres-penyelesaian-pelanggaran-ham-berat-masa-lalu-terbit-awal-2027/
+    judul: "Protimes (9 Des 2026) — target rancangan Inpres penyelesaian non-yudisial selesai akhir Des 2026, ditandatangani awal 2027; kompensasi/restitusi 12 kasus dipusatkan di Kementerian HAM [TERVERIFIKASI 2026-12-10]"
+    tanggal: 2026-12-10
   - url: https://thestance.id/gebrakan-ma-kabulkan-kasasi-cabut-putusan-bebas-isak-sattu-di-kasus-paniai-berdarah
     judul: "The Stance, 'Gebrakan MA: Kabulkan Kasasi, Cabut Putusan Bebas Isak Sattu di Kasus Paniai Berdarah' — putusan kasasi Paniai masih dalam proses minutasi di MA; salinan resmi lengkap belum tersedia [TERVERIFIKASI 2026-12-03]"
     tanggal: 2026-12-03
