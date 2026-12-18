@@ -2,8 +2,8 @@
 title: "Penembakan Misterius (Petrus) 1982–1985"
 description: "Operasi Pemberantasan Kejahatan (1982–1985): penindakan tegas terhadap preman dan residivis yang menurunkan kriminalitas jalanan secara drastis — dengan metode di luar proses peradilan yang oleh Komnas HAM (2012) dikategorikan pelanggaran HAM berat masa lalu."
 date: 1982-08-01
-updated: 2026-12-03
-last_updated: "2026-12-03"
+updated: 2026-12-18
+last_updated: "2026-12-18"
 entity_type: peristiwa
 entity_id: "penembakan-misterius-petrus"
 aliases:
@@ -56,6 +56,15 @@ sumber:
   - url: https://jejakharian.com/berita/502.html
     judul: "Menteri HAM Tegaskan Hak 7.000 Korban Pelanggaran HAM Berat Akan Segera Dipulihkan (Jejak Harian, mengutip ANTARA, 21 Oktober 2026) — ~7.000 korban teridentifikasi Komnas HAM, baru ~600 sudah menerima pemulihan; pemulihan menunggu revisi Inpres 2/2023 diteken [TERVERIFIKASI 2026-12-03]"
     tanggal: 2026-12-03
+  - url: https://periskop.id/hukum/20261210/pigai-pastikan-pemerintah-lanjutkan-pemulihan-korban-12-kasus-pelanggaran-ham-berat
+    judul: "Pigai Pastikan Pemerintah Lanjutkan Pemulihan Korban 12 Kasus Pelanggaran HAM Berat (Balai Kartini, Hari HAM Sedunia, 10 Desember 2026) [TERVERIFIKASI 2026-12-18]"
+    tanggal: 2026-12-10
+  - url: https://kemenham.go.id/publikasi/setelah-13-tahun-di-prolegnas-pemerintah-tuntaskan-rancangan-undang-undang-ham-pengganti-uu-nomor-39-tahun-1999
+    judul: "Kementerian HAM, Siaran Pers No. SEK.4-HM.01.07-3333/XII/2026 (13 Desember 2026): RUU HAM pengganti UU 39/1999 disampaikan ke DPR via Surat Presiden, Komnas HAM diperkuat [TERVERIFIKASI 2026-12-18]"
+    tanggal: 2026-12-13
+  - url: https://hamdans.kemenham.go.id/kegiatan/kemenham-kawal-percepatan-inpres-untuk-pemulihan-hak-korban-pelanggaran-ham-berat-masa-lalu
+    judul: "Kementerian HAM (14 Desember 2026), 'KemenHAM Kawal Percepatan Inpres untuk Pemulihan Hak Korban Pelanggaran HAM Berat Masa Lalu' — keterangan Pigai/Yusril 8 Desember 2026 [TERVERIFIKASI 2026-12-18]"
+    tanggal: 2026-12-14
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -156,6 +165,12 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 ### 2026-12-09
 - Usai rapat koordinasi evaluasi kinerja 2026 dan sinkronisasi program kerja 2027, Menko Kumham Imipas Yusril Ihza Mahendra menyatakan rancangan Inpres penyelesaian non-yudisial itu telah diterima dari Sekretariat Negara dan sedang dikaji, ditargetkan selesai sebelum akhir Desember 2026 dan diharapkan ditandatangani Presiden pada awal 2027. Pelaksanaan teknis kompensasi dan restitusi bagi korban 12 kasus akan dipusatkan melalui Kementerian HAM, dan pemerintah meminta Komnas HAM segera menyerahkan data definitif mengenai identitas dan jumlah korban agar program tepat sasaran. Pada hari yang sama, Wakil Menteri HAM Mugiyanto Sipin mendorong percepatan empat regulasi prioritas Kementerian HAM — termasuk Inpres tersebut, yang ia harapkan menjadi "hadiah bagi korban pelanggaran HAM di Indonesia" menjelang Hari HAM Sedunia 10 Desember 2026. [Inferensi: urutan pernyataan 17 November ("tinggal menunggu tanda tangan") dan 7–9 Desember 2026 (rancangan di Menko Kumham Imipas, target tanda tangan awal 2027) menunjukkan prosesnya masih berjalan di tahap pengkajian antarkementerian, bukan menunggu tanda tangan semata; halaman ini mencatat kedua pernyataan apa adanya.]
 
+### 2026-12-10
+- Pada puncak peringatan Hari HAM Sedunia di Balai Kartini, Jakarta, Menteri HAM Natalius Pigai memastikan pemerintah Presiden Prabowo Subianto melanjutkan pemulihan korban 12 kasus pelanggaran HAM berat masa lalu — termasuk Petrus — melalui mekanisme non-yudisial atau *restorative justice* yang dirintis pada era Presiden Joko Widodo. Menurut Pigai, draf Inpres pemulihan itu berada di tangan Menko Kumham Imipas Yusril Ihza Mahendra dan tinggal diteruskan kepada Presiden untuk ditandatangani; setelah diteken, kementerian/lembaga terkait mendapat mandat menjalankan pemulihan berupa antara lain layanan kesehatan, pendidikan, perumahan, dan kesempatan menunaikan ibadah haji. Pada hari yang sama Pigai mengumumkan Presiden telah menandatangani Surat Presiden (Surpres) untuk membahas Rancangan Undang-Undang tentang Hak Asasi Manusia (RUU HAM) pengganti UU No. 39 Tahun 1999 dan mengirimkannya kepada Ketua DPR — undang-undang yang menjadi dasar kedudukan Komnas HAM, lembaga yang menyelidiki peristiwa Petrus.
+
+### 2026-12-14
+- Kementerian HAM mempublikasikan keterangan 8 Desember 2026 soal percepatan Inpres pemulihan hak korban 12 peristiwa: Pigai meminta data korban diperbarui agar kementerian penyedia layanan memiliki rujukan yang sama, dan menyebut penyelesaian lima kasus lainnya masih dibahas; Wamen HAM Mugiyanto menyatakan rancangan Inpres pengganti Inpres No. 2 Tahun 2023 telah selesai disusun Kementerian HAM. Menko Yusril menyatakan rancangan itu diterima dari Sekretariat Negara dan sedang ditelaah di tingkat Kemenko, ditargetkan selesai sebelum akhir Desember 2026 agar dapat ditandatangani Presiden pada awal 2027; regulasi baru itu akan memperjelas penugasan kementerian/lembaga, termasuk mekanisme kompensasi, restitusi, dan penganggarannya. Sehari sebelumnya, 13 Desember 2026, Kementerian HAM mengumumkan lewat siaran pers bahwa RUU HAM telah disampaikan kepada DPR melalui Surat Presiden setelah harmonisasi dan paraf empat menteri: rancangan itu antara lain mewajibkan pemerintah menindaklanjuti rekomendasi Komnas HAM dan memperkuat Komnas HAM sebagai lembaga negara independen. [Inferensi: dua jalur berjalan bersamaan pada Desember 2026 — Inpres untuk pemulihan korban 12 kasus yang sudah diakui, termasuk Petrus, dan RUU HAM untuk kerangka kelembagaan ke depan; keduanya belum mengubah status hukum peristiwa Petrus itu sendiri, dan pemulihan korbannya masih menunggu Inpres diteken serta data korban yang diperbarui.]
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden RI yang memberikan mandat operasi pemulihan ketertiban umum dan mengakui operasi terapi kejut dalam memoar resminya.
 - **Jenderal L. B. Moerdani** — Panglima ABRI (1983–1988) yang mengoordinasikan penertiban keamanan di berbagai wilayah garnisun militer.
@@ -185,9 +200,13 @@ Pelajaran ketiganya adalah soal cara. Ketegasan yang dirasakan manfaatnya oleh w
 - **Tirto.id:** *Penembak Misterius, Riwayat Gelap dan Jejak Berdarah Orde Baru*: https://tirto.id/penembak-misterius-riwayat-gelap-dan-jejak-berdarah-orde-baru-gCjM
 - **Merdika.id:** *Jejak Gelap dan Berdarah Petrus 1983*: https://merdika.id/jejak-gelap-dan-berdarah-petrus-1983/
 - **Dokumenter:** *Petrus dan Premanisme yang Tak Mati* (Program Spesial): https://www.youtube.com/watch?v=XwgIggw31Fw
+- **Periskop.id (10 Desember 2026), "Pigai Pastikan Pemerintah Lanjutkan Pemulihan Korban 12 Kasus Pelanggaran HAM Berat"** — https://periskop.id/hukum/20261210/pigai-pastikan-pemerintah-lanjutkan-pemulihan-korban-12-kasus-pelanggaran-ham-berat — Pigai di Balai Kartini pada Hari HAM Sedunia: pemulihan 12 kasus dilanjutkan lewat *restorative justice*, draf Inpres di tangan Menko Yusril tinggal diteruskan ke Presiden (diakses 18 Desember 2026).
+- **Kementerian HAM, Siaran Pers No. SEK.4-HM.01.07-3333/XII/2026 (13 Desember 2026)** — https://kemenham.go.id/publikasi/setelah-13-tahun-di-prolegnas-pemerintah-tuntaskan-rancangan-undang-undang-ham-pengganti-uu-nomor-39-tahun-1999 — RUU HAM pengganti UU No. 39 Tahun 1999 disampaikan ke DPR via Surat Presiden; pemerintah wajib menindaklanjuti rekomendasi Komnas HAM; Komnas HAM diperkuat (diakses 18 Desember 2026).
+- **Kementerian HAM (14 Desember 2026), "KemenHAM Kawal Percepatan Inpres untuk Pemulihan Hak Korban Pelanggaran HAM Berat Masa Lalu"** — https://hamdans.kemenham.go.id/kegiatan/kemenham-kawal-percepatan-inpres-untuk-pemulihan-hak-korban-pelanggaran-ham-berat-masa-lalu — keterangan Pigai/Yusril 8 Desember 2026: data korban diminta diperbarui, lima kasus lain masih dibahas, target tanda tangan awal 2027, mekanisme kompensasi/restitusi/penganggaran diperjelas (diakses 18 Desember 2026).
 - **Laporan berimbang peristiwa Petrus 1982–1985** (dokumen tim wiki, 8 Nov 2026) — bahan dasar revisi halaman ini: latar belakang, dua sudut pandang, kronologi, dan rujukan.
 
 ## Catatan presisi
 - **Motif Politik Pemilu 1982:** Sejumlah sejarawan politik menemukan bukti bahwa sebelum dihabisi pada 1983, kelompok-kelompok preman dan gali di kota-kota besar (seperti kelompok Bapora dan Ali Sadikin supporters) sempat dimanfaatkan oleh faksi militer dan partai politik selama masa kampanye Pemilu 1982. Pembersihan massal ini juga berfungsi menyingkirkan elemen massa liar bersenjata yang sulit dikendalikan oleh hierarki komando ABRI.
 - **Hitungan korban yang terdokumentasi:** Kontras (2002) mencatat korban tewas Petrus di seluruh Indonesia sebanyak 532 orang pada 1983, 107 orang pada 1984, dan 74 orang pada 1985 — total 713 korban yang terdokumentasi namanya. Angka ini jauh lebih kecil daripada estimasi 2.000–10.000 di atas karena hanya menghitung kasus yang berhasil didokumentasikan; selisihnya menunjukkan besarnya ketidakpastian data, bukan kesalahan salah satu pihak.
+- **Ditolak/ditunda (2026-12-18):** penandatanganan Inpres pemulihan korban yang sebenarnya (hingga 18 Desember 2026 belum ditemukan kabar penandatanganan; yang tercatat target kajian selesai akhir Desember 2026 dan tanda tangan awal 2027); rapat lanjutan pokja 13 kasus setelah 9 November 2026 (tidak ditemukan hingga 18 Desember 2026); klaim kewenangan baru Komnas HAM memanggil paksa (*subpoena*) dan memiliki penyidik sendiri (baru pernyataan Menteri HAM via media; siaran pers Kementerian HAM 13 Desember 2026 hanya menyebut penguatan Komnas HAM dan kewajiban pemerintah menindaklanjuti rekomendasinya, teks RUU HAM belum dibuka ke publik).
 - **Ditolak/ditunda (2026-12-03):** pertemuan atau rapat lanjutan pokja setelah 9 November 2026 (tidak ditemukan laporan hingga 3 Desember 2026); tanggal penandatanganan revisi Inpres 2/2023 (masih menunggu, per 3 Desember 2026 — belum ada kabar penandatanganan); daftar lengkap 13 kasus versi satu media yang memasukkan Tanjung Priok dan Timor Timur ke dalam 13 (bertentangan dengan pernyataan Yusril bahwa keempatnya sudah diadili — halaman tidak menulis daftar lengkap).
