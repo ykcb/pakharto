@@ -2,8 +2,8 @@
 title: "Kasus Kedung Ombo (1985–1994)"
 description: "Pembangunan Waduk Kedung Ombo (1985–1994): irigasi 60.000 hektare dan PLTA 22,5 MW untuk swasembada pangan — dengan biaya penggusuran 5.399 keluarga dan sengketa ganti rugi yang berujung ke Mahkamah Agung."
 date: 1985-05-01
-updated: 2026-12-04
-last_updated: "2026-12-04"
+updated: 2026-12-18
+last_updated: "2026-12-18"
 entity_type: peristiwa
 entity_id: "kasus-kedung-ombo"
 aliases:
@@ -65,6 +65,12 @@ sumber:
   - url: https://wiki.iraamalia.id/peristiwa/soeharto-pahlawan-nasional
     judul: "Wiki Ira Amalia, 'Soeharto Pahlawan Nasional' — status kasasi 228/B & banding 151/G diperiksa ulang 4 Des 2026, masih 'belum diketahui' [TERVERIFIKASI 2026-12-04]"
     tanggal: 2026-12-04
+  - url: https://listrikindonesia.com/detail/22017/pln-teken-ppa-dengan-acwa-serap-listrik-dari-plts-kedungombo-100-mwac
+    judul: "PLN & ACWA Teken PPA PLTS Kedungombo 100 MWac — Listrik Indonesia (PPA 4 Des 2026, target operasi akhir 2028, skema BOO 25 tahun, ~206 GWh/tahun)"
+    tanggal: 2026-12-12
+  - url: https://investortrust.id/business/125100/pln-gandeng-perusahaan-energi-arab-saudi-bangun-plts-terapung-100-mw-di-waduk-kedungombo
+    judul: "PLN Gandeng Perusahaan Energi Arab Saudi Bangun PLTS Terapung 100 MW di Waduk Kedungombo — InvestorTrust (PPA 4 Des 2026, NAF Bali)"
+    tanggal: 2026-12-12
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -218,3 +224,5 @@ Rilis air September 2026 itu sekaligus membuka Musim Tanam I 2026/2027: menurut 
 - **Tanggal putusan kasasi:** halaman ini sebelumnya menulis 11 Juli 1994; yang benar **18 Juli 1993** (Jurnal Hukum dan Peradilan, 2016; dikuatkan KYRI), dan PK pembatalnya **29 Oktober 1994** (bukan 1995). Salinan putusan dalam tesis UGM bertanggal 23 Juli 1993 — kemungkinan tanggal salinan, bukan tanggal putusan.
 - **Sungai Juwana / Silugonggo:** dua nama untuk sungai yang sama di Pati (Portal Harian, 24 September 2026, menulis "Sungai Juwana atau Silugonggo") — halaman memakai "Sungai Juwana" mengikuti sumber Portal Harian; rencana pembukaan aliran 15 September 2026 yang disebut Humas Pemkab Pati (7 September 2026) menuju "Sungai Silugonggo" merujuk aliran yang sama.
 - **Ditolak/ditunda (2026-12-04):** angka luas kekeringan Pati 2.655 ha vs 1.700 ha (Portal Harian 24 September 2026 memuat keduanya — tetap bertentangan, tidak dipakai); status pembangunan PLTS Terapung Kedungombo sendiri setelah Pertek September 2025 (belum ada kabar hingga 4 Desember 2026 — hanya proyek kembarnya di Gajahmungkur yang sudah groundbreaking); pengajuan kasasi atas putusan 228/B/2026/PT.TUN.JKT dan banding atas 151/G/2026 (belum ada kabar hingga 4 Desember 2026 — diperiksa ulang via Wiki Ira Amalia, yang mencatat status banding 151/G masih "belum diketahui").
+- **Target operasi PLTS Terapung Kedungombo:** target lama akhir 2026/awal 2027 (Dinas ESDM Jawa Tengah, Juli 2025) kini digantikan target akhir 2028 setelah PPA PLN–ACWA 4 Desember 2026; konstruksi diharapkan mulai 2027 setelah *financial close* — masih berupa harapan PLN Indonesia Power, bukan jadwal kontrak yang diumumkan.
+- **Ditolak/ditunda (2026-12-12):** angka luas kekeringan Pati 2.655 ha vs 1.700 ha (Portal Harian 24 September 2026 memuat keduanya — tetap bertentangan, tidak dipakai); pengajuan kasasi atas putusan 228/B/2026/PT.TUN.JKT (belum ada kabar hingga 12 Desember 2026).
