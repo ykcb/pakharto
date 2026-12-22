@@ -96,6 +96,14 @@ Bagaimana 32 tahun itu berakhir — dan apa yang tertinggal setelahnya.
 2. [[hub/warisan-orde-baru|Warisan Orde Baru]] — apa yang bertahan melewati Reformasi: lembaga, infrastruktur, dan capaian pembangunan.
 3. [[konsep/kkn|KKN]] — salah satu akar tuntutan Reformasi.
 
+## 6. Diplomasi & Panggung Internasional
+
+Bagaimana Indonesia memimpin dua forum internasional yang berbeda pada tahun-tahun akhir Orde Baru: gerakan negara berkembang dan forum ekonomi Asia-Pasifik.
+
+1. [[hub/diplomasi-indonesia-1990-1997|Soeharto dan Diplomasi Indonesia di Panggung Internasional (1990–1997)]] — ikhtisar penghubung kedua peristiwa di bawah ini.
+2. [[peristiwa/ktt-gerakan-non-blok-1992|KTT Gerakan Non-Blok ke-10 di Jakarta (1992)]] — *Jakarta Message*, keketuaan Indonesia 1992–1995.
+3. [[peristiwa/ktt-apec-bogor-1994|KTT APEC di Bogor dan Deklarasi Bogor (1994)]] — sasaran perdagangan dan investasi bebas dan terbuka 2010/2020.
+
 ## Istilah kunci
 
 Istilah yang muncul berulang di seluruh wiki — baca glosariumnya sekali, dan seluruh halaman lain akan lebih mudah dipahami.
@@ -114,4 +122,4 @@ Istilah yang muncul berulang di seluruh wiki — baca glosariumnya sekali, dan s
 ## Batas data
 
 - Jalur baca di halaman ini adalah susunan kurasi tim wiki, bukan urutan kronologis baku — setiap halaman tetap memuat tanggal dan kronologinya sendiri.
-- Halaman kurasi saat ini berjumlah 29 (termasuk halaman ini). Topik yang belum punya halaman kurasi — misalnya sejarah militer, hubungan luar negeri, atau biografi tokoh selain Soeharto — baru tersedia lewat arsip kliping.
+- Halaman kurasi saat ini berjumlah 32 (termasuk halaman ini). Topik yang belum punya halaman kurasi — misalnya sejarah militer atau biografi tokoh selain Soeharto — baru tersedia lewat arsip kliping; hubungan luar negeri baru tercakup untuk KTT Gerakan Non-Blok 1992 dan KTT APEC 1994.
