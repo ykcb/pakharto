@@ -154,9 +154,10 @@ Pelajaran sebaliknya sama pentingnya: warisan yang bertumpu pada fondasi keuanga
 | **Monumen Bumi Gora**, Mataram | 1988 | Monumen padi Gogo Rancah di Taman Udayana; diresmikan Soeharto |
 | **Jamsostek** | 1992 | Jaminan sosial tenaga kerja (UU No. 3/1992); berubah menjadi BPJS Ketenagakerjaan 1 Januari 2014 (UU 24/2011) |
 | **Bank Muamalat** | 1992 | Bank syariah pertama di Indonesia; mulai beroperasi 1 Mei 1992 |
-| **KTT Gerakan Non-Blok X, Jakarta** | 1992 | Soeharto menjadi ketua Gerakan Non-Blok 1992–1995 |
+| **[[peristiwa/ktt-gerakan-non-blok-1992|KTT Gerakan Non-Blok ke-10, Jakarta]]** | 1992 | KTT 1–6 September 1992 mengesahkan *Jakarta Message*; Indonesia ketua Gerakan Non-Blok 1992–1995 |
 | **IDT** (Inpres Desa Tertinggal) | 1993 | Dana langsung bagi desa tertinggal untuk infrastruktur dan ekonomi desa |
 | **Wajib Belajar 9 Tahun** | 1994 | Perluasan wajib belajar 6 tahun menjadi 9 tahun (SD + SMP) |
+| **[[peristiwa/ktt-apec-bogor-1994|KTT APEC Bogor dan Deklarasi Bogor]]** | 1994 | Pertemuan pemimpin ekonomi APEC 15 November 1994; sasaran perdagangan dan investasi bebas dan terbuka 2010 (ekonomi industri maju) dan 2020 (ekonomi berkembang) |
 | **GNOTA** (Gerakan Nasional Orang Tua Asuh) | 1996 | Masyarakat mampu menjadi "orang tua asuh" bagi anak miskin agar tetap sekolah |
 
 ## Data: kemiskinan dan pendapatan
