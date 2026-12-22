@@ -2,8 +2,8 @@
 title: "Ekonomi Orde Baru"
 description: "Arsitektur pembangunan ekonomi terencana era Orde Baru: stabilisasi moneter, Rencana Pembangunan Lima Tahun (Repelita), pengelolaan modal asing, konglomerasi, dan utang luar negeri 1966–1998."
 date: 1966-08-11
-updated: 2026-12-18
-last_updated: "2026-12-18"
+updated: 2026-12-20
+last_updated: "2026-12-20"
 entity_type: topik
 entity_id: "ekonomi-orde-baru"
 aliases:
@@ -58,6 +58,12 @@ sumber:
   - url: https://www.garudacitizen.com/ekspor-ri-melonjak-surplus-dagang-165-miliar/
     judul: "Neraca Perdagangan Surplus US$1,65 Miliar, Ekspor Melonjak 15,08% — Garuda Citizen (data BPS 1 Des 2026: ekspor Okt 2026 US$27,83 M, impor US$26,18 M)"
     tanggal: 2026-12-12
+  - url: https://media.kemenkeu.go.id/getmedia/ce21527d-0847-4221-bd04-8c2f80e9449d/Publikasi-Web-Konpers-APBN-Kita-(Desember-2026).pdf?ext=.pdf
+    judul: "Kinerja APBN s.d. November 2026 — Konferensi Pers APBN KiTa, Kementerian Keuangan (14 Des 2026: defisit Rp464,7 T/1,80% PDB)"
+    tanggal: 2026-12-20
+  - url: "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
+    judul: "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi — Bank Indonesia, Siaran Pers No. 28/271/DKom (16 Des 2026)"
+    tanggal: 2026-12-20
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -150,6 +156,16 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 ### 2026-12-01
 - Badan Pusat Statistik (BPS) merilis neraca perdagangan Oktober 2026: surplus US$1,65 miliar — ekspor US$27,83 miliar (+15,08% y-on-y) dan impor US$26,18 miliar (+20,03% y-on-y), terutama didorong impor migas yang naik 86,55% menjadi US$5,24 miliar. Surplus nonmigas US$5,81 miliar menutup defisit migas US$4,15 miliar; secara kumulatif Januari–Oktober 2026 surplus US$12,26 miliar, jauh di bawah US$35,92 miliar pada periode yang sama 2025 karena defisit migas kumulatif US$27,76 miliar. Dalam rilis yang sama BPS mencatat inflasi November 2026 sebesar 3,01% (y-on-y), turun dari 3,23% pada Oktober 2026; secara bulanan terjadi deflasi 0,04%, IHK 112,51, inflasi inti 2,41%, dan harga bergejolak 5,23%. BPS juga memproyeksikan produksi beras November 2026–Januari 2027 hanya 3,72 juta ton (−25,29% y-on-y) — potensi produksi padi 6,46 juta ton GKG (−25,33%) dari luas panen 1,16 juta ha (−6,41%) — akibat kekeringan El Niño yang diperkirakan lebih kuat dari 2023; proyeksi produksi beras setahun penuh 2026 direvisi menjadi 33,04 juta ton (−4,77% dari 2025). Nilai Tukar Petani naik menjadi 132,84 dan PMI manufaktur November 2026 berada di level 54,8.
 
+### 2026-12-14
+- Kementerian Keuangan melaporkan kinerja APBN hingga 30 November 2026: pendapatan negara Rp2.919,0 triliun (92,6% dari target, tumbuh 24,1% y-on-y) dan belanja negara Rp3.383,7 triliun (88,1% dari pagu, tumbuh 16,2% y-on-y), sehingga defisit tercatat Rp464,7 triliun atau 1,80% PDB — menyusut dari 2,35% PDB pada periode yang sama 2025 — dengan keseimbangan primer surplus Rp82,5 triliun. Menteri Keuangan Suahasil Nazara menyatakan defisit bergerak menuju 2,85% PDB sebagaimana outlook Laporan Semester I 2026, dan realisasi belanja pada Desember 2026 diperkirakan sangat besar (sisa pagu mendekati Rp600 triliun). [Inferensi: pola defisit yang melebar di bulan terakhir ini berlawanan dengan disiplin anggaran berimbang formal era Orde Baru, ketika selisih belanja dan penerimaan ditutup pinjaman luar negeri yang dicatat sebagai "penerimaan pembangunan" — lihat Catatan presisi; kini defisit dinyatakan terbuka sebagai persentase PDB.]
+
+### 2026-12-16
+- Rapat Dewan Gubernur Bank Indonesia 15–16 Desember 2026 menaikkan BI-Rate 25 bps menjadi 6,25% — kenaikan kedua berturut-turut setelah 6,00% pada November 2026 — dengan suku bunga Deposit Facility naik menjadi 5,50% dan Lending Facility menjadi 7,00%. BI menyebut kenaikan ini langkah lanjutan memperkuat stabilisasi nilai tukar rupiah di tengah ketidakpastian global yang masih tinggi serta langkah pre-emptive menjaga inflasi 2027 dalam sasaran 2,5±1%, dan menyatakan siap menempuh penguatan kebijakan moneter lebih lanjut bila diperlukan. Dalam siaran pers yang sama BI mencatat posisi cadangan devisa akhir November 2026 sebesar US$147,9 miliar (setara 5,2 bulan impor), nilai tukar rupiah 15 Desember 2026 sebesar Rp18.415 per dolar AS, aliran modal triwulan IV 2026 net inflows US$5,09 miliar hingga 14 Desember 2026, kredit perbankan November 2026 tumbuh 13,79% (y-on-y), dan prakiraan pertumbuhan ekonomi 2026 pada kisaran 4,9–5,7% serta 2027 pada 5,2–6,0%. [Inferensi: dua kenaikan suku bunga berturut-turut pada akhir 2026 menunjukkan stabilisasi nilai tukar kembali menjadi prioritas kebijakan moneter — tema yang juga mendominasi awal Orde Baru (stabilisasi hiperinflasi 1966) dan akhirnya (krisis 1997–1998), meskipun instrumen dan konteksnya berbeda.]
+
+## Ditolak/ditunda (2026-12-20)
+- Klaim cadangan devisa "Desember 2026 sebesar US$147,9 miliar" (Fortune Indonesia, 14 Des 2026) tidak dipakai dengan label itu: siaran pers BI primer menyebut posisi tersebut adalah akhir November 2026.
+- Angka total kenaikan BI-Rate sepanjang 2026 sebesar 150 bps (dari 4,75%) hanya bersumber media sekunder dalam penelusuran ini; halaman ini hanya mencatat keputusan RDG November dan Desember 2026 dari siaran pers BI.
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden dan "Bapak Pembangunan Nasional", penentu arah kebijakan ekonomi tertinggi.
 - **Widjojo Nitisastro** — Menteri Perencanaan Pembangunan Nasional/Ketua Bappenas, arsitek utama tim teknokrat ekonomi Orde Baru.
@@ -167,6 +183,8 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 - **Investor Daily (1 Des 2026):** *Inflasi November 3,01%* — BPS: inflasi November 2026 3,01% (y-on-y), deflasi bulanan 0,04%, IHK 112,51; inflasi inti 2,41%: https://investor.id/macroeconomy/464021/inflasi-november-301-harga-pangan-jadi-biang-kerok
 - **Media Kompeten (1 Des 2026):** *Produksi Beras Indonesia Turun 22,96 Persen pada Oktober 2026* — BPS: produksi beras Oktober 2026 2,11 jt ton (−22,96% yoy); proyeksi Nov 2026–Jan 2027 3,72 jt ton (−25,29% yoy), padi 6,46 jt ton GKG, luas panen 1,16 jt ha: https://www.mediakompeten.co.id/produksi-beras-indonesia-turun-oktober-2026
 - **Badan Komunikasi Pemerintah (1 Des 2026, data BPS):** *Data Perdagangan Hingga Manufaktur Positif, Fundamental Ekonomi Indonesia Mantap Jelang Akhir Tahun* — neraca perdagangan Oktober 2026 surplus US$1,65 miliar (ekspor US$27,83 miliar, +15,08% y-on-y; impor US$26,18 miliar, +20,03% y-on-y; kumulatif Jan–Okt 2026 US$12,26 miliar); inflasi November 2026 3,01% (y-on-y), deflasi bulanan 0,04%, inflasi inti 2,41%; NTP 132,84; PMI manufaktur 54,8: https://bakom.go.id/data-perdagangan-hingga-manufaktur-positif-fundamental-ekonomi-indonesia-mantap-jelang-akhir-tahun/
+- **Kementerian Keuangan (14 Des 2026):** *Kinerja APBN s.d. November 2026* (Konferensi Pers APBN KiTa) — pendapatan negara Rp2.919,0 T (92,6% target), belanja negara Rp3.383,7 T (88,1% pagu), defisit Rp464,7 T (1,80% PDB), keseimbangan primer surplus Rp82,5 T: https://media.kemenkeu.go.id/getmedia/ce21527d-0847-4221-bd04-8c2f80e9449d/Publikasi-Web-Konpers-APBN-Kita-(Desember-2026).pdf?ext=.pdf
+- **Bank Indonesia (16 Des 2026):** *BI-Rate Naik 25 bps menjadi 6,25%* (Siaran Pers No. 28/271/DKom) — RDG 15–16 Des 2026: BI-Rate 6,25%, Deposit Facility 5,50%, Lending Facility 7,00%; cadangan devisa akhir Nov 2026 US$147,9 miliar; rupiah 15 Des 2026 Rp18.415/US$; kredit Nov 2026 tumbuh 13,79% (y-on-y): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx
 - **Garuda Citizen (data BPS, 1 Des 2026):** *Neraca Perdagangan Surplus US$1,65 Miliar, Ekspor Melonjak 15,08%* — impor migas Oktober 2026 US$5,24 miliar (+86,55% y-on-y): https://www.garudacitizen.com/ekspor-ri-melonjak-surplus-dagang-165-miliar/
 - **John Bresnan, *Managing Indonesia* (1993), Bab 7 "The Pertamina Crisis":** https://ciaotest.cc.columbia.edu/book/bresnan/bresnan17.html
 - **"Kelompok Antarpemerintah bagi Indonesia (IGGI)"**, Wikipedia bahasa Indonesia: https://id.wikipedia.org/wiki/Kelompok_Antarpemerintah_bagi_Indonesia

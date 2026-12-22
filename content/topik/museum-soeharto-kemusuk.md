@@ -2,8 +2,8 @@
 title: "Museum Soeharto Kemusuk"
 description: "Museum Memorial Jenderal Besar Soeharto di Dusun Kemusuk, Bantul — dibangun keluarga Soeharto di tanah kelahirannya dan diresmikan 8 Juni 2013."
 date: 2013-06-08
-updated: 2026-12-13
-last_updated: "2026-12-13"
+updated: 2026-12-20
+last_updated: "2026-12-20"
 entity_type: topik
 entity_id: "museum-soeharto-kemusuk"
 aliases:
@@ -106,7 +106,7 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - **Luas lahan:** artikel soehartois.com menyebut "lebih dari dua hektare" dan "sekitar 1.000 meter persegi" — keduanya SALAH. Lahan museum 3.620 m² menurut situs resmi Kalurahan Argomulyo, Wikipedia, dan sejumlah liputan; angka 1.000 m² kemungkinan merujuk pada luas bangunan, bukan lahan.
 - **Jumlah artefak:** "lebih dari 1.000 artefak" hanya disebut oleh artikel soehartois.com dan tidak terverifikasi di sumber lain; halaman ini tidak memakai angka itu sebagai fakta.
 - **Jam operasional** (Selasa–Minggu 08.30–15.30) hanya berasal dari satu artikel 2024 dan belum terverifikasi ulang; sumber lain menyebut jam berbeda — 08.00–16.00 setiap hari, atau 08.30–15.00 — jadi jam dapat berubah; konfirmasi ke pihak museum sebelum berkunjung. Layanan Wajib Kunjung Museum DIY (dikutip Kesatriyan Jogja) mencatat varian keempat: buka Senin–Sabtu 08.00–16.00 — juga belum terverifikasi langsung ke pengelola.
-- **Angka kunjungan terbaru:** hingga pemeriksaan 13 Desember 2026 tidak ditemukan liputan kunjungan, kegiatan, atau angka pengunjung baru setelah ziarah 15 November 2026; angka terakhir yang terverifikasi tetap ±5.000 orang/bulan (Mei 2026).
+- **Angka kunjungan terbaru:** hingga pemeriksaan 20 Desember 2026 tidak ditemukan liputan kunjungan, kegiatan, atau angka pengunjung baru setelah ziarah 15 November 2026; angka terakhir yang terverifikasi tetap ±5.000 orang/bulan (Mei 2026).
 - **Narasi museum:** sebagai museum keluarga, koleksi dan narasinya menyajikan sisi pencapaian Soeharto; kontroversi pemerintahannya tidak menjadi bagian pameran. Halaman ini mencatat museum sebagai tempat penyimpanan memori, bukan sebagai sumber netral tentang [[hub/orde-baru|Orde Baru]] — lihat [[hub/warisan-orde-baru|Warisan Orde Baru]] untuk penilaian berimbang.
 
 ## Sumber
