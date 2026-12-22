@@ -2,8 +2,8 @@
 title: "Bakin (Badan Koordinasi Intelijen Negara)"
 description: "Lembaga intelijen strategis pusat era Orde Baru yang bertugas mengkoordinasikan pengumpulan informasi rahasia, operasi kontra-subversi, dan rekayasa politik domestik 1967–2001."
 date: 1967-05-22
-updated: 2026-12-15
-last_updated: "2026-12-15"
+updated: 2026-12-22
+last_updated: "2026-12-22"
 entity_type: organisasi
 entity_id: "bakin"
 aliases:
@@ -79,6 +79,18 @@ sumber:
   - url: https://ringkasnow.com/news/evt-1797024716900-81e2d6f7?lang=id
     judul: "Prabowo Minta Polisi Dalami Dugaan Kaitan Penangkapan Listyo Sigit dengan Penurunan Kasus Keracunan MBG — RingkasNow, 11 Desember 2026"
     tanggal: 2026-12-15
+  - url: https://periskop.id/hukum/20261216/bareskrim-tetapkan-tiga-tersangka-baru-kasus-makar-ini-peran-dedy-rio-dan-eko
+    judul: "Bareskrim Tetapkan Tiga Tersangka Baru Kasus Makar, Ini Peran Dedy, Rio, dan Eko (15 Des 2026) — Periskop.id"
+    tanggal: 2026-12-22
+  - url: https://www.cna.id/indonesia/dugaan-makar-prabowo-listyo-sigit-tersangka-baru-54346
+    judul: "Apa yang diketahui dari 3 tersangka baru kasus makar Prabowo? (16 Des 2026) — CNA Indonesia"
+    tanggal: 2026-12-22
+  - url: https://periskop.id/hukum/20261219/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-ke-10-kasus-makar
+    judul: "Bareskrim Tetapkan Kombes Ferli Hidayat Tersangka ke-10 Kasus Makar (18 Des 2026) — Periskop.id"
+    tanggal: 2026-12-22
+  - url: https://lapor.co.id/berita/bareskrim-bongkar-kasus-judol-terbesar-2026-perputaran-uang-capai-rp-489-9-m
+    judul: "Rilis Akhir Tahun Polri 2026: Kabareskrim paparkan perkara penyadapan ilegal dan dugaan makar, ekspos dengan kejaksaan (21 Des 2026) — Lapor.co.id"
+    tanggal: 2026-12-22
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -161,6 +173,14 @@ Pada Sidang Kabinet Paripurna di Istana Negara, 11 Desember 2026, Presiden Prabo
 
 [Inferensi: pernyataan Presiden pada 11 Desember 2026 memperluas dugaan terhadap para tersangka dari penyadapan dan permufakatan politik ke kemungkinan gangguan terhadap program strategis pemerintah, tetapi pada saat disampaikan dugaan itu belum disertai angka pembanding maupun bukti yang diumumkan — korelasi waktu antara penangkapan dan penurunan kasus, yang oleh Presiden sendiri dinyatakan belum ia ketahui hubungannya, belum dapat dibaca sebagai hubungan sebab-akibat.]
 
+Penyidikan itu bertambah lagi pada pertengahan Desember 2026. Pada 15 Desember 2026, Bareskrim Polri menetapkan tiga tersangka baru dugaan makar — Irjen Dedy Murti Haryadi, Kombes Rio Wahyu Anggoro, dan Kombes Eko Prasetyo — sehingga jumlah tersangka menjadi sembilan orang, setelah penyidik memeriksa 134 saksi dan lima ahli (konferensi pers Direktur Tindak Pidana Umum Bareskrim Brigjen Susatyo Purnomo Condro). Menurut penyidik, Dedy diduga ikut pemufakatan awal satuan tugas pimpinan Slamet Uliandi pada 3 Oktober 2024 dan rapat evaluasi 4 Juni 2026, menerima laporan hasil pengintaian dari Tedjo Kusumo, serta menyiapkan lima kendaraan roda empat untuk pengawasan lapangan; dari Dedy disita antara lain 37 pucuk senjata api, 296 butir amunisi, tujuh telepon genggam, delapan flashdisk, dan uang tunai Rp554.505.000. Rio dan Eko diduga berperan sebagai unsur *human intelligence* yang mencari informasi dari lingkaran orang dekat Presiden; Rio juga diduga menyiapkan kendaraan operasional bagi Ahrie Sonta dan Dedy serta menyerahkan uang Rp450 juta atas perintah Ahrie, dan dari Rio disita enam pucuk senjata api serta 83 butir amunisi. Ketiganya dijerat pasal dugaan makar yang sama dengan enam tersangka sebelumnya.
+
+Pada 18 Desember 2026, Bareskrim menetapkan tersangka kesepuluh, Kombes Ferli Hidayat, yang sebelumnya berstatus saksi, setelah gelar perkara pada siang hari yang sama. Menurut penyidik, Ferli — mantan sekretaris pribadi dan pejabat sementara Koordinator Staf Pribadi Pimpinan (Koorspripim) Kapolri pada masa Listyo Sigit — diduga menerima perintah dari Listyo untuk mencari informasi mengenai Presiden melalui lingkaran orang terdekatnya dan memerintahkan Rio Wahyu Anggoro menggali informasi itu; Ferli juga disebut tergabung dalam grup WhatsApp "Garda Melati" beranggotakan enam orang bersama Ahrie Sonta, Iman Imanuddin, Rio Wahyu Anggoro, Eko Prasetyo, dan seorang saksi berinisial DS. Hingga pengumuman itu, belum ada tanggapan Ferli atau kuasa hukumnya yang dilaporkan, dan Bareskrim belum mengumumkan apakah Ferli ditahan.
+
+Pada Rilis Akhir Tahun Polri 2026 di Gedung Rupatama, Mabes Polri, 21 Desember 2026, Kabareskrim Komjen Asep Safrudin memaparkan perkara dugaan penyadapan ilegal telah menetapkan empat tersangka setelah memeriksa 43 saksi dan menyita 91 barang bukti, sedangkan perkara dugaan makar telah menetapkan 10 tersangka. Asep menyatakan penyidik sedang melengkapi berkas perkara dugaan makar dan telah melakukan ekspos dengan kejaksaan untuk ditindaklanjuti secepatnya; pelimpahan berkas kepada kejaksaan maupun pernyataan berkas lengkap belum diumumkan dalam paparan itu. Perkara ini masih berjalan pada saat halaman ini diperbarui; penetapan tersangka dan konstruksi penyidik bukan putusan pengadilan, dan para tersangka tetap berhak atas asas praduga tak bersalah.
+
+[Inferensi: penambahan tersangka pada 15 dan 18 Desember 2026 serta ekspos berkas dengan kejaksaan pada 21 Desember 2026 menunjukkan penyidikan bergerak dari pengumuman barang bukti menuju pelengkapan berkas perkara, tetapi hingga 22 Desember 2026 konstruksi dugaan makar itu belum diuji di pengadilan; bagi BIN, pertanyaan deteksi dini yang dicatat di atas tetap belum terjawab oleh perkembangan penyidikan Bareskrim ini.]
+
 ## Sumber
 - **Keppres No. 70 Tahun 1967:** Pembentukan Badan Koordinasi Intelijen Negara (22 Mei 1967; mencabut Keppres No. 181 Tahun 1966 tentang KIN).
 - **Keppres No. 103 Tahun 2001:** Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja LPND (13 Sep 2001; mencantumkan BIN).
@@ -183,6 +203,9 @@ Pada Sidang Kabinet Paripurna di Istana Negara, 11 Desember 2026, Presiden Prabo
 - **Sidang etik Polri (24 November–2 Desember 2026):** PTDH terhadap Tedjo Kusumo (24 November 2026), Listyo Sigit Prabowo (30 November 2026), dan Slamet Uliandi (2 Desember 2026) (RCTI+/iNews.id, 11 Desember 2026).
 - **Presiden Prabowo di Sidang Kabinet Paripurna (11 Desember 2026):** permintaan agar kepolisian mendalami dugaan kaitan penangkapan Listyo Sigit dengan penurunan kasus keracunan MBG; Presiden menyatakan belum mengetahui ada-tidaknya hubungan langsung (RCTI+/iNews.id, 11 Desember 2026; RingkasNow, 11 Desember 2026).
 - **Kabareskrim Polri (7 Desember 2026):** dokumen anev 4 Juni 2026 — dua skema pergantian presiden (mangkat dan impeachment) — dan survei pilpres 14–24 Juli 2026 atas permintaan Listyo Sigit (InvestorTrust; Mata Hukum, 7 Desember 2026).
+- **Bareskrim Polri (15 Desember 2026):** penetapan tiga tersangka baru dugaan makar — Irjen Dedy Murti Haryadi, Kombes Rio Wahyu Anggoro, Kombes Eko Prasetyo; total sembilan tersangka setelah 134 saksi dan lima ahli diperiksa; peran dan barang bukti masing-masing (Periskop.id, 16 Desember 2026; CNA Indonesia, 16 Desember 2026) — https://periskop.id/hukum/20261216/bareskrim-tetapkan-tiga-tersangka-baru-kasus-makar-ini-peran-dedy-rio-dan-eko dan https://www.cna.id/indonesia/dugaan-makar-prabowo-listyo-sigit-tersangka-baru-54346 (diakses 22 Desember 2026).
+- **Bareskrim Polri (18 Desember 2026):** penetapan Kombes Ferli Hidayat sebagai tersangka kesepuluh dugaan makar setelah gelar perkara; dugaan peran memerintahkan penggalian informasi lingkaran Presiden dan grup WhatsApp "Garda Melati" (Periskop.id, 19 Desember 2026) — https://periskop.id/hukum/20261219/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-ke-10-kasus-makar (diakses 22 Desember 2026).
+- **Kabareskrim Polri pada Rilis Akhir Tahun Polri 2026 (21 Desember 2026):** perkara penyadapan ilegal empat tersangka, 43 saksi, 91 barang bukti; perkara dugaan makar 10 tersangka, berkas sedang dilengkapi dan telah diekspos dengan kejaksaan (Lapor.co.id, 21 Desember 2026) — https://lapor.co.id/berita/bareskrim-bongkar-kasus-judol-terbesar-2026-perputaran-uang-capai-rp-489-9-m (diakses 22 Desember 2026).
 
 ## Catatan presisi
 - **Perbedaan Bakin vs BAIS:** Bakin adalah badan intelijen negara strategis yang berfokus pada dinamika politik, ekonomi, dan sosial nasional/internasional, sedangkan Badan Intelijen Strategis (BAIS) ABRI berfokus pada doktrin militer operasional, persenjataan, dan operasi pertahanan teritorial ABRI.
@@ -192,4 +215,5 @@ Pada Sidang Kabinet Paripurna di Istana Negara, 11 Desember 2026, Presiden Prabo
 - **Varian ejaan nama:** "Yoga Soegomo" (daftar BIN) vs "Yoga Sugama" (biografi); "Sudibyo" (daftar BIN) vs "Soedibyo" (ejaan lama). Halaman ini memakai ejaan daftar BIN.
 - **Varian tanggal laporan polisi perkara penyadapan (2026):** Bernas News (4 November 2026) menulis laporan dibuat 30 Oktober 2026, sedangkan Kapolri dalam rapat kerja Komisi III DPR (12 November 2026) menyebut laporan polisi terbit 31 Oktober 2026. Halaman ini memakai 30 Oktober 2026 untuk tanggal dibuatnya laporan dan mencatat varian 31 Oktober 2026; keduanya bisa merujuk pada pembuatan vs penerbitan laporan yang sama.
 - **Varian tanggal survei pilpres (2026-12-08):** InvestorTrust dan Mata Hukum menulis survei pesanan Listyo Sigit itu dilaksanakan 14–24 Juli 2026; satu sumber lain (IndoWarta) menulis 14–20 Juli 2026 di satu bagian dan 14–24 Juli 2026 di bagian lain. Halaman ini memakai 14–24 Juli 2026.
+- **Varian angka baht dari Dedy Murti Haryadi (2026-12-22):** Periskop.id menulis uang tunai yang disita dari Dedy Murti Haryadi sebesar Rp554.505.000 ditambah 61.264 baht, US$1.500, dan S$300, sedangkan Channel9.id menulis 61.260 baht. Halaman ini hanya menulis angka rupiah yang sama di kedua sumber dan mencatat varian baht itu di sini.
 - **Kaitan Listyo Sigit dan keracunan MBG (2026-12-15):** dugaan ini baru berupa permintaan pendalaman dari Presiden pada 11 Desember 2026. Presiden sendiri menyatakan belum mengetahui ada-tidaknya hubungan langsung, tidak menyertakan angka pembanding atau periode dasar penilaian, dan hingga 11 Desember 2026 malam belum ada bukti atau hasil penyidikan yang diumumkan kepolisian. Halaman ini mencatat permintaan pendalaman itu sebagai fakta pernyataan, bukan sebagai temuan keterlibatan.
