@@ -2,8 +2,8 @@
 title: "Floating Mass (Massa Mengambang)"
 description: "Doktrin politik Orde Baru yang melarang pembentukan ranting partai politik di tingkat pedesaan dan kelurahan guna memutus partisipasi politik aktif rakyat akar rumput demi stabilitas pembangunan."
 date: 1971-07-03
-updated: 2026-12-14
-last_updated: "2026-12-14"
+updated: 2026-12-21
+last_updated: "2026-12-21"
 entity_type: konsep
 entity_id: "floating-mass"
 aliases:
@@ -62,6 +62,18 @@ sumber:
   - url: https://jdih.dpr.go.id/berita/detail/id/71380/t/javascript
     judul: "Panja RUU Pemilu Komisi II DPR serap masukan akademisi Jawa Timur di Surabaya, 3 Des 2026 — JDIH Setjen DPR RI"
     tanggal: 2026-12-14
+  - url: https://periskop.id/nasional/20261214/kpu-sebut-wacana-pilkada-lewat-dprd-belum-masuk-pembahasan-ruu-pemilu
+    judul: "KPU Sebut Wacana Pilkada Lewat DPRD Belum Masuk Pembahasan RUU Pemilu — August Mellaz, Bandung, 14 Des 2026 — Periskop.id"
+    tanggal: 2026-12-21
+  - url: https://www.ntvnews.id/news/01131407/komisi-ii-dpr-bahas-usulan-syarat-sarjana-bagi-capres-hingga-caleg
+    judul: "Komisi II DPR Bahas Usulan Syarat Sarjana bagi Capres hingga Caleg — revisi UU Pilkada belum prioritas Prolegnas, Rifqinizamy 17 Des 2026 — NTVNews.id (ANTARA)"
+    tanggal: 2026-12-21
+  - url: https://pdiperjuangan-jatim.com/deni-wicaksono-tegaskan-pdip-tolak-pilkada-lewat-dprd-hak-memilih-harus-tetap-di-tangan-rakyat/
+    judul: "Deni Wicaksono Tegaskan PDIP Tolak Pilkada Lewat DPRD — mengutip jajak pendapat Litbang Kompas 77,3% pilkada langsung vs 5,6% DPRD, 7 Des 2026 — PDI Perjuangan Jawa Timur"
+    tanggal: 2026-12-21
+  - url: https://perpustakaan.dpr.go.id/epaper/index/popup/id/20388
+    judul: "Jajak pendapat Litbang Kompas 8–11 Des 2025 — 510 responden, 76 kota, 38 provinsi, margin of error 4,24%; 77,3% langsung, 5,6% DPRD, 15,2% sama saja — Perpustakaan DPR RI (Kompas, Jan 2026)"
+    tanggal: 2026-12-21
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -126,6 +138,8 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 
 - **RDPU pakar dan wacana pilkada lewat DPRD (7 Desember 2026).** Dalam Rapat Dengar Pendapat Umum Panja RUU Pemilu Komisi II DPR di Jakarta, 7 Desember 2026, Franz Magnis-Suseno (STF Driyarkara) menolak wacana pengalihan pemilihan kepala daerah melalui DPRD dan meminta pilkada langsung dipertahankan: "Saya menganggap penting pemilihan kepala daerah langsung dipertahankan. Jadi jangan diserahkan kepada DPRD. Saya kira rakyat senang dan penting bisa sendiri memilih orang yang menjadi pemimpin." Ia mengaitkan penolakan itu dengan prinsip satu orang satu suara (*one person, one vote*) di semua jenjang pemilihan dan menyoroti kenetralan negara sebagai defisit pemilu yang belum cukup terjamin. Sikap itu berhadapan dengan usulan yang mengemuka sejak akhir November 2026 — Ketua Umum Partai Golkar Bahlil Lahadalia mengusulkan pilkada melalui DPRD pada HUT ke-62 Golkar, 29 November 2026, dengan alasan biaya politik calon bupati Rp40–50 miliar; PBNU dalam RDPU 1 Desember 2026 mengusulkan gubernur dipilih DPRD provinsi serta bupati dan wali kota dipilih DPRD kabupaten/kota; dan peneliti BRIN Lili Romli pada 2 Desember 2026 mengajukan opsi asimetris (gubernur melalui DPRD, bupati/wali kota tetap langsung). Pada RDPU yang sama, 7 Desember 2026, pakar hukum UII Mudzakkir mengusulkan sanksi pembekuan hingga pembubaran partai politik yang terbukti melakukan politik uang secara terstruktur dan sistematis. Sehari-hari sebelumnya, kunjungan spesifik Panja ke Surabaya, Jawa Timur (3 Desember 2026, dipimpin Ahmad Heryawan, bersamaan dengan kunjungan ke Semarang) menyerap masukan akademisi UNESA dan UMM serta pandangan tertulis Universitas Brawijaya, dengan isu yang disebut antara lain politik uang, mahalnya biaya politik, ketimpangan kompetisi, demokrasi internal partai politik, dan keterwakilan perempuan, generasi muda, serta kelompok rentan. [Inferensi: perdebatan pilkada lewat DPRD adalah cermin terbalik sebagian dari doktrin massa mengambang — dulu partisipasi rakyat di desa dibatasi demi stabilitas pembangunan; kini pengurangan partisipasi langsung diusulkan atas nama efisiensi biaya politik, dan penolaknya membela hak memilih langsung sebagai inti demokrasi pasca-1998. Sampai rancangan undang-undang disahkan, wacana itu tetap usulan, bukan aturan.]
 
+- **Status wacana pilkada DPRD dan preferensi publik (14–17 Desember 2026).** Komisioner KPU August Mellaz di Bandung pada 14 Desember 2026 menegaskan wacana pilkada melalui DPRD belum masuk skema pembahasan revisi UU Pemilu — "untuk revisi undang-undang pemilu ini belum menyentuh pilkada, itu masih wacana-wacana" — dan Ketua Komisi II DPR Rifqinizamy Karsayuda pada 17 Desember 2026 menyatakan revisi Undang-Undang Nomor 10 Tahun 2016 tentang Pemilihan Gubernur, Bupati, dan Wali Kota belum menjadi prioritas Program Legislasi Nasional; revisi yang disiapkan Komisi II hanya mencakup pilpres dan pileg. Di sisi publik, angka yang berulang dikutip dalam perdebatan Desember 2026 bukanlah survei baru: jajak pendapat Litbang Kompas yang dilaksanakan 8–11 Desember 2025 melalui telepon terhadap 510 responden dari 76 kota di 38 provinsi (margin of error 4,24 persen, dipublikasikan Januari 2026) mencatat 77,3 persen responden menghendaki kepala daerah tetap dipilih langsung, hanya 5,6 persen memilih melalui DPRD, dan 15,2 persen menilai kedua mekanisme sama saja. [Inferensi: hingga 21 Desember 2026 wacana mengurangi pemilihan langsung itu belum masuk jalur legislasi mana pun dan berhadapan dengan preferensi publik terukur yang menolaknya — berbeda dengan doktrin massa mengambang yang dulu dilembagakan lewat undang-undang tanpa pernah diuji ke pemilih desa yang dibatasi.]
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Mengesahkan doktrin sebagai bagian integral dari pemeliharaan Stabilitas Nasional.
 - **Mayjen Ali Moertopo** — Perancang strategis konsep *floating mass* dan fusi kepartaian melalui Operasi Khusus (Opsus).
@@ -152,6 +166,11 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 
 - **Kosadata (7 Desember 2026):** "Tolak Pilkada Lewat DPRD, Romo Magnis Tegaskan Pilkada Langsung Harus Dipertahankan" — RDPU Panja RUU Pemilu Komisi II DPR, 7 Desember 2026; usulan PBNU 1 Desember 2026 dan opsi asimetris BRIN 2 Desember 2026 — https://kosadata.com/tolak-pilkada-lewat-dprd-romo-magnis-tegaskan-pilkada-langsung-harus-dipertahankan (diakses 14 Desember 2026).
 - **JDIH Setjen DPR RI (3 Desember 2026):** kunjungan spesifik Panja RUU Pemilu ke Surabaya — masukan akademisi UNESA, UMM, dan Universitas Brawijaya (tertulis); isu politik uang, biaya politik, demokrasi internal partai, keterwakilan — https://jdih.dpr.go.id/berita/detail/id/71380/t/javascript (diakses 14 Desember 2026).
+- **Periskop.id (14 Desember 2026):** "KPU Sebut Wacana Pilkada Lewat DPRD Belum Masuk Pembahasan RUU Pemilu" — August Mellaz di Bandung — https://periskop.id/nasional/20261214/kpu-sebut-wacana-pilkada-lewat-dprd-belum-masuk-pembahasan-ruu-pemilu (diakses 21 Desember 2026).
+- **NTVNews.id/ANTARA (17 Desember 2026):** "Komisi II DPR Bahas Usulan Syarat Sarjana bagi Capres hingga Caleg" — Rifqinizamy: revisi UU 10/2016 (Pilkada) belum prioritas Prolegnas — https://www.ntvnews.id/news/01131407/komisi-ii-dpr-bahas-usulan-syarat-sarjana-bagi-capres-hingga-caleg (diakses 21 Desember 2026).
+- **PDI Perjuangan Jawa Timur (7 Desember 2026):** "Deni Wicaksono Tegaskan PDIP Tolak Pilkada Lewat DPRD" — mengutip jajak pendapat Litbang Kompas 77,3% langsung vs 5,6% DPRD — https://pdiperjuangan-jatim.com/deni-wicaksono-tegaskan-pdip-tolak-pilkada-lewat-dprd-hak-memilih-harus-tetap-di-tangan-rakyat/ (diakses 21 Desember 2026).
+- **Perpustakaan DPR RI (Kompas, Januari 2026):** jajak pendapat Litbang Kompas 8–11 Desember 2025 — 510 responden, 76 kota, 38 provinsi, margin of error 4,24%; 77,3% langsung, 5,6% DPRD, 15,2% sama saja — https://perpustakaan.dpr.go.id/epaper/index/popup/id/20388 (diakses 21 Desember 2026).
 
 ## Catatan presisi
 - **Pencabutan Pasca-Reformasi:** Konsep *floating mass* secara resmi berakhir pasca-tumbangnya Orde Baru dengan disahkannya UU No. 2 Tahun 1999 tentang Partai Politik yang kembali membolehkan partai mendirikan struktur kepengurusan hingga ke tingkat desa dan rukun warga.
+- **Tanggal survei pilkada:** angka Litbang Kompas 77,3% vs 5,6% yang dikutip berulang pada Desember 2026 berasal dari jajak pendapat 8–11 Desember 2025 (dipublikasikan Januari 2026), bukan survei Desember 2026 — halaman ini mencatatnya dengan tanggal aslinya.
