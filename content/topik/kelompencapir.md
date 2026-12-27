@@ -2,8 +2,8 @@
 title: "Kelompencapir"
 description: "Kelompok Pendengar, Pembaca, dan Pemirsa (Kelompencapir): program penyuluhan pertanian Departemen Penerangan yang mempertemukan petani dan nelayan dengan penyuluh, menteri, bahkan Presiden — lewat radio, televisi, dan lomba cerdas cermat."
 date: 1984-06-18
-updated: 2026-12-18
-last_updated: "2026-12-18"
+updated: 2026-12-27
+last_updated: "2026-12-27"
 entity_type: topik
 entity_id: "kelompencapir"
 aliases:
@@ -63,6 +63,21 @@ sumber:
   - url: https://pengelolahasil.brmp.pertanian.go.id/berita/100-persen-satker-informatif-kementan-gelar-anugerah-keterbukaan-informasi-publik-2026
     judul: "100 Persen Satker Informatif, Kementan Gelar Anugerah Keterbukaan Informasi Publik 2026 — BRMP Pengelola Hasil (30 Nov 2026: Kelompencapir Digital menjangkau 9,3 juta anggota, lebih dari 259 juta informasi) [TERVERIFIKASI 2026-12-18]"
     tanggal: 2026-11-30
+  - url: https://faperta.unpad.ac.id/dosen-fakultas-pertanian-universitas-padjadjaran-jadi-juri-babak-final-jawara-tani-jabar-2026-di-tvri/
+    judul: "Dosen Fakultas Pertanian Universitas Padjadjaran Jadi Juri Babak Final Jawara Tani Jabar 2026 di TVRI — Faperta Unpad (10 Des 2026: Jawara Tani mengadaptasi Kelompencapir, final Jabar 9–10 Des 2026) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-10
+  - url: https://pertanian.slemankab.go.id/dua-prestasi-gemilang-diraih-sleman-dalam-gebyar-inovasi-lumbung-mataraman-2026/
+    judul: "Dua Prestasi Gemilang Diraih Sleman dalam Gebyar Inovasi Lumbung Mataraman 2026 — Dinas Pertanian, Pangan dan Perikanan Kabupaten Sleman (Juara 1 Lomba Kelompencapir se-DIY, 500 poin, 3 Okt 2026) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-27
+  - url: https://faceindonesia.co.id/komdigi-perkuat-kim-4-358-komunitas-jadi-garda-terdepan-edukasi-kesehatan/
+    judul: "Komdigi Perkuat KIM: 4.358 Komunitas Jadi Garda Terdepan Edukasi Kesehatan — Face Indonesia (6 Des 2026: 4.358 KIM terdaftar per 27 Nov 2026, 382 KIM menerbitkan 2.383 berita Jan–Okt 2026) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-06
+  - url: https://nusway.id/indonesia-kekurangan-35-ribu-penyuluh-pertanian-pemerintah-siapkan-pemenuhan-bertahap
+    judul: "Indonesia Kekurangan 35 Ribu Penyuluh Pertanian — Nusway/Antara (20 Des 2026: ±37.000 penyuluh untuk >75.000 desa) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-20
+  - url: https://doi.org/10.25008/rxekfk72
+    judul: "Madonna, Reza & Mujab, Conceptualizing Extension Journalism in Multiplatform Media — Jurnal Komunikasi ISKI 11(1), 2026 (Kelompencapir sebagai preseden jurnalisme penyuluhan) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-27
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -107,6 +122,8 @@ Sebaliknya, nasib program ini juga menunjukkan batasnya: Kelompencapir sepenuhny
 | Lomba Kelompencapir | 21 Okt 2026: Lomba Kelompencapir antar-kapanewon dalam peringatan Hari Pangan Sedunia tingkat Kabupaten Sleman (±500 peserta) |
 | Lomba Kelompencapir nasional | 20–25 Jun 2026, Gorontalo: Lomba Kelompencapir sebagai salah satu agenda PENAS KTNA XVII; Kelompencapir Kutai Timur mewakili Kalimantan Timur |
 | Perluasan 2026 | 30 Nov 2026: Sekretaris Jenderal Kementan menyebut Kelompencapir Digital jaringan WhatsApp terstruktur pusat–desa–kelompok tani yang menjangkau 9,3 juta anggota dan telah menderaskan lebih dari 259 juta informasi |
+| Adaptasi TVRI 2026 | Jawara Tani (TVRI) mengadaptasi Kelompencapir sebagai kompetisi antargabungan kelompok tani; final Jawa Barat 9–10 Des 2026, Juara I Gapoktan Gapura Rahayu, Desa Baginda, Kabupaten Sumedang |
+| KIM nasional 2026 | 4.358 KIM terdaftar per 27 Nov 2026; 382 di antaranya menerbitkan 2.383 berita isu prioritas Jan–Okt 2026 |
 | Program terkait | Koran Masuk Desa (KMD) — koran masuk desa untuk mengatasi buta huruf, gagasan Harmoko di era yang sama |
 
 ## Penilaian
@@ -129,6 +146,14 @@ Di tingkat nasional, format lomba yang sama muncul dalam Pekan Nasional (PENAS) 
 
 Pada akhir 2026, Kelompencapir Digital mulai disebut sebagai bagian dari ekosistem informasi Kementerian Pertanian, bukan sekadar proyek penyuluhan: dalam Rapat Koordinasi Kehumasan dan Anugerah Keterbukaan Informasi Publik lingkup Kementan di Jakarta pada Senin, 30 November 2026, Sekretaris Jenderal Kementan Suwandi memaparkan penguatan ekosistem keterbukaan informasi — "mulai dari perluasan komunikasi dua arah melalui Kelompencapir Digital, percepatan layanan informasi, hingga tindak lanjut aduan masyarakat melalui kanal Lapor Pak Amran". Dalam paparan yang sama, Suwandi merinci Kelompencapir Digital sebagai jaringan komunikasi dua arah melalui grup WhatsApp terstruktur dari pusat hingga tingkat desa dan kelompok tani, yang menjangkau 9,3 juta anggota dan telah menderaskan lebih dari 259 juta informasi. Sebulan sebelumnya, dalam Presentasi dan Wawancara Evaluasi Pengelolaan Layanan Informasi Publik lingkup Kementan pada 28 Oktober 2026, BPPSDMP memaparkan Kelompencapir Digital sebagai salah satu inovasi digitalnya — sarana penyebaran informasi kepada penyuluh sekaligus pelaporan kondisi lapangan, berdampingan dengan E-Pusluh dan Sistem Informasi Manajemen Penyuluhan Pertanian (Simluhtan). [Inferensi: angka 9,3 juta anggota menunjukkan jaringan ini sudah melampaui ±35–38 ribu penyuluh yang menjadi sasaran awalnya — petani dan kelompok tani tampaknya ikut berada di dalam grup-grupnya; tetapi definisi "anggota" dan cara menghitung "259 juta informasi" tidak dirinci dalam paparan Kementan, sehingga kedua angka itu dicatat sebagai klaim resmi kementerian, bukan hasil verifikasi independen.] Di tingkat daerah, program ini juga masuk ke kegiatan pendampingan penyuluh: dosen Agribisnis Politeknik Pertanian Negeri Payakumbuh (PPNP) melatih delapan penyuluh Balai Penyuluhan Pertanian Kecamatan Situjuah Limo Nagari, Kabupaten Lima Puluh Kota, dalam pengembangan media penyuluhan berbasis digital pada 24 Juni 2026 — kegiatan yang dinyatakan sebagai dukungan terhadap implementasi Kelompencapir Digital.
 
+Bentuk ketiga kemunculan nama itu pada 2026 adalah **adaptasi televisi**: Fakultas Pertanian Universitas Padjadjaran menyatakan Jawara Tani, program TVRI, "mengadaptasi acara ikonik KELOMPENCAPIR" sebagai kompetisi antargabungan kelompok tani (Gapoktan) dengan semangat "Adu Cerdas Petani Indonesia" — babak Panen Pengetahuan, Rebutan Jawara, dan Tantangan Petani. Final Jawara Tani Jawa Barat digelar 9–10 Desember 2026 di Studio TVRI dengan juri tiga dosen Faperta Unpad; Juara I-nya Gapoktan Gapura Rahayu, Desa Baginda, Kabupaten Sumedang — gapoktan berusia ±15 tahun yang membawahi 8 kelompok tani — yang mewakili Jawa Barat ke tingkat nasional. [Inferensi: format cerdas cermat Kelompencapir terbukti masih hidup dalam tiga wujud sekaligus pada 2026 — lomba daerah, agenda nasional petani, dan adaptasi TVRI — sementara fungsi penyuluhannya berpindah ke jaringan digital; nama dan formatnya bertahan lebih lama daripada lembaganya.]
+
+Lomba daerahnya juga berjenjang: dalam Gebyar Inovasi Lumbung Mataraman 2026 di Jogja Agro Park, Kulon Progo, tim Kabupaten Sleman meraih Juara 1 Lomba Kelompencapir se-Daerah Istimewa Yogyakarta dengan nilai 500 poin pada 3 Oktober 2026 — dua pekan sebelum lomba antar-kapanewon di Sleman sendiri.
+
+Kelanjutan lembaganya, KIM, kini terdata nasional: dalam Bimtek KIM di Malang pada 1 Desember 2026, Ditjen Komunikasi Publik dan Media Komdigi memaparkan 4.358 KIM terdaftar di seluruh Indonesia per 27 November 2026, dengan Jawa Timur terbanyak (1.216 KIM); sepanjang Januari–Oktober 2026, 382 KIM menerbitkan 2.383 berita tentang sembilan isu prioritas pemerintah, di antaranya 919 berita kesehatan dan 815 berita Cek Kesehatan Gratis. [Inferensi: hanya sekitar 8,8% KIM terdaftar yang tercatat menerbitkan berita isu prioritas — pola "terdaftar belum tentu aktif" yang sama dengan yang terlihat pada Kelompencapir Digital, sehingga angka keanggotaan jaringan penyuluhan perlu dibaca sebagai jangkauan terdaftar, bukan partisipasi aktif.]
+
+Batas data jaringan digital itu ditegaskan angka penyuluhnya sendiri: Wakil Menteri Pertanian Alim Setiawan Slamet pada 20 Desember 2026 menyatakan penyuluh pertanian lapangan baru ±37.000 orang untuk lebih dari 75.000 desa — kekurangan lebih dari 35.000 orang dari target satu desa satu penyuluh, yang dipenuhi bertahap sesuai kemampuan keuangan negara. Angka ±37.000 itu konsisten dengan sasaran awal Kelompencapir Digital (±35–38 ribu penyuluh) dan menegaskan 9,3 juta anggota grup WhatsApp-nya tidak mungkin hanya berisi penyuluh. Pada saat yang sama kursi Menteri Pertanian yang ditinggalkan Andi Amran Sulaiman — dilantik sebagai Wakil Presiden pada 11 Desember 2026 — masih kosong hingga sekurang-kurangnya 23–26 Desember 2026, tanpa pengumuman resmi pengisinya; tidak ditemukan sumber yang mengaitkan kekosongan itu secara langsung dengan Kelompencapir Digital. Literatur komunikasi 2026 pun masih merujuk program ini: Madonna, Reza, dan Mujab (*Jurnal Komunikasi ISKI* 11(1), 2026) menempatkan Kelompencapir dalam garis sejarah jurnalisme penyuluhan sesudah Koran Masuk Desa, sebagai perluasan penyuluhan ke radio dan televisi.
+
 ## Batas data
 
 - Artikel soehartois.com tentang Kelompencapir tidak memberi tanggal; tanggal 1978 dan 18 Juni 1984 di halaman ini berasal dari buku Sejarah Indonesia SMA Kelas XII dan catatan kontemporer.
@@ -139,6 +164,9 @@ Pada akhir 2026, Kelompencapir Digital mulai disebut sebagai bagian dari ekosist
 - **Kelompencapir Digital bukan kelanjutan lembaga yang sama:** menurut Kementan, yang tergabung adalah penyuluh pertanian (±35–38 ribu orang), bukan kelompok petani/nelayan/peternak seperti Kelompencapir 1978–1984. Halaman ini mencatatnya sebagai kelanjutan nama dan fungsi penyuluhan, bukan kelanjutan lembaganya.
 - **Rencana RRI–Pemkab Rembang (2026) yang mengadopsi konsep Kelompencapir** tidak dimasukkan: tanggal beritanya (31 Januari) belum terverifikasi tahunnya dari sumber yang tersedia — pencarian ulang 4 Desember 2026 tidak menemukan sumber yang memverifikasi tahun beritanya.
 - **Angka jangkauan Kelompencapir Digital:** 9,3 juta anggota dan lebih dari 259 juta informasi adalah angka yang dipaparkan Sekretaris Jenderal Kementan pada 30 November 2026; definisi anggota (penyuluh saja atau termasuk petani/kelompok tani) dan metode penghitungannya tidak dirinci dalam sumber primer yang tersedia hingga 18 Desember 2026.
+- **Selisih hitungan KIM:** angka 4.358 KIM terdaftar per 27 November 2026 berasal dari pemberitaan bimtek Komdigi 1 Desember 2026; laporan peserta bimtek yang sama menulis 4.350 — selisih 8 pada hitungan registrasi, angka lain (382 KIM, 2.383 berita) sama. Halaman memakai 4.358 dengan atribusi sumbernya dan mencatat variannya di sini.
+- **Juara nasional Jawara Tani** belum terverifikasi dari sumber teks yang tersedia hingga 27 Desember 2026 — yang tercatat hanya Juara I Jawa Barat dan jadwal tayang TVRI; jangan menuliskan juara nasional sebelum ada sumbernya.
+- **Ditolak/ditunda (2026-12-27):** "Laporan Kelompencapir Digital" di Prezi (242 informasi selama November 2026) cakupan wilayah/unitnya tidak jelas dan bukan sumber resmi Kementan; klaim Juara 1 Lomba Kelompencapir tim Bantul pada Tani Lestari Festival 2026 hanya muncul sebagai judul laman foto tanpa tanggal dan rincian; klaim penunjukan "Hajono Tabudi" sebagai Menteri Pertanian adalah hoaks (klarifikasi Komdigi 22 Desember 2026). Perkembangan Kelompencapir Digital dan KIM baru sesudah 18 Desember 2026 tidak ditemukan.
 - **Perluasan akronim pada versi digital:** sejumlah unit Kementan menulis Kelompencapir Digital sebagai "Kelompok Penerima dan Pencari Informasi" (mis. PPNP, Juli 2026), berbeda dengan "Kelompok Pendengar, Pembaca, dan Pemirsa" pada program 1978–1984. Halaman ini memakai perluasan yang terakhir untuk program aslinya dan mencatat varian digitalnya apa adanya, tanpa memutuskan mana yang resmi.
 
 ## Sumber
@@ -161,6 +189,12 @@ Pada akhir 2026, Kelompencapir Digital mulai disebut sebagai bagian dari ekosist
 - "Diikuti Kutim, PENAS KTNA XVII Arena Inovasi Menuju Kedaulatan Pangan", Pro Kutim, Pemkab Kutai Timur (19 Jun 2026) — Lomba Kelompencapir di PENAS KTNA XVII, Gorontalo, 20–25 Jun 2026; Kelompencapir Kutai Timur mewakili Kalimantan Timur: https://prokutaitimur.com/perkebunan/diikuti-kutim-penas-ktna-xvii-arena-inovasi-menuju-kedaulatan-pangan
 - "BPPSDMP Perkuat Keterbukaan Informasi Publik", BPPSDMP Kementerian Pertanian (28 Okt 2026) — Kelompencapir Digital sebagai inovasi penyebaran informasi ke penyuluh dan pelaporan lapangan, bersama E-Pusluh dan Simluhtan: https://bppsdmp.pertanian.go.id/post/berita/bppsdmp-perkuat-keterbukaan-informasi-publik (diakses 18 Desember 2026)
 - "100 Persen Satker Informatif, Kementan Gelar Anugerah Keterbukaan Informasi Publik 2026", BRMP Pengelola Hasil (30 Nov 2026) — Sekjen Suwandi: Kelompencapir Digital jaringan WhatsApp terstruktur pusat–desa–kelompok tani, 9,3 juta anggota, lebih dari 259 juta informasi: https://pengelolahasil.brmp.pertanian.go.id/berita/100-persen-satker-informatif-kementan-gelar-anugerah-keterbukaan-informasi-publik-2026 (diakses 18 Desember 2026)
+- "Dosen Fakultas Pertanian Universitas Padjadjaran Jadi Juri Babak Final Jawara Tani Jabar 2026 di TVRI", Faperta Unpad, 10 Des 2026 — Jawara Tani mengadaptasi Kelompencapir, final Jabar 9–10 Des 2026: https://faperta.unpad.ac.id/dosen-fakultas-pertanian-universitas-padjadjaran-jadi-juri-babak-final-jawara-tani-jabar-2026-di-tvri/ (diakses 27 Desember 2026)
+- "Gapoktan Gapura Rahayu Sumedang Juara Jawara Tani Jabar 2026", TM News, 12 Des 2026 — Juara I Jawa Barat, mewakili ke tingkat nasional: https://tmnews.co.id/2026/12/12/gapoktan-gapura-rahayu-sumedang-juara-jawara-tani-jabar-2026-kini-melaju-ke-tingkat-nasional/ (diakses 27 Desember 2026)
+- "Dua Prestasi Gemilang Diraih Sleman dalam Gebyar Inovasi Lumbung Mataraman 2026", Dinas Pertanian, Pangan dan Perikanan Kabupaten Sleman — Juara 1 Lomba Kelompencapir se-DIY, 500 poin, 3 Okt 2026: https://pertanian.slemankab.go.id/dua-prestasi-gemilang-diraih-sleman-dalam-gebyar-inovasi-lumbung-mataraman-2026/ (diakses 27 Desember 2026)
+- "Komdigi Perkuat KIM: 4.358 Komunitas Jadi Garda Terdepan Edukasi Kesehatan", Face Indonesia, 6 Des 2026 — bimtek KIM 1 Des 2026, 4.358 KIM terdaftar per 27 Nov 2026, 382 KIM menerbitkan 2.383 berita Jan–Okt 2026: https://faceindonesia.co.id/komdigi-perkuat-kim-4-358-komunitas-jadi-garda-terdepan-edukasi-kesehatan/ (diakses 27 Desember 2026); varian 4.350 pada laporan peserta: https://swarajelo.kim.id/berita/read/komdigi-ri-dorong-kim-gencar-edukas90270-350920100601
+- "Indonesia Kekurangan 35 Ribu Penyuluh Pertanian, Pemerintah Siapkan Pemenuhan Bertahap", Nusway (Antara), 20 Des 2026 — ±37.000 penyuluh untuk >75.000 desa: https://nusway.id/indonesia-kekurangan-35-ribu-penyuluh-pertanian-pemerintah-siapkan-pemenuhan-bertahap (diakses 27 Desember 2026)
+- Metha Madonna, Fikri Reza, Saeful Mujab, "Conceptualizing Extension Journalism in Multiplatform Media for the Acceleration of Community Food Security Literacy", *Jurnal Komunikasi ISKI* 11(1), 2026, hlm. 213–222 — Kelompencapir sebagai preseden jurnalisme penyuluhan: https://doi.org/10.25008/rxekfk72 (diakses 27 Desember 2026)
 - Arsip Pidato dan Dokumen Pembangunan, soehartolibrary.id: https://soehartolibrary.id/
 
 Lihat juga: [[hub/kehidupan-rakyat|Kehidupan Rakyat dan Pembangunan Sosial]] · [[hub/repelita|Repelita]] · [[hub/warisan-orde-baru|Warisan Orde Baru]]
