@@ -2,8 +2,8 @@
 title: "Kasus Kedung Ombo (1985–1994)"
 description: "Pembangunan Waduk Kedung Ombo (1985–1994): irigasi 60.000 hektare dan PLTA 22,5 MW untuk swasembada pangan — dengan biaya penggusuran 5.399 keluarga dan sengketa ganti rugi yang berujung ke Mahkamah Agung."
 date: 1985-05-01
-updated: 2026-12-19
-last_updated: "2026-12-19"
+updated: 2026-12-27
+last_updated: "2026-12-27"
 entity_type: peristiwa
 entity_id: "kasus-kedung-ombo"
 aliases:
@@ -74,6 +74,12 @@ sumber:
   - url: https://idrawater.org/news/acwa-and-pln-sign-25-year-power-purchase-agreement-for-the-100-mwac-kedungombo-floating-solar-plant-in-central-java-indonesia/
     judul: "ACWA and PLN Sign 25-Year Power Purchase Agreement for the 100 MWac Kedungombo Floating Solar Plant — rilis ACWA (Bali/Riyadh, 16 Desember 2026, diterbitkan ulang IDRA)"
     tanggal: 2026-12-19
+  - url: https://asiatoday.id/read/acwa-signs-25-year-ppa-for-100-mwac-kedungombo-floating-solar
+    judul: "ACWA Signs 25-Year PPA for 100 MWac Kedungombo Floating Solar — Asia Today (20 Desember 2026; pengulangan rilis ACWA, izin masih akan diajukan, financial close target kuartal IV 2027) [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-20
+  - url: https://www.kuaronews.com/impunitas-ham-putusan-ptun-jakarta-amnesty/
+    judul: "KuaroNews (diperbarui 23 Desember 2026) — mengulang putusan 151/G 17 November 2026, tanpa kabar pendaftaran banding [TERVERIFIKASI 2026-12-27]"
+    tanggal: 2026-12-23
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -222,6 +228,8 @@ Rilis air September 2026 itu sekaligus membuka Musim Tanam I 2026/2027: menurut 
 - **PTTUN Jakarta (24 November 2026):** *Salinan Putusan Nomor 228/B/2026/PT.TUN.JKT* (berkas PDF salinan putusan) — banding atas PTUN Jakarta No. 50/G/2026/PTUN.JKT; gugatan Bejo dinyatakan Tidak Diterima dan putusan tingkat pertama dikuatkan.
 - **BBWS Pemali Juana (17 September 2026):** "Rilis Air Waduk Kedungombo Dukung MT I 2026/2027 — Layani 64.000 Ha Irigasi Perkuat Ketahanan Pangan" — rilis 50 m³/detik mulai 15 September 2026 untuk 64.000 ha di Grobogan, Demak, Kudus, Pati, dan Jepara; elevasi waduk ±85,24 m; musyawarah P3A dan prakiraan BMKG: https://sda.pu.go.id/balai/bbwspemalijuana/
 - **ACWA (16 Desember 2026):** [ACWA and PLN Sign 25-Year Power Purchase Agreement for the 100 MWac Kedungombo Floating Solar Plant](https://idrawater.org/news/acwa-and-pln-sign-25-year-power-purchase-agreement-for-the-100-mwac-kedungombo-floating-solar-plant-in-central-java-indonesia/) — rilis resmi pengembang (diterbitkan ulang IDRA): investasi ±US$116 juta, saham 51/44/5, tender Hijaunesia 2023, *Letter of Intent* PLN 7 Agustus 2026, target *financial close* kuartal IV 2027, izin kehutanan/badan air/lahan aset negara akan diajukan (diakses 19 Desember 2026).
+- **Asia Today (20 Desember 2026):** "ACWA Signs 25-Year PPA for 100 MWac Kedungombo Floating Solar" — https://asiatoday.id/read/acwa-signs-25-year-ppa-for-100-mwac-kedungombo-floating-solar — pengulangan rilis ACWA 16 Desember 2026: izin kehutanan, badan air, dan lahan aset negara masih akan diajukan; target *financial close* kuartal IV 2027 (diakses 27 Desember 2026).
+- **KuaroNews (diperbarui 23 Desember 2026):** https://www.kuaronews.com/impunitas-ham-putusan-ptun-jakarta-amnesty/ — mengulang putusan 151/G/2026/PTUN.JKT 17 November 2026 dan desakan pencabutan Keppres 116/TK/Tahun 2025, tanpa kabar pendaftaran banding (diakses 27 Desember 2026).
 - **Wiki Ira Amalia:** "Soeharto Pahlawan Nasional" — status kasasi 228/B dan banding 151/G diperiksa ulang 4 Desember 2026, masih "belum diketahui": https://wiki.iraamalia.id/peristiwa/soeharto-pahlawan-nasional
 
 ## Catatan presisi
@@ -234,3 +242,4 @@ Rilis air September 2026 itu sekaligus membuka Musim Tanam I 2026/2027: menurut 
 - **Target operasi PLTS Terapung Kedungombo:** target lama akhir 2026/awal 2027 (Dinas ESDM Jawa Tengah, Juli 2025) kini digantikan target akhir 2028 setelah PPA PLN–ACWA 4 Desember 2026; konstruksi diharapkan mulai 2027 menurut PLN Indonesia Power, sedangkan rilis ACWA 16 Desember 2026 menargetkan *financial close* kuartal IV 2027 dan konstruksi sesudahnya — dua jadwal ber-atribusi berbeda, bukan jadwal kontrak yang diumumkan; rilis ACWA juga tidak menyebut tanggal operasi komersial, tarif PPA, maupun angka ±206 GWh/tahun.
 - **Ditolak/ditunda (2026-12-12):** angka luas kekeringan Pati 2.655 ha vs 1.700 ha (Portal Harian 24 September 2026 memuat keduanya — tetap bertentangan, tidak dipakai); pengajuan kasasi atas putusan 228/B/2026/PT.TUN.JKT (belum ada kabar hingga 12 Desember 2026).
 - **Ditolak/ditunda (2026-12-19):** tanggal penandatanganan PPA ditulis 16 Desember 2026 oleh sebagian media sekunder — itu tanggal rilis ACWA; penandatanganan tetap 4 Desember 2026 di New Asia Forum, Bali. Nama penandatangan pihak PLN bertentangan antar-sumber (rilis ACWA menyebut Direktur Utama PLN Suroso Isnandar; rilis PLN yang dimuat Listrik Indonesia/NTVnews menyebut Direktur Utama PLN Indonesia Power Bernardus Sudarmanta mewakili Direktur Utama PLN) — halaman ini tidak menyebut nama penandatangan. Konversi investasi "±Rp2,02 triliun" adalah hitungan media, bukan angka resmi, dan tidak dipakai. Pengajuan kasasi atas 228/B/2026/PT.TUN.JKT dan banding atas 151/G/2026 tetap belum ada kabar hingga 19 Desember 2026; rilis air/elevasi waduk Desember 2026 dan kabar warga terdampak baru juga tidak ditemukan pada 12–19 Desember 2026.
+- **Ditolak/ditunda (2026-12-27):** pemeriksaan ulang 19–27 Desember 2026 tidak menemukan perkembangan baru terverifikasi: publikasi 20–22 Desember 2026 soal PLTS Kedungombo hanya mengulang PPA 4 Desember dan rilis ACWA 16 Desember 2026 (izin kehutanan/badan air/lahan aset negara belum terbit, *financial close* dan konstruksi belum mulai); Persetujuan Penggunaan Kawasan Hutan Keputusan Menteri Kehutanan Nomor 671 Tahun 2026 adalah untuk PLTS Terapung Karangkates di Waduk Sutami, bukan Kedungombo, dan tidak dipakai. Pengajuan kasasi atas 228/B/2026/PT.TUN.JKT dan banding atas 151/G/2026/PTUN.JKT tetap belum terkonfirmasi hingga 27 Desember 2026 — nihil kabar bukan bukti upaya hukum tidak diajukan; kepastiannya memerlukan pemeriksaan SIPP/e-Court. Rilis air/elevasi waduk Desember 2026 dan kabar warga terdampak baru juga tidak ditemukan; angka stok 472,39 juta m³ dan elevasi 87,67 mdpl yang beredar adalah data menjelang MT I 2025/2026, bukan Desember 2026.
