@@ -2,8 +2,8 @@
 title: "Ekonomi Orde Baru"
 description: "Arsitektur pembangunan ekonomi terencana era Orde Baru: stabilisasi moneter, Rencana Pembangunan Lima Tahun (Repelita), pengelolaan modal asing, konglomerasi, dan utang luar negeri 1966–1998."
 date: 1966-08-11
-updated: 2026-12-20
-last_updated: "2026-12-20"
+updated: 2026-12-28
+last_updated: "2026-12-28"
 entity_type: topik
 entity_id: "ekonomi-orde-baru"
 aliases:
@@ -64,6 +64,21 @@ sumber:
   - url: "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
     judul: "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi — Bank Indonesia, Siaran Pers No. 28/271/DKom (16 Des 2026)"
     tanggal: 2026-12-20
+  - url: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx
+    judul: "R&I Afirmasi Peringkat Indonesia BBB+ Outlook Stabil — Bank Indonesia, Siaran Pers No. 28/275/DKom (21 Des 2026)"
+    tanggal: 2026-12-28
+  - url: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827626.aspx
+    judul: "Koordinasi Kebijakan Fiskal dan Moneter Tahun 2027 — Siaran Pers Bersama Kemenkeu–BI No. SP-229/KLI/2026 dan 28/276/DKom (22 Des 2026)"
+    tanggal: 2026-12-28
+  - url: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827726.aspx
+    judul: "Uang Beredar November 2026 — Bank Indonesia, Siaran Pers No. 28/277/DKom (23 Des 2026)"
+    tanggal: 2026-12-28
+  - url: https://mediacenter.riau.go.id/read/jelang-akhir-tahun-kenaikan-iph-terjadi-di-28-provinsi
+    judul: "Jelang Akhir Tahun, Kenaikan IPH Terjadi di 28 Provinsi — Media Center Riau, pernyataan Deputi BPS Ateng Hartono (21 Des 2026)"
+    tanggal: 2026-12-28
+  - url: https://djppr.kemenkeu.go.id/beranda
+    judul: "Posisi utang pemerintah per 30 September 2026 — DJPPR Kementerian Keuangan (tanggal rilis tidak tercantum)"
+    tanggal: 2026-12-28
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -162,9 +177,24 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 ### 2026-12-16
 - Rapat Dewan Gubernur Bank Indonesia 15–16 Desember 2026 menaikkan BI-Rate 25 bps menjadi 6,25% — kenaikan kedua berturut-turut setelah 6,00% pada November 2026 — dengan suku bunga Deposit Facility naik menjadi 5,50% dan Lending Facility menjadi 7,00%. BI menyebut kenaikan ini langkah lanjutan memperkuat stabilisasi nilai tukar rupiah di tengah ketidakpastian global yang masih tinggi serta langkah pre-emptive menjaga inflasi 2027 dalam sasaran 2,5±1%, dan menyatakan siap menempuh penguatan kebijakan moneter lebih lanjut bila diperlukan. Dalam siaran pers yang sama BI mencatat posisi cadangan devisa akhir November 2026 sebesar US$147,9 miliar (setara 5,2 bulan impor), nilai tukar rupiah 15 Desember 2026 sebesar Rp18.415 per dolar AS, aliran modal triwulan IV 2026 net inflows US$5,09 miliar hingga 14 Desember 2026, kredit perbankan November 2026 tumbuh 13,79% (y-on-y), dan prakiraan pertumbuhan ekonomi 2026 pada kisaran 4,9–5,7% serta 2027 pada 5,2–6,0%. [Inferensi: dua kenaikan suku bunga berturut-turut pada akhir 2026 menunjukkan stabilisasi nilai tukar kembali menjadi prioritas kebijakan moneter — tema yang juga mendominasi awal Orde Baru (stabilisasi hiperinflasi 1966) dan akhirnya (krisis 1997–1998), meskipun instrumen dan konteksnya berbeda.]
 
-## Ditolak/ditunda (2026-12-20)
+### 2026-12-21
+- Rating and Investment Information, Inc. (R&I) mengafirmasi peringkat kredit sovereign Indonesia pada BBB+ dengan outlook stabil (kategori investment grade), diumumkan Bank Indonesia dalam Siaran Pers No. 28/275/DKom. R&I memperkirakan pertumbuhan ekonomi tetap di kisaran 5% dan defisit transaksi berjalan 2026 melebihi 1% PDB seiring kenaikan harga minyak dunia yang menekan surplus neraca perdagangan; R&I menyatakan keyakinan pada komitmen disiplin fiskal, khususnya batas defisit 3% PDB. Pada hari yang sama, Deputi Bidang Distribusi dan Jasa BPS Ateng Hartono menyampaikan Indeks Perkembangan Harga (IPH) minggu III Desember 2026 naik di 28 provinsi dibanding bulan sebelumnya (minggu II: 23 provinsi) dan turun di 10 provinsi; kenaikan tertinggi di Bali sebesar 2,15% (cabai rawit, daging sapi, bawang merah), diikuti DIY 2,02% dan Kepulauan Bangka Belitung 1,99%; kabupaten/kota yang mengalami kenaikan IPH mencapai 265 (minggu sebelumnya 223). IPH adalah indikator perkembangan harga kebutuhan pokok, bukan inflasi IHK bulanan. [Inferensi: tekanan harga pangan menjelang Natal dan Tahun Baru tampak pada IPH, tetapi besaran inflasi Desember 2026 baru bisa dinyatakan setelah rilis IHK BPS.]
+
+### 2026-12-22
+- Kementerian Keuangan dan Bank Indonesia menggelar Rapat Koordinasi Kebijakan Fiskal dan Moneter Tahun 2027 (Siaran Pers Bersama No. SP-229/KLI/2026 dan 28/276/DKom). Defisit APBN 2027 ditetapkan 2,40% PDB (UU No. 26 Tahun 2026) dengan pembiayaan utang (SBN pasar domestik dan global, pinjaman dalam dan luar negeri) dan non-utang; BI mengarahkan kebijakan moneter 2027 untuk stabilisasi rupiah guna menjaga inflasi 2027 dalam sasaran 2,5±1%. Keduanya menyepakati penerbitan SBN pemerintah dan pembelian SBN di pasar sekunder oleh BI pada 2027 — dari pelaku pasar dan bilateral debt switch dengan pemerintah, SBN tradeable mengacu harga pasar — dengan prinsip disiplin dan integritas pasar; nominal pembelian dan debt switch 2027 tidak diumumkan dalam siaran pers itu. [Inferensi: koordinasi fiskal–moneter yang diumumkan terbuka ini berbeda dari pola era Orde Baru, ketika pembiayaan defisit lewat pinjaman luar negeri dicatat sebagai "penerimaan pembangunan" dalam anggaran berimbang formal — lihat Catatan presisi.]
+
+### 2026-12-23
+- Bank Indonesia mencatat uang beredar luas (M2) November 2026 sebesar Rp10.731,4 triliun, tumbuh 8,5% (yoy) — melambat dari 9,3% (yoy) pada Oktober 2026; M1 tumbuh 7,9% (yoy) dan uang kuasi 9,1% (yoy) (Siaran Pers No. 28/277/DKom). Dalam rilis yang sama, penyaluran kredit yang hanya berbentuk pinjaman (loans) tumbuh 13,3% (yoy) pada November 2026, naik dari 12,7% (yoy) pada Oktober 2026 — definisi yang berbeda dari angka kredit 13,79% (yoy) pada siaran pers RDG 16 Desember 2026, sehingga keduanya dicatat dengan label definisinya masing-masing. Kurs JISDOR tercatat Rp18.426 per dolar AS pada 21 Desember, Rp18.440 pada 22 Desember, dan Rp18.442 pada 23 Desember 2026.
+
+### 2026-09-30
+- Posisi utang pemerintah per 30 September 2026 tercatat Rp10.326,93 triliun dengan rasio utang terhadap PDB 40,30%, terdiri atas Surat Berharga Negara Rp8.962,40 triliun (86,79% dari total) dan pinjaman Rp1.364,53 triliun (DJPPR Kementerian Keuangan; halaman primernya tidak mencantumkan tanggal rilis, angka ini ramai diberitakan pada Desember 2026). [Inferensi: komposisi utang yang didominasi SBN menunjukkan pembiayaan negara kini bertumpu pada pasar surat berharga, berbeda dari pinjaman program konsorsium donor IGGI/CGI pada era Orde Baru.]
+
+## Ditolak/ditunda (2026-12-28)
 - Klaim cadangan devisa "Desember 2026 sebesar US$147,9 miliar" (Fortune Indonesia, 14 Des 2026) tidak dipakai dengan label itu: siaran pers BI primer menyebut posisi tersebut adalah akhir November 2026.
 - Angka total kenaikan BI-Rate sepanjang 2026 sebesar 150 bps (dari 4,75%) hanya bersumber media sekunder dalam penelusuran ini; halaman ini hanya mencatat keputusan RDG November dan Desember 2026 dari siaran pers BI.
+- Klaim "inflasi Desember 2026" sebesar 0,38% (mtm)/2,74% (yoy) dan versi lain 0,35% (mtm)/2,9% (yoy) dari media sekunder (20 dan 22 Desember 2026) ditolak: keduanya terbit sebelum Desember berakhir, saling bertentangan, dan tidak ada Berita Resmi Statistik BPS primernya; data harga Desember yang sah hingga 28 Desember 2026 adalah IPH minggu III.
+- Klaim media bahwa utang pemerintah "pertama kali tembus Rp10.000 triliun" beserta perbandingan antar-kuartal tidak ditulis, karena seri historis primernya belum diperiksa; yang dicatat hanya posisi per 30 September 2026 dari DJPPR.
+- Cadangan devisa Desember 2026, neraca perdagangan November 2026, dan realisasi APBN akhir 2026 belum dirilis hingga 28 Desember 2026.
 
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Presiden dan "Bapak Pembangunan Nasional", penentu arah kebijakan ekonomi tertinggi.
@@ -186,6 +216,12 @@ Krisis 1998 yang mewariskan beban obligasi rekapitalisasi perbankan (BLBI) puluh
 - **Kementerian Keuangan (14 Des 2026):** *Kinerja APBN s.d. November 2026* (Konferensi Pers APBN KiTa) — pendapatan negara Rp2.919,0 T (92,6% target), belanja negara Rp3.383,7 T (88,1% pagu), defisit Rp464,7 T (1,80% PDB), keseimbangan primer surplus Rp82,5 T: https://media.kemenkeu.go.id/getmedia/ce21527d-0847-4221-bd04-8c2f80e9449d/Publikasi-Web-Konpers-APBN-Kita-(Desember-2026).pdf?ext=.pdf
 - **Bank Indonesia (16 Des 2026):** *BI-Rate Naik 25 bps menjadi 6,25%* (Siaran Pers No. 28/271/DKom) — RDG 15–16 Des 2026: BI-Rate 6,25%, Deposit Facility 5,50%, Lending Facility 7,00%; cadangan devisa akhir Nov 2026 US$147,9 miliar; rupiah 15 Des 2026 Rp18.415/US$; kredit Nov 2026 tumbuh 13,79% (y-on-y): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx
 - **Garuda Citizen (data BPS, 1 Des 2026):** *Neraca Perdagangan Surplus US$1,65 Miliar, Ekspor Melonjak 15,08%* — impor migas Oktober 2026 US$5,24 miliar (+86,55% y-on-y): https://www.garudacitizen.com/ekspor-ri-melonjak-surplus-dagang-165-miliar/
+- **Bank Indonesia (21 Des 2026):** *R&I Afirmasi Peringkat Indonesia BBB+ Outlook Stabil* (Siaran Pers No. 28/275/DKom) — pertumbuhan diperkirakan di kisaran 5%, defisit transaksi berjalan 2026 diperkirakan melebihi 1% PDB, batas defisit 3% PDB: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827526.aspx
+- **Media Center Riau (21 Des 2026):** *Jelang Akhir Tahun, Kenaikan IPH Terjadi di 28 Provinsi* — pernyataan Deputi BPS Ateng Hartono: IPH minggu III Desember 2026 naik di 28 provinsi, tertinggi Bali 2,15%; 265 kabupaten/kota naik: https://mediacenter.riau.go.id/read/jelang-akhir-tahun-kenaikan-iph-terjadi-di-28-provinsi
+- **Kementerian Keuangan–Bank Indonesia (22 Des 2026):** *Koordinasi Kebijakan Fiskal dan Moneter Tahun 2027* (SP-229/KLI/2026 dan 28/276/DKom) — defisit APBN 2027 2,40% PDB (UU 26/2026), sasaran inflasi 2027 2,5±1%, pembelian SBN pasar sekunder oleh BI dan bilateral debt switch 2027: https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827626.aspx
+- **Bank Indonesia (23 Des 2026):** *Uang Beredar November 2026* (Siaran Pers No. 28/277/DKom) — M2 Rp10.731,4 triliun, tumbuh 8,5% (yoy); kredit berbentuk pinjaman tumbuh 13,3% (yoy): https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827726.aspx
+- **Bank Indonesia (21–23 Des 2026):** kurs JISDOR Rp18.426 (21 Des), Rp18.440 (22 Des), Rp18.442 (23 Des) per dolar AS: https://www.bi.go.id/id/statistik/informasi-kurs/jisdor/Default.aspx
+- **DJPPR Kementerian Keuangan:** posisi utang pemerintah per 30 September 2026 Rp10.326,93 triliun (40,30% PDB; SBN Rp8.962,40 triliun, pinjaman Rp1.364,53 triliun), tanggal rilis tidak tercantum di halaman primer: https://djppr.kemenkeu.go.id/beranda
 - **John Bresnan, *Managing Indonesia* (1993), Bab 7 "The Pertamina Crisis":** https://ciaotest.cc.columbia.edu/book/bresnan/bresnan17.html
 - **"Kelompok Antarpemerintah bagi Indonesia (IGGI)"**, Wikipedia bahasa Indonesia: https://id.wikipedia.org/wiki/Kelompok_Antarpemerintah_bagi_Indonesia
 - **"Consultative Group on Indonesia (CGI)"**, Wikipedia bahasa Inggris: https://en.wikipedia.org/wiki/Consultative_Group_on_Indonesia

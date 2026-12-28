@@ -2,8 +2,8 @@
 title: "Museum Soeharto Kemusuk"
 description: "Museum Memorial Jenderal Besar Soeharto di Dusun Kemusuk, Bantul — dibangun keluarga Soeharto di tanah kelahirannya dan diresmikan 8 Juni 2013."
 date: 2013-06-08
-updated: 2026-12-20
-last_updated: "2026-12-20"
+updated: 2026-12-28
+last_updated: "2026-12-28"
 entity_type: topik
 entity_id: "museum-soeharto-kemusuk"
 aliases:
@@ -53,6 +53,12 @@ sumber:
   - url: https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40
     judul: "Profil Museum Memorial Jenderal Besar HM Soeharto — Wajib Kunjung Museum, Dinas Kebudayaan DIY"
     tanggal: 2026-12-13
+  - url: https://disbud.bantulkab.go.id/news/wajib-kunjung-museum-bantul-2026-dinas-kebudayaan-ajak-generasi-muda-menelusuri-jejak-sejarah-bangsa
+    judul: "Wajib Kunjung Museum Bantul 2026 — Dinas Kebudayaan Kabupaten Bantul (kegiatan 29 Juli 2026, peserta inklusif)"
+    tanggal: 2026-12-28
+  - url: https://gunungkidulkab.go.id/puncak-hut-ke-27-dwp-gunungkidul-bupati-tekankan-peran-perempuan-dan-integritas-keluarga-asn/
+    judul: "Puncak HUT ke-27 DWP Gunungkidul — Pemerintah Kabupaten Gunungkidul (wajib kunjung museum 26 Agustus 2026; acara 16 Desember 2026)"
+    tanggal: 2026-12-28
 relasi:
   - predikat: terkait_dengan
     objek: "Soeharto"
@@ -99,6 +105,8 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - **Juni 2026 — museum memperingati hari jadi ke-13** (diresmikan 8 Juni 2013). Laporan Oktober 2026 mencatat kunjungan terus meningkat — dari turis lokal sampai mancanegara — dan perhatian publik bertambah setelah Soeharto ditetapkan sebagai Pahlawan Nasional; angka kunjungan terbarunya tidak disebutkan, sehingga halaman ini tidak memakai angka baru.
 - **25 Oktober 2026 — rombongan warga Magelang.** Sekitar 40 warga dari Kota Magelang, Grabag, Secang, dan sekitarnya berkunjung dengan satu bus, menyimak perjalanan Soeharto dari masa kecil di desa, perjuangan sebagai prajurit, hingga kiprahnya sebagai presiden — contoh konkret kunjungan rombongan pasca-penetapan gelar Pahlawan Nasional, setelah laporan Oktober 2026 mencatat kunjungan terus meningkat dari turis lokal sampai mancanegara. Angka kunjungan terbaru per bulan tidak disebutkan, sehingga halaman ini tetap memakai angka Mei 2026 (±5.000/bulan).
 - **11 Agustus 2026 — kunjungan Wajib Kunjung Museum SD Taman Siswa Jetis.** Dinas Kebudayaan (Kundha Kabudayan) DIY melaporkan siswa SD Taman Siswa Jetis, Kota Yogyakarta, berangkat dengan tiga bus dalam program Wajib Kunjung Museum — mengunjungi Museum Taman Tino Sidin lalu berlanjut ke Museum Kemusuk. Di museum mereka didampingi edukator Maryanti, mengamati koleksi, melihat patung Soeharto menaiki kerbau, mengenal sumur kenangan, dan mencoba menimba air; guru pendamping yang dikutip adalah Ammah Shofiyati. Museum ini terdaftar dalam daftar resmi Wajib Kunjung Museum DIY dengan koleksi unggulan "Patung HM. Suharto". [Inferensi: jalur kunjungan sekolah yang terprogram pemerintah daerah ini sejalan dengan komposisi pengunjung yang didominasi pelajar (±70% pada Mei 2026).]
+- **29 Juli 2026 — Wajib Kunjung Museum inklusif Dinas Kebudayaan Kabupaten Bantul.** Dinas Kebudayaan (Kundha Kabudayan) Kabupaten Bantul menyelenggarakan Wajib Kunjung Museum ke Museum Muhammadiyah dan Museum Memorial Jenderal Besar H.M. Soeharto, dibuka Kepala Dinas Yanatun Yunadiana; pesertanya antara lain Sapa Difa, Komunitas Rentan Marjinal Mekar Jaya, dan sejumlah SLB di Kabupaten Bantul. Dinas menekankan museum sebagai sarana belajar yang inklusif. [Inferensi: program kunjungan terprogram pemerintah daerah — bukan hanya untuk pelajar reguler, tetapi juga peserta difabel dan komunitas rentan — menjadi salah satu jalur kunjungan museum ini selain kunjungan rombongan mandiri.]
+- **26 Agustus 2026 — wajib kunjung museum DWP Kabupaten Gunungkidul.** Dalam rangkaian HUT ke-27 Dharma Wanita Persatuan Kabupaten Gunungkidul, kegiatan wajib kunjung museum dilaksanakan ke Museum Soeharto dan Museum Sonobudoyo (disampaikan Ketua Panitia Nafi'atul Maryanah Usman pada puncak resepsi 16 Desember 2026 di Bangsal Sewokoprojo, Wonosari). Sumber primernya hanya menulis "Museum Soeharto" tanpa kata "Kemusuk"; dalam konteks program wajib kunjung museum DIY dan pasangan Museum Sonobudoyo, yang dimaksud adalah museum ini, tetapi halaman ini menandai ketidaklengkapan nama itu.
 - **15 November 2026 — ziarah Hari Pahlawan di Makam Somenggalan.** Dewan Kerja Pramuka Penegak dan Pandega Ranting Sedayu berziarah ke Makam Somenggalan — kompleks makam yang dibangun Probosutedjo beserta Monumen Jenderal Besar Soeharto di Kemusuk — dipandu Kepala Pengelola Museum Soeharto dan Makam Somenggalan, Gatot Nugroho, yang menceritakan agresi militer Belanda terhadap warga. Kegiatan ini menunjukkan museum dan kompleks makamnya dipakai sebagai tempat peringatan di luar kunjungan wisata biasa.
 
 ## Batas data
@@ -106,7 +114,7 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - **Luas lahan:** artikel soehartois.com menyebut "lebih dari dua hektare" dan "sekitar 1.000 meter persegi" — keduanya SALAH. Lahan museum 3.620 m² menurut situs resmi Kalurahan Argomulyo, Wikipedia, dan sejumlah liputan; angka 1.000 m² kemungkinan merujuk pada luas bangunan, bukan lahan.
 - **Jumlah artefak:** "lebih dari 1.000 artefak" hanya disebut oleh artikel soehartois.com dan tidak terverifikasi di sumber lain; halaman ini tidak memakai angka itu sebagai fakta.
 - **Jam operasional** (Selasa–Minggu 08.30–15.30) hanya berasal dari satu artikel 2024 dan belum terverifikasi ulang; sumber lain menyebut jam berbeda — 08.00–16.00 setiap hari, atau 08.30–15.00 — jadi jam dapat berubah; konfirmasi ke pihak museum sebelum berkunjung. Layanan Wajib Kunjung Museum DIY (dikutip Kesatriyan Jogja) mencatat varian keempat: buka Senin–Sabtu 08.00–16.00 — juga belum terverifikasi langsung ke pengelola.
-- **Angka kunjungan terbaru:** hingga pemeriksaan 20 Desember 2026 tidak ditemukan liputan kunjungan, kegiatan, atau angka pengunjung baru setelah ziarah 15 November 2026; angka terakhir yang terverifikasi tetap ±5.000 orang/bulan (Mei 2026).
+- **Angka kunjungan terbaru:** hingga pemeriksaan 28 Desember 2026 tidak ditemukan liputan kunjungan, kegiatan, angka pengunjung baru, atau pengumuman jam operasional Natal–Tahun Baru setelah ziarah 15 November 2026; angka terakhir yang terverifikasi tetap ±5.000 orang/bulan (Mei 2026).
 - **Narasi museum:** sebagai museum keluarga, koleksi dan narasinya menyajikan sisi pencapaian Soeharto; kontroversi pemerintahannya tidak menjadi bagian pameran. Halaman ini mencatat museum sebagai tempat penyimpanan memori, bukan sebagai sumber netral tentang [[hub/orde-baru|Orde Baru]] — lihat [[hub/warisan-orde-baru|Warisan Orde Baru]] untuk penilaian berimbang.
 
 ## Sumber
@@ -131,5 +139,8 @@ Museum ini dibangun bukan oleh negara, melainkan oleh keluarga — di tanah kelu
 - "Menyusuri Ingatan, Menemukan Teladan", Dinas Kebudayaan DIY — kunjungan Wajib Kunjung Museum SD Taman Siswa Jetis, 11 Agu 2026 (tiga bus, edukator Maryanti): https://budaya.jogjaprov.go.id/berita/detail/2145-menyusuri-ingatan-menemukan-teladan
 - "MTsN 5 Sleman Kunjungi Museum pada Hari Ketiga Matsama", Kemenag Sleman, 18 Jul 2024 — kepemilikan dan pengelolaan Yayasan Wangsa Manggala Yogyakarta: https://sleman.kemenag.go.id/home/2024/07/18/mtsn-5-sleman-kunjungi-museum-pada-hari-ketiga-matsama
 - Profil museum pada Wajib Kunjung Museum DIY (koleksi unggulan "Patung HM. Suharto"): https://wkmdisbuddiy.jogjaprov.go.id/museum/index?id=40
+
+- "Wajib Kunjung Museum Bantul 2026", Dinas Kebudayaan Kabupaten Bantul — kegiatan 29 Juli 2026 ke Museum Muhammadiyah dan Museum Memorial Jenderal Besar H.M. Soeharto, peserta inklusif (Sapa Difa, komunitas rentan marjinal, SLB se-Kabupaten Bantul): https://disbud.bantulkab.go.id/news/wajib-kunjung-museum-bantul-2026-dinas-kebudayaan-ajak-generasi-muda-menelusuri-jejak-sejarah-bangsa
+- "Puncak HUT ke-27 DWP Gunungkidul", Pemerintah Kabupaten Gunungkidul — wajib kunjung museum ke Museum Soeharto dan Museum Sonobudoyo pada 26 Agustus 2026, disampaikan pada resepsi 16 Desember 2026: https://gunungkidulkab.go.id/puncak-hut-ke-27-dwp-gunungkidul-bupati-tekankan-peran-perempuan-dan-integritas-keluarga-asn/
 
 Lihat juga: [[aktor/soeharto|Soeharto]] · [[hub/warisan-orde-baru|Warisan Orde Baru]] · [[hub/orde-baru|Orde Baru]]
