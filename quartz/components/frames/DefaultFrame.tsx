@@ -1,9 +1,11 @@
 import { PageFrame, PageFrameProps } from "./types"
 import HeaderConstructor from "../Header"
 import EditLinkConstructor from "../EditLink"
+import PoweredByConstructor from "../PoweredBy"
 
 const Header = HeaderConstructor()
 const EditLink = EditLinkConstructor()
+const PoweredBy = PoweredByConstructor()
 
 /**
  * The default page frame — three-column layout with left sidebar, center
@@ -60,6 +62,7 @@ export const DefaultFrame: PageFrame = {
         {footer.map((FooterComponent) => (
           <FooterComponent {...componentData} />
         ))}
+        <PoweredBy {...componentData} />
       </>
     )
   },
