@@ -2,8 +2,8 @@
 title: "Floating Mass (Massa Mengambang)"
 description: "Doktrin politik Orde Baru yang melarang pembentukan ranting partai politik di tingkat pedesaan dan kelurahan guna memutus partisipasi politik aktif rakyat akar rumput demi stabilitas pembangunan."
 date: 1971-07-03
-updated: 2026-12-21
-last_updated: "2026-12-21"
+updated: 2026-12-29
+last_updated: "2026-12-29"
 entity_type: konsep
 entity_id: "floating-mass"
 aliases:
@@ -74,6 +74,18 @@ sumber:
   - url: https://perpustakaan.dpr.go.id/epaper/index/popup/id/20388
     judul: "Jajak pendapat Litbang Kompas 8–11 Des 2025 — 510 responden, 76 kota, 38 provinsi, margin of error 4,24%; 77,3% langsung, 5,6% DPRD, 15,2% sama saja — Perpustakaan DPR RI (Kompas, Jan 2026)"
     tanggal: 2026-12-21
+  - url: https://lapor.co.id/berita/pimpinan-kpk-nilai-pilkada-lewat-dprd-bisa-tekan-biaya-politik
+    judul: "Mendagri Tito Karnavian buka opsi pilkada lewat DPRD, 22 Des 2026 — Liputan6 via Lapor.co.id, 23 Des 2026"
+    tanggal: 2026-12-29
+  - url: https://lapor.co.id/berita/pdip-sentil-pimpinan-kpk-soal-pilkada-tak-langsung
+    judul: "PDIP sentil pimpinan KPK soal pilkada tak langsung — penolakan Deddy Sitorus, 22-23 Des 2026 — Lapor.co.id"
+    tanggal: 2026-12-29
+  - url: https://investortrust.id/national/126608/delapan-partai-nonparlemen-desak-dpr-dilibatkan-dalam-revisi-uu-pemilu
+    judul: "Delapan partai nonparlemen (GKSR) tolak pilkada lewat DPRD, 24 Des 2026 — InvestorTrust"
+    tanggal: 2026-12-29
+  - url: https://www.asatunews.id/index.php/indeks-dpr/17297-draf-ruu-pemilu-capai-80-persen-komisi-ii-dpr-targetkan-usul-inisiatif-dibawa-ke-paripurna-januari-februari-2027
+    judul: "Draf RUU Pemilu capai 80 persen, target usul inisiatif paripurna Jan-Feb 2027 — Aria Bima, 28 Des 2026 — Asatunews"
+    tanggal: 2026-12-29
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -140,6 +152,8 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 
 - **Status wacana pilkada DPRD dan preferensi publik (14–17 Desember 2026).** Komisioner KPU August Mellaz di Bandung pada 14 Desember 2026 menegaskan wacana pilkada melalui DPRD belum masuk skema pembahasan revisi UU Pemilu — "untuk revisi undang-undang pemilu ini belum menyentuh pilkada, itu masih wacana-wacana" — dan Ketua Komisi II DPR Rifqinizamy Karsayuda pada 17 Desember 2026 menyatakan revisi Undang-Undang Nomor 10 Tahun 2016 tentang Pemilihan Gubernur, Bupati, dan Wali Kota belum menjadi prioritas Program Legislasi Nasional; revisi yang disiapkan Komisi II hanya mencakup pilpres dan pileg. Di sisi publik, angka yang berulang dikutip dalam perdebatan Desember 2026 bukanlah survei baru: jajak pendapat Litbang Kompas yang dilaksanakan 8–11 Desember 2025 melalui telepon terhadap 510 responden dari 76 kota di 38 provinsi (margin of error 4,24 persen, dipublikasikan Januari 2026) mencatat 77,3 persen responden menghendaki kepala daerah tetap dipilih langsung, hanya 5,6 persen memilih melalui DPRD, dan 15,2 persen menilai kedua mekanisme sama saja. [Inferensi: hingga 21 Desember 2026 wacana mengurangi pemilihan langsung itu belum masuk jalur legislasi mana pun dan berhadapan dengan preferensi publik terukur yang menolaknya — berbeda dengan doktrin massa mengambang yang dulu dilembagakan lewat undang-undang tanpa pernah diuji ke pemilih desa yang dibatasi.]
 
+- **Wacana pilkada DPRD naik ke aktor negara, draf RUU Pemilu 80% (22–28 Desember 2026).** Pada 22 Desember 2026 Menteri Dalam Negeri Tito Karnavian membuka kembali opsi pemilihan gubernur, bupati, dan wali kota melalui DPRD untuk mengurangi biaya politik yang ia nilai akar korupsi kepala daerah, sambil menegaskan itu bukan keharusan: "Saya enggak mengatakan harus, tapi UUD 45, konstitusi kita, enggak melarang itu." Pada hari yang sama Wakil Ketua KPK Johanis Tanak menilai pilkada melalui DPRD berpotensi menekan biaya politik dan korupsi. Keduanya dibantah ber-atribusi: Ketua DPP PDIP Deddy Yevri Sitorus (22–23 Desember 2026) menyebut pandangan Tanak prematur, meminta data pembandingnya dibuka ke publik, dan menilai perubahan mekanisme hanya memindahkan transaksi dari jutaan pemilih ke puluhan kursi DPRD; Titi Anggraini (Perludem) menilai yang perlu dibenahi adalah pencalonan, belanja kampanye, dan politik uang, bukan hak pilih langsung. Pada 24 Desember 2026 delapan partai nonparlemen dalam Gerakan Kedaulatan Suara Rakyat (GKSR) menolak pilkada lewat DPRD dan mendesak dilibatkan dalam revisi UU Pemilu. Sementara itu Wakil Ketua Komisi II DPR Aria Bima menyatakan pada 28 Desember 2026 draf RUU Pemilu Panja sudah relatif 80 persen dan ditargetkan masuk rapat paripurna Januari–Februari 2027 sebagai usul inisiatif DPR; daftar isu yang ia paparkan tidak menyebut perubahan mekanisme pilkada. [Inferensi: dibanding posisi per 21 Desember 2026 — wacana belum masuk skema RUU Pemilu menurut KPU dan revisi UU Pilkada belum prioritas Prolegnas — wacana ini kini disuarakan juga dari dalam negara dengan bingkai antikorupsi, tetapi hingga 28 Desember belum ada bukti ia masuk draf RUU Pemilu, dan garis penolakannya ikut melebar.] Batas data: pernyataan Tito dan Tanak adalah opsi/pandangan pejabat, bukan keputusan pemerintah atau perubahan aturan; pilkada langsung tetap aturan berlaku. Survei baru soal pilkada langsung tidak ditemukan pada 21–29 Desember 2026 — angka Litbang Kompas 77,3% yang terus dikutip berasal dari 8–11 Desember 2025 — dan angka social listening yang beredar ditolak halaman ini sebagai ukuran dukungan publik.
+
 ## Aktor yang terlibat
 - [[aktor/soeharto|Soeharto]] — Mengesahkan doktrin sebagai bagian integral dari pemeliharaan Stabilitas Nasional.
 - **Mayjen Ali Moertopo** — Perancang strategis konsep *floating mass* dan fusi kepartaian melalui Operasi Khusus (Opsus).
@@ -170,6 +184,7 @@ Menurut kajian ANU Press dalam *Soeharto's New Order and its Legacy*, doktrin ma
 - **NTVNews.id/ANTARA (17 Desember 2026):** "Komisi II DPR Bahas Usulan Syarat Sarjana bagi Capres hingga Caleg" — Rifqinizamy: revisi UU 10/2016 (Pilkada) belum prioritas Prolegnas — https://www.ntvnews.id/news/01131407/komisi-ii-dpr-bahas-usulan-syarat-sarjana-bagi-capres-hingga-caleg (diakses 21 Desember 2026).
 - **PDI Perjuangan Jawa Timur (7 Desember 2026):** "Deni Wicaksono Tegaskan PDIP Tolak Pilkada Lewat DPRD" — mengutip jajak pendapat Litbang Kompas 77,3% langsung vs 5,6% DPRD — https://pdiperjuangan-jatim.com/deni-wicaksono-tegaskan-pdip-tolak-pilkada-lewat-dprd-hak-memilih-harus-tetap-di-tangan-rakyat/ (diakses 21 Desember 2026).
 - **Perpustakaan DPR RI (Kompas, Januari 2026):** jajak pendapat Litbang Kompas 8–11 Desember 2025 — 510 responden, 76 kota, 38 provinsi, margin of error 4,24%; 77,3% langsung, 5,6% DPRD, 15,2% sama saja — https://perpustakaan.dpr.go.id/epaper/index/popup/id/20388 (diakses 21 Desember 2026).
+- **Akhir Desember 2026:** Tito Karnavian buka opsi pilkada DPRD (22 Desember 2026) — https://lapor.co.id/berita/pimpinan-kpk-nilai-pilkada-lewat-dprd-bisa-tekan-biaya-politik ; penolakan PDIP/Deddy Sitorus (22–23 Desember 2026) — https://lapor.co.id/berita/pdip-sentil-pimpinan-kpk-soal-pilkada-tak-langsung ; GKSR delapan partai nonparlemen tolak pilkada DPRD (24 Desember 2026) — https://investortrust.id/national/126608/delapan-partai-nonparlemen-desak-dpr-dilibatkan-dalam-revisi-uu-pemilu ; Aria Bima, draf RUU Pemilu 80% (28 Desember 2026) — https://www.asatunews.id/index.php/indeks-dpr/17297-draf-ruu-pemilu-capai-80-persen-komisi-ii-dpr-targetkan-usul-inisiatif-dibawa-ke-paripurna-januari-februari-2027 (semua diakses 29 Desember 2026)
 
 ## Catatan presisi
 - **Pencabutan Pasca-Reformasi:** Konsep *floating mass* secara resmi berakhir pasca-tumbangnya Orde Baru dengan disahkannya UU No. 2 Tahun 1999 tentang Partai Politik yang kembali membolehkan partai mendirikan struktur kepengurusan hingga ke tingkat desa dan rukun warga.
