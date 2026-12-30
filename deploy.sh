@@ -39,7 +39,7 @@ echo "=== [6/8] Copying root assets (robots.txt, llms.txt, llms-full.txt, yandex
 cp scripts/assets/robots.txt scripts/assets/llms.txt scripts/assets/llms-full.txt scripts/assets/yandex_2bee282885b1cc97.html scripts/assets/a20508eb3c3f5f9d83f340c121a1840c.txt public/
 
 echo "=== [7/8] Deploying to live web root (/var/www/pakharto.my.id/public/) ==="
-rsync -a --delete /home/ubuntu/quartz/public/ /var/www/pakharto.my.id/public/
+rsync -a --delete --exclude buku/ /home/ubuntu/quartz/public/ /var/www/pakharto.my.id/public/  # /buku dikelola terpisah (platform buku), jangan dihapus deploy wiki
 
 echo "=== [8/8] Submitting changed URLs to IndexNow ==="
 /usr/bin/python3 scripts/submit_indexnow.py || echo "[IndexNow] Peringatan: submit IndexNow keluar dengan error, deploy tetap sukses."
