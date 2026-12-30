@@ -2,8 +2,8 @@
 title: "Bakin (Badan Koordinasi Intelijen Negara)"
 description: "Lembaga intelijen strategis pusat era Orde Baru yang bertugas mengkoordinasikan pengumpulan informasi rahasia, operasi kontra-subversi, dan rekayasa politik domestik 1967–2001."
 date: 1967-05-22
-updated: 2026-12-22
-last_updated: "2026-12-22"
+updated: 2026-12-30
+last_updated: "2026-12-30"
 entity_type: organisasi
 entity_id: "bakin"
 aliases:
@@ -91,6 +91,21 @@ sumber:
   - url: https://lapor.co.id/berita/bareskrim-bongkar-kasus-judol-terbesar-2026-perputaran-uang-capai-rp-489-9-m
     judul: "Rilis Akhir Tahun Polri 2026: Kabareskrim paparkan perkara penyadapan ilegal dan dugaan makar, ekspos dengan kejaksaan (21 Des 2026) — Lapor.co.id"
     tanggal: 2026-12-22
+  - url: https://ketik.com/jakarta/nusantara/berkas-kasus-listyo-sigit-belum-p21-wakabareskrim-minta-publik-bersabar
+    judul: "Berkas Kasus Listyo Sigit Belum P21, Wakabareskrim Minta Publik Bersabar — 23 Des 2026 — Ketik"
+    tanggal: 2026-12-30
+  - url: https://cakrawala.media/irjen-dedy-murti-dipecat-polri-tak-banding-kasus-makar/
+    judul: "Irjen Dedy Murti Dipecat Polri, Tak Banding Kasus Makar — PTDH 22 Des 2026 — Cakrawala Media"
+    tanggal: 2026-12-30
+  - url: https://periskop.id/hukum/20261228/praperadilan-nur-eko-suhardana-penyadapan-presiden
+    judul: "Praperadilan Nur Eko Suhardana, tersangka sipil perkara penyadapan, terdaftar 28 Des 2026 di PN Jakarta Selatan — Periskop.id"
+    tanggal: 2026-12-30
+  - url: https://jepretnews.com/2026/12/25/hotman-paris-tolak-bela-tersangka-dugaan-makar-hubungan-lama-dengan-presiden-prabowo-jadi-alasan/
+    judul: "Hotman Paris Tolak Bela Tersangka Dugaan Makar — 25 Des 2026 — Jepret News"
+    tanggal: 2026-12-30
+  - url: https://www.rctiplus.com/news/detail/terkini/5546851/presiden-prabowo-tegaskan-kasus-keracunan-mbg-berkurang-saat-jenderal-suyudi-jabat-kapolri
+    judul: "Presiden Prabowo Tegaskan Kasus Keracunan MBG Berkurang saat Jenderal Suyudi Jabat Kapolri — Jayapura, 28 Des 2026 — RCTI+"
+    tanggal: 2026-12-30
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -181,6 +196,14 @@ Pada Rilis Akhir Tahun Polri 2026 di Gedung Rupatama, Mabes Polri, 21 Desember 2
 
 [Inferensi: penambahan tersangka pada 15 dan 18 Desember 2026 serta ekspos berkas dengan kejaksaan pada 21 Desember 2026 menunjukkan penyidikan bergerak dari pengumuman barang bukti menuju pelengkapan berkas perkara, tetapi hingga 22 Desember 2026 konstruksi dugaan makar itu belum diuji di pengadilan; bagi BIN, pertanyaan deteksi dini yang dicatat di atas tetap belum terjawab oleh perkembangan penyidikan Bareskrim ini.]
 
+Sanksi etik dan status berkas berlanjut pada akhir Desember 2026. Sidang Komisi Kode Etik Polri pada 22 Desember 2026 menjatuhkan pemberhentian tidak dengan hormat (PTDH) kepada Irjen Dedy Murti Haryadi, yang menurut Karopenmas Divhumas Polri Brigjen Trunoyudo Wisnu Andiko menerima putusan dan tidak mengajukan banding. Pada 23 Desember 2026 Wakil Kepala Bareskrim Polri Irjen Putu Putera Sadana menyatakan penyidikan dugaan penyadapan dan makar masih berjalan dan berkasnya belum dinyatakan lengkap atau P-21; pada 29 Desember 2026 Trunoyudo menyatakan penyidik masih melengkapi berkas dan berkoordinasi prosedural dengan kejaksaan, kewenangan menyatakan lengkap ada pada jaksa penuntut umum, dan tidak ada target waktu P-21 yang diumumkan. Hingga 30 Desember 2026 belum ada pengumuman resmi pelimpahan berkas kepada kejaksaan, pengembalian berkas (P-19), maupun pernyataan lengkap (P-21), dan jumlah tersangka dugaan makar tetap sepuluh orang; penahanan Ferli Hidayat juga belum diumumkan, dan tidak ditemukan pernyataan baru Kepala BIN Herindra soal perkara ini pada 23–30 Desember 2026.
+
+Dari sisi pihak tersangka, pengacara Hotman Paris Hutapea mengumumkan pada 25 Desember 2026 bahwa ia menolak permintaan salah satu tersangka dugaan makar — identitasnya tidak diungkap — untuk menjadi kuasa hukumnya, dengan alasan hubungan kerja lama dengan Presiden Prabowo; penolakan itu bukan bantahan atas substansi perkara. Pada 28 Desember 2026 Nur Eko Suhardana mengajukan praperadilan ke Pengadilan Negeri Jakarta Selatan (terdaftar No. 228/Pid.Pra/2026/PN Jkt.Sel) menggugat Kapolri, Kabareskrim, dan Direktur Tindak Pidana Siber, meminta penyidikan, penetapan tersangka, penangkapan, dan penahanannya dinyatakan tidak sah; sidang perdana dijadwalkan 7 Januari 2027. Nur Eko adalah tersangka sipil pada jalur Direktorat Tindak Pidana Siber sejak 10 November 2026 dan tidak termasuk sepuluh tersangka dugaan makar di atas — keberadaannya menunjukkan hitungan empat tersangka perkara penyadapan yang dipaparkan pada Rilis Akhir Tahun Polri 21 Desember 2026 perlu dibaca sebagai hitungan jalur Bareskrim, dan halaman ini mencatat perbedaan jalur itu tanpa menggabungkan kedua hitungan.
+
+Dugaan kaitan dengan keracunan Makan Bergizi Gratis (MBG) disebut lagi oleh Presiden Prabowo di Jayapura pada 28 Desember 2026: kasus keracunan MBG menurutnya "sudah sangat berkurang" setelah Jenderal Suyudi Ario Seto menjadi Kapolri, sambil menyatakan "Saya nggak tahu kenapa itu". Hingga 30 Desember 2026 tetap belum ada pengumuman tersangka, alat bukti, atau hasil penyelidikan Polri yang menghubungkan Listyo Sigit atau tersangka dugaan makar lain dengan keracunan MBG.
+
+[Inferensi: hingga akhir Desember 2026 perkara ini bergerak di tiga jalur yang belum bertemu — etik yang sudah memecat, penyidikan yang berkasnya belum P-21, dan praperadilan yang mulai menguji keabsahan penetapan tersangka — sementara konstruksi dugaan makar tetap belum diuji di pengadilan dan pertanyaan deteksi dini bagi BIN tetap belum terjawab.]
+
 ## Sumber
 - **Keppres No. 70 Tahun 1967:** Pembentukan Badan Koordinasi Intelijen Negara (22 Mei 1967; mencabut Keppres No. 181 Tahun 1966 tentang KIN).
 - **Keppres No. 103 Tahun 2001:** Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja LPND (13 Sep 2001; mencantumkan BIN).
@@ -206,6 +229,12 @@ Pada Rilis Akhir Tahun Polri 2026 di Gedung Rupatama, Mabes Polri, 21 Desember 2
 - **Bareskrim Polri (15 Desember 2026):** penetapan tiga tersangka baru dugaan makar — Irjen Dedy Murti Haryadi, Kombes Rio Wahyu Anggoro, Kombes Eko Prasetyo; total sembilan tersangka setelah 134 saksi dan lima ahli diperiksa; peran dan barang bukti masing-masing (Periskop.id, 16 Desember 2026; CNA Indonesia, 16 Desember 2026) — https://periskop.id/hukum/20261216/bareskrim-tetapkan-tiga-tersangka-baru-kasus-makar-ini-peran-dedy-rio-dan-eko dan https://www.cna.id/indonesia/dugaan-makar-prabowo-listyo-sigit-tersangka-baru-54346 (diakses 22 Desember 2026).
 - **Bareskrim Polri (18 Desember 2026):** penetapan Kombes Ferli Hidayat sebagai tersangka kesepuluh dugaan makar setelah gelar perkara; dugaan peran memerintahkan penggalian informasi lingkaran Presiden dan grup WhatsApp "Garda Melati" (Periskop.id, 19 Desember 2026) — https://periskop.id/hukum/20261219/bareskrim-tetapkan-kombes-ferli-hidayat-tersangka-ke-10-kasus-makar (diakses 22 Desember 2026).
 - **Kabareskrim Polri pada Rilis Akhir Tahun Polri 2026 (21 Desember 2026):** perkara penyadapan ilegal empat tersangka, 43 saksi, 91 barang bukti; perkara dugaan makar 10 tersangka, berkas sedang dilengkapi dan telah diekspos dengan kejaksaan (Lapor.co.id, 21 Desember 2026) — https://lapor.co.id/berita/bareskrim-bongkar-kasus-judol-terbesar-2026-perputaran-uang-capai-rp-489-9-m (diakses 22 Desember 2026).
+
+- **Sidang KKEP Polri (22 Desember 2026):** PTDH terhadap Irjen Dedy Murti Haryadi, diterima tanpa banding menurut Karopenmas Trunoyudo Wisnu Andiko (Cakrawala Media, diakses 30 Desember 2026) — https://cakrawala.media/irjen-dedy-murti-dipecat-polri-tak-banding-kasus-makar/
+- **Wakabareskrim Polri (23 Desember 2026):** berkas dugaan penyadapan dan makar belum dinyatakan lengkap/P-21 (Ketik, diakses 30 Desember 2026) — https://ketik.com/jakarta/nusantara/berkas-kasus-listyo-sigit-belum-p21-wakabareskrim-minta-publik-bersabar
+- **Hotman Paris Hutapea (25 Desember 2026):** menolak permintaan salah satu tersangka dugaan makar menjadi kuasa hukumnya (Jepret News, diakses 30 Desember 2026) — https://jepretnews.com/2026/12/25/hotman-paris-tolak-bela-tersangka-dugaan-makar-hubungan-lama-dengan-presiden-prabowo-jadi-alasan/
+- **Praperadilan Nur Eko Suhardana (28 Desember 2026):** terdaftar No. 228/Pid.Pra/2026/PN Jkt.Sel, sidang perdana dijadwalkan 7 Januari 2027 (Periskop.id, diakses 30 Desember 2026) — https://periskop.id/hukum/20261228/praperadilan-nur-eko-suhardana-penyadapan-presiden
+- **Presiden Prabowo di Jayapura (28 Desember 2026):** kasus keracunan MBG "sudah sangat berkurang" setelah Jenderal Suyudi Ario Seto menjadi Kapolri, "Saya nggak tahu kenapa itu" (RCTI+, diakses 30 Desember 2026) — https://www.rctiplus.com/news/detail/terkini/5546851/presiden-prabowo-tegaskan-kasus-keracunan-mbg-berkurang-saat-jenderal-suyudi-jabat-kapolri
 
 ## Catatan presisi
 - **Perbedaan Bakin vs BAIS:** Bakin adalah badan intelijen negara strategis yang berfokus pada dinamika politik, ekonomi, dan sosial nasional/internasional, sedangkan Badan Intelijen Strategis (BAIS) ABRI berfokus pada doktrin militer operasional, persenjataan, dan operasi pertahanan teritorial ABRI.

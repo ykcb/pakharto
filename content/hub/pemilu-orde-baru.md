@@ -2,8 +2,8 @@
 title: "Pemilu-pemilu Orde Baru"
 description: "Enam pemilihan umum yang digelar Orde Baru dari 1971 hingga 1997: terjadwal lima tahunan dengan partisipasi pemilih selalu di atas 90%, dimenangkan Golkar di setiap siklus — kemenangan yang menurut para peneliti tidak lepas dari mobilisasi aparatur negara dan pembatasan ruang oposisi."
 date: 1971-07-03
-updated: 2026-12-21
-last_updated: "2026-12-21"
+updated: 2026-12-30
+last_updated: "2026-12-30"
 entity_type: topik
 entity_id: "pemilu-orde-baru"
 aliases:
@@ -103,6 +103,30 @@ sumber:
   - url: https://www.ntvnews.id/news/01131407/komisi-ii-dpr-bahas-usulan-syarat-sarjana-bagi-capres-hingga-caleg
     judul: "Komisi II DPR Bahas Usulan Syarat Sarjana bagi Capres hingga Caleg — revisi UU Pilkada belum prioritas Prolegnas, 17 Des 2026 — NTVNews.id (ANTARA)"
     tanggal: 2026-12-21
+  - url: https://channel9.id/dari-pilkada-dprd-hingga-denda-koruptor-usulan-mendagri-dan-kpk-tekan-korupsi/
+    judul: "Opsi pilkada lewat DPRD dibuka Mendagri Tito Karnavian dan Wakil Ketua KPK Johanis Tanak, 22 Des 2026 — Channel9.id"
+    tanggal: 2026-12-30
+  - url: https://www.perspektiflampung.com/pdip-tolak-pilkada-melalui-dprd
+    judul: "PDIP Tolak Pilkada Melalui DPRD — Deddy Yevri Sitorus, 23-24 Des 2026 — Perspektif Lampung"
+    tanggal: 2026-12-30
+  - url: https://inisiatifnews.com/2026/12/24/perludem-pilkada-lewat-dprd-tak-jamin-biaya-politik-murah/
+    judul: "Perludem: Pilkada Lewat DPRD Tak Jamin Biaya Politik Murah — 24 Des 2026 — Inisiatif News"
+    tanggal: 2026-12-30
+  - url: https://investortrust.id/national/126608/delapan-partai-nonparlemen-desak-dpr-dilibatkan-dalam-revisi-uu-pemilu
+    judul: "Delapan Partai Nonparlemen (GKSR) Desak DPR Dilibatkan dalam Revisi UU Pemilu, tolak pilkada DPRD — 24 Des 2026 — InvestorTrust"
+    tanggal: 2026-12-30
+  - url: https://literasihukum.com/berita/draf-ruu-pemilu-80-persen-komisi-ii-dpr-bidik-paripurna
+    judul: "Draf RUU Pemilu 80 Persen, Komisi II DPR Bidik Paripurna Jan-Feb 2027 — Aria Bima, 28 Des 2026 — Literasi Hukum"
+    tanggal: 2026-12-30
+  - url: https://literasihukum.com/berita/ruu-pemilu-target-rampung-draf-disusun-panja
+    judul: "RUU Pemilu Target Rampung Akhir Mar 2027, Draf Disusun Panja — Ahmad Doli Kurnia, 23 Des 2026 — Literasi Hukum"
+    tanggal: 2026-12-30
+  - url: https://www.mkri.id/berita/dua-warga-uji-aturan-pemilihan-wapres-karena-buka-celah-negosiasi-politik%20%20%20%20-26386
+    judul: "Dua Warga Uji Aturan Pemilihan Wapres — Perkara 480/PUU-XXIV/2026, sidang pendahuluan 21 Des 2026 — Mahkamah Konstitusi"
+    tanggal: 2026-12-30
+  - url: https://tribratanews.polri.go.id/article/hoaks-isu-pilpres-diulang-karena-pemilihan-wapres-dipersoalkan
+    judul: "Hoaks Isu Pilpres Diulang karena Pemilihan Wapres Dipersoalkan — klarifikasi ANTARA via Tribratanews Polri, 25 Des 2026"
+    tanggal: 2026-12-30
 relasi:
   - predikat: bagian_dari
     objek: "Orde Baru (1966–1998)"
@@ -168,6 +192,11 @@ Pemilu 1997 menjadi pemilu terakhir Orde Baru: Golkar meraih 74,51%, PPP 22,43%,
 - **Laporan kinerja Komisi II dan arah RUU Pemilu (17 Desember 2026):** dalam konferensi pers laporan kinerja Komisi II DPR RI Tahun 2026 di Kompleks Parlemen, Ketua Komisi II Muhammad Rifqinizamy Karsayuda menyatakan Panja RUU Pemilu telah mematangkan 10 isu krusial desain Pemilu 2029 dan pembahasan pasal demi pasal direncanakan berlangsung terbuka setelah pembukaan masa sidang Januari 2027. Penjaringan aspirasi Panja berjalan 9 Oktober–9 Desember 2026, antara lain dari 28 perguruan tinggi, organisasi masyarakat sipil, organisasi perempuan dan disabilitas, ormas keagamaan, lembaga riset, dan pakar kepemiluan. Isu yang disebut tengah dibahas serius meliputi sistem pemilu (mempertahankan proporsional terbuka atau mempertimbangkan proporsional tertutup/campuran), besaran daerah pemilihan (*district magnitude*), dan ambang batas parlemen — termasuk apakah ambang itu juga diterapkan untuk DPRD provinsi dan kabupaten/kota. Rifqinizamy juga membuka peluang penambahan kursi DPR: berdasarkan rumus akar pangkat tiga dari jumlah penduduk, Indonesia yang disebut berpenduduk 291 juta jiwa menghasilkan angka 662 kursi, tetapi ia menekankan yang terpenting adalah kualitas keterwakilan (*representativeness*), bukan sekadar jumlah. Dalam forum yang sama, usulan menaikkan syarat pendidikan minimal calon presiden, calon wakil presiden, dan calon anggota legislatif dari SLTA/sederajat menjadi strata satu (S-1) disebut mengemuka dalam berbagai diskusi, tetapi ditegaskan belum final dan masih dalam diskusi yang cair dan terbuka; Wakil Ketua Komisi II Aria Bima mengingatkan hak dipilih adalah hak asasi politik warga sehingga pembatasan S-1/S-2 berpotensi menghilangkan hak jutaan lulusan SMA untuk dipilih. [Inferensi: setelah penjaringan aspirasi ditutup 9 Desember 2026, perdebatan RUU Pemilu bergeser dari mengumpulkan masukan ke memilih desain — sistem, ambang batas, jumlah kursi, dan syarat calon — tetapi hingga 21 Desember 2026 belum ada satu pun pilihan itu yang menjadi norma; pembuktian pertamanya adalah pembahasan pasal demi pasal yang dijanjikan terbuka pada Januari 2027.]
 - **Putusan MK kepemiluan 9 Desember 2026:** Mahkamah Konstitusi menyatakan tiga permohonan pengujian kepemiluan tidak dapat diterima — No. 400/PUU-XXIV/2026 (syarat pendidikan capres-cawapres, Pasal 169 huruf r UU No. 7 Tahun 2017), No. 410/PUU-XXIV/2026 (kewenangan KPU membentuk keputusan/pedoman teknis), dan No. 413/PUU-XXIV/2026 (pemilihan wakil kepala daerah satu paket). Ketiganya berhenti di pintu prosedural dan tidak mengubah norma UU Pemilu/UU Pilkada.
 
+- **Wacana pilkada lewat DPRD dibuka lagi, ditolak tiga pihak (22–24 Desember 2026):** pada 22 Desember 2026 Menteri Dalam Negeri Muhammad Tito Karnavian membuka opsi — ia tegaskan bukan keharusan dan bukan keputusan pemerintah — pemilihan kepala daerah melalui DPRD untuk menekan biaya politik, dengan argumen Pasal 18 UUD 1945 hanya mewajibkan pemilihan demokratis dan melarang penunjukan. Pada hari yang sama Wakil Ketua KPK Johanis Tanak menilai pilkada lewat DPRD berpotensi menekan biaya politik dan peluang korupsi; dalam konferensi pers capaian KPK 2026 itu KPK mencatat 23 kegiatan tangkap tangan sepanjang 2026, 15 di antaranya melibatkan kepala daerah. Penolakan datang berurutan: Ketua DPP PDI Perjuangan Deddy Yevri Sitorus (keterangan 23–24 Desember 2026) menyebut sikap menolak pilkada tidak langsung sebagai keputusan Rakernas yang ideologis dan konstitusional, menilai pandangan Tanak prematur tanpa data, dan memperingatkan transaksi hanya berpindah dari jutaan pemilih ke puluhan kursi DPRD; peneliti Perludem Haykal (24 Desember 2026) menyebut klaim penghematan biaya politik itu tidak berdasar karena tidak ada bukti pemindahan mekanisme menekan biaya; dan Gerakan Kedaulatan Suara Rakyat (GKSR), koalisi delapan partai nonparlemen (24 Desember 2026), menolak pilkada lewat DPRD sekaligus mendesak dilibatkan dalam revisi UU Pemilu, mengusulkan ambang batas parlemen dihapus atau maksimal 1% serta mekanisme penggabungan suara antarpartai (*stembus accord*). Hingga 30 Desember 2026 belum ada pengumuman resmi pilkada lewat DPRD masuk prioritas legislasi pemerintah atau draf perubahan UU Pilkada; aturan yang berlaku tetap pilkada langsung, dan belum ada putusan MK kepemiluan baru pada 22–30 Desember 2026. [Inferensi: perdebatan ini mengulang pola lama halaman ini — efisiensi dan stabilitas yang dijanjikan pemilihan perwakilan berhadapan dengan argumen hak memilih langsung — tetapi kali ini dipicu data korupsi kepala daerah, bukan sekadar desain kelembagaan; kedua klaim sebab-akibatnya, menekan atau justru memperbesar korupsi, sama-sama masih atribusi tanpa bukti pembanding yang dibuka ke publik.]
+- **Draf RUU Pemilu disebut 80% (28 Desember 2026):** Wakil Ketua Komisi II DPR Aria Bima menyatakan pada 28 Desember 2026 penyusunan draf revisi UU Pemilu oleh Panja bersama Badan Keahlian DPR "sudah relatif 80 persen" dan isu sensitif sudah dibahas; ia berharap Panja menyerahkan usulan ke rapat paripurna Januari–Februari 2027 sebagai usul inisiatif DPR, bukan pengesahan. Jadwal itu berdampingan dengan target Wakil Ketua Badan Legislasi Ahmad Doli Kurnia (23 Desember 2026): naskah akademik dan draf selesai paling lambat awal Januari 2027, pembahasan mulai pekan kedua Januari 2027, dan RUU ditargetkan rampung akhir Maret 2027 — keduanya target, bukan jadwal final. Aria pada kesempatan yang sama meminta MK berhenti menambah putusan terkait pemilu selama DPR membahas RUU Pemilu dan melontarkan gagasan forum komunikasi DPR–MK yang ia akui belum menjadi kesepakatan resmi; Juru Bicara MK Enny Nurbaningsih menanggapi pada 29 Desember 2026 bahwa sikap MK dalam perkara pemilu yang sudah diputus menegaskan apa yang dipikirkan pembentuk aturan pemilu. Angka 662 kursi yang beredar dalam pemberitaan disebut Doli sebagai batas maksimal kajian, bukan keputusan penambahan kursi.
+- **Gugatan penetapan Wakil Presiden berlanjut (21–25 Desember 2026):** Mahkamah Konstitusi menyidangkan pemeriksaan pendahuluan Perkara No. 480/PUU-XXIV/2026 pada 21 Desember 2026 — pengujian Pasal 46 ayat (4) UU MD3 soal pernyataan kesiapan dua calon wakil presiden di sidang paripurna MPR, dengan petitum termasuk menyatakan pemilihan/pengangkatan Amran Sulaiman pada 11 Desember 2026 tidak berkekuatan hukum; pemohon diberi waktu memperbaiki permohonan dan belum ada putusan. Pada 22 Desember 2026 enam advokat mendaftarkan permohonan terpisah meminta pembatalan Ketetapan MPR No. 5/MPR/2026 dan pemilihan ulang oleh MPR; nomor perkara permohonan kedua itu tidak ditemukan dalam sumber yang diakses. Klaim viral bahwa Amran gagal menjadi wakil presiden dan Pilpres akan diulang karena gugatan ini dibantah cek fakta ANTARA (23–25 Desember 2026): gugatan mempersoalkan mekanisme pengisian kekosongan jabatan, bukan meminta pengulangan Pilpres 2024.
+
+
 ## Sumber
 
 - **[soehartolibrary.id] ([2026-10-18]):** [Arsip pemilu dan dokumen KPU](https://soehartolibrary.id/)
@@ -202,3 +231,11 @@ Pemilu 1997 menjadi pemilu terakhir Orde Baru: Golkar meraih 74,51%, PPP 22,43%,
 - **[Fraksi Partai NasDem DPR RI] ([2026-12-21]):** [Rifqinizamy: Penambahan Kursi DPR Bukan Sekadar Jumlah — 10 isu RUU Pemilu dimatangkan, pasal demi pasal terbuka Jan 2027, rumus akar pangkat tiga 662 kursi, 17 Des 2026](https://nasdemdprri.id/berita/rifqinizamy-penambahan-kursi-dpr-bukan-sekadar-jumlah)
 - **[Literasi Hukum] ([2026-12-21]):** [Syarat S-1 Capres, Cawapres, dan Caleg Dikaji dalam RUU Pemilu — belum final; Aria Bima soal hak dipilih, 17 Des 2026](https://literasihukum.com/berita/komisi-ii-dpr-kaji-syarat-pendidikan-s1-capres-cawapres-caleg)
 - **[NTVNews.id/ANTARA] ([2026-12-21]):** [Komisi II DPR Bahas Usulan Syarat Sarjana bagi Capres hingga Caleg — revisi UU 10/2016 (Pilkada) belum prioritas Prolegnas, 17 Des 2026](https://www.ntvnews.id/news/01131407/komisi-ii-dpr-bahas-usulan-syarat-sarjana-bagi-capres-hingga-caleg)
+- **[Channel9.id] ([2026-12-30]):** [Opsi pilkada lewat DPRD dibuka Mendagri Tito Karnavian dan Wakil Ketua KPK Johanis Tanak, 22 Des 2026](https://channel9.id/dari-pilkada-dprd-hingga-denda-koruptor-usulan-mendagri-dan-kpk-tekan-korupsi/)
+- **[Perspektif Lampung] ([2026-12-30]):** [PDIP Tolak Pilkada Melalui DPRD — Deddy Yevri Sitorus, 23–24 Des 2026](https://www.perspektiflampung.com/pdip-tolak-pilkada-melalui-dprd)
+- **[Inisiatif News] ([2026-12-30]):** [Perludem: Pilkada Lewat DPRD Tak Jamin Biaya Politik Murah, 24 Des 2026](https://inisiatifnews.com/2026/12/24/perludem-pilkada-lewat-dprd-tak-jamin-biaya-politik-murah/)
+- **[InvestorTrust] ([2026-12-30]):** [Delapan Partai Nonparlemen (GKSR) Desak DPR Dilibatkan dalam Revisi UU Pemilu, 24 Des 2026](https://investortrust.id/national/126608/delapan-partai-nonparlemen-desak-dpr-dilibatkan-dalam-revisi-uu-pemilu)
+- **[Literasi Hukum] ([2026-12-30]):** [Draf RUU Pemilu 80 Persen, Komisi II DPR Bidik Paripurna Jan–Feb 2027 — Aria Bima, 28 Des 2026](https://literasihukum.com/berita/draf-ruu-pemilu-80-persen-komisi-ii-dpr-bidik-paripurna)
+- **[Literasi Hukum] ([2026-12-30]):** [RUU Pemilu Target Rampung Akhir Mar 2027 — Ahmad Doli Kurnia, 23 Des 2026](https://literasihukum.com/berita/ruu-pemilu-target-rampung-draf-disusun-panja)
+- **[Mahkamah Konstitusi] ([2026-12-30]):** [Dua Warga Uji Aturan Pemilihan Wapres — Perkara 480/PUU-XXIV/2026, sidang pendahuluan 21 Des 2026](https://www.mkri.id/berita/dua-warga-uji-aturan-pemilihan-wapres-karena-buka-celah-negosiasi-politik%20%20%20%20-26386)
+- **[Tribratanews Polri/ANTARA] ([2026-12-30]):** [Hoaks Isu Pilpres Diulang karena Pemilihan Wapres Dipersoalkan, 25 Des 2026](https://tribratanews.polri.go.id/article/hoaks-isu-pilpres-diulang-karena-pemilihan-wapres-dipersoalkan)
