@@ -2,8 +2,8 @@
 title: "Peristiwa Malari 1974"
 description: "Kerusuhan 15–16 Januari 1974 saat kunjungan PM Jepang Kakuei Tanaka: protes mahasiswa terhadap modal asing yang berujung pembakaran Pasar Senen, 11 tewas, koreksi kebijakan ekonomi 22 Januari 1974, dan pengetatan politik kampus serta pers."
 date: 1974-01-15
-updated: 2026-12-25
-last_updated: "2026-12-25"
+updated: 2027-01-01
+last_updated: "2027-01-01"
 entity_type: peristiwa
 entity_id: "malari-1974"
 aliases:
@@ -247,3 +247,4 @@ Empat kajian tahun 2026 memperbarui pembacaan Malari. Maulana dkk. (Universitas 
 - **Klarifikasi varian 1 Agustus 1974 (2026-12-02; diperkuat 2026-12-17):** Wibbiola & Bashori (2026) menulis Hariman ditetapkan sebagai terdakwa pertama pada Agustus 1974. Buletin TAPOL No. 6 (Agustus 1974, sezaman) mencatat persidangan Hariman dimulai 1 Agustus 1974 di Pengadilan Negeri Jakarta Pusat, berlanjut 12 Agustus, dan ditunda ke 20 Agustus 1974 — dengan demikian tanggal 1 Agustus 1974 pada Wijaya (2026) adalah awal persidangan, bukan vonis dan bukan sekadar penetapan terdakwa.
 - **Ditolak/ditunda (2026-12-17):** publikasi atau peristiwa baru terkait Malari pada 11–17 Desember 2026 (tidak ditemukan; Konferensi Nasional Sejarah XII di Bandung, 11–14 Desember 2026, membedah sepuluh jilid *Sejarah Indonesia: Dinamika Kebangsaan dalam Arus Global*, tetapi pembahasan khusus Malari di dalamnya tidak ditemukan); klaim situs INDEMO bahwa Hariman "dijatuhi hukuman penjara selama dua tahun" (bertentangan dengan vonis 6 tahun 6 bulan yang terverifikasi — yang bervariasi antar-sumber adalah masa penjara yang benar-benar dijalani, bukan vonisnya).
 - **Ditolak/ditunda (2026-12-25):** publikasi atau peristiwa baru terkait Malari pada 18–24 Desember 2026 (tidak ditemukan); kehadiran Hariman Siregar pada peluncuran buku Chappy Hakim di Jakarta, 17 Desember 2026, dicatat sebagai kegiatan tokohnya, bukan peristiwa Malari, sehingga tidak dimasukkan ke kronologi; profil-profil sekunder baru tentang Hariman Siregar dan ringkasan ulang peristiwa Malari (situs profil/agregator, Desember 2026) tidak dipakai karena tidak memuat fakta atau sumber baru di luar yang sudah dicatat halaman ini.
+- **Ditolak/ditunda (2027-01-01):** publikasi, buku, jurnal, atau peristiwa baru terkait Malari pada 25–31 Desember 2026 (tidak ditemukan dari sumber primer, akademik, ANTARA, atau media bereputasi); pengumuman rencana peringatan 53 tahun Malari pada 15 Januari 2027 dari INDEMO, Universitas Paramadina, atau pihak lain (tidak ditemukan hingga 1 Januari 2027 — penyebutan tanggal 15 Januari 2027 pada situs non-primer bukan pengumuman acara dan tidak dipakai); klaim dokumen katalog arsip soal Sutradara Ginting dan peristiwa Malari dari blog non-primer (isi dokumennya sendiri diakui belum ditelusuri, ditolak sampai katalog primernya diverifikasi langsung); buku *Mereka Hilang Tak Kembali: Sejarah Kekerasan Orde Baru 1966–1998* sebagai buku baru (penulis, penerbit, dan tanggal terbitnya tidak terverifikasi dari hasil pencarian).
